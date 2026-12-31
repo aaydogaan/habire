@@ -1,0 +1,30 @@
+# Half / quarter loaf sandwiches (125 g / 65 g bread; quarter = 55% of the half filling). Generated once, edit freely.
+@fastfood
+Et döner ekmek (yarım)|yarim ekmek doner,yarim ekmek arasi doner,doner yarim ekmek,yarim doner ekmek,doner ekmek yarim,yarim ekmek et doner,yarim ekmek arasi et doner,et doner yarim ekmek,yarim et doner ekmek,et doner ekmek yarim,doner ekmek,ekmek arasi doner,yarim doner,ekmek arasi et doner|ekmek 125, pismisdana 70, pkuzukiyma 30, domates 35, sogan 15, marul 20 > 295|a295
+Et döner ekmek (çeyrek)|ceyrek ekmek doner,ceyrek ekmek arasi doner,doner ceyrek ekmek,ceyrek doner ekmek,doner ekmek ceyrek,ceyrek ekmek et doner,ceyrek ekmek arasi et doner,et doner ceyrek ekmek,ceyrek et doner ekmek,et doner ekmek ceyrek,ceyrek doner|ekmek 65, pismisdana 38, pkuzukiyma 16, domates 19, sogan 8, marul 11 > 157|a157
+Tavuk döner ekmek (yarım)|yarim ekmek tavuk doner,yarim ekmek arasi tavuk doner,tavuk doner yarim ekmek,yarim tavuk doner ekmek,tavuk doner ekmek yarim,tavuk doner ekmek,ekmek arasi tavuk doner,yarim tavuk doner|ekmek 125, ptavukbut 100, sivi 6, mayonez 10, domates 30, marul 20 > 291|a291
+Tavuk döner ekmek (çeyrek)|ceyrek ekmek tavuk doner,ceyrek ekmek arasi tavuk doner,tavuk doner ceyrek ekmek,ceyrek tavuk doner ekmek,tavuk doner ekmek ceyrek,ceyrek tavuk doner|ekmek 65, ptavukbut 55, sivi 3, mayonez 6, domates 16, marul 11 > 156|a156
+Köfte ekmek (yarım)|yarim ekmek kofte,yarim ekmek arasi kofte,kofte yarim ekmek,yarim kofte ekmek,kofte ekmek yarim,kofte ekmek,ekmek arasi kofte,kofte ekmek arasi,stadyum kofte|ekmek 125, pkiyma 90, galetaunu 7, sogan 20, domates 35, marul 15 > 292|a292
+Köfte ekmek (çeyrek)|ceyrek ekmek kofte,ceyrek ekmek arasi kofte,kofte ceyrek ekmek,ceyrek kofte ekmek,kofte ekmek ceyrek|ekmek 65, pkiyma 50, galetaunu 4, sogan 11, domates 19, marul 8 > 157|a157
+Sucuk ekmek (yarım)|yarim ekmek sucuk,yarim ekmek arasi sucuk,sucuk yarim ekmek,yarim sucuk ekmek,sucuk ekmek yarim,sucuk ekmek,ekmek arasi sucuk,sucuk ekmek arasi|ekmek 125, sucuk 70, domates 30 > 225|a225
+Sucuk ekmek (çeyrek)|ceyrek ekmek sucuk,ceyrek ekmek arasi sucuk,sucuk ceyrek ekmek,ceyrek sucuk ekmek,sucuk ekmek ceyrek,ceyrek sucuk|ekmek 65, sucuk 38, domates 16 > 119|a119
+Kokoreç (yarım)|yarim ekmek kokorec,yarim ekmek arasi kokorec,kokorec yarim ekmek,yarim kokorec ekmek,kokorec ekmek yarim,kokorec,kokorec ekmek,ekmek arasi kokorec,kokorec ekmek arasi,yarim kokorec|ekmek 125, piskembe 65, kuyrukyagi 14, pkuzukiyma 35, domates 20 > 259|a259
+Kokoreç (çeyrek)|ceyrek ekmek kokorec,ceyrek ekmek arasi kokorec,kokorec ceyrek ekmek,ceyrek kokorec ekmek,kokorec ekmek ceyrek,ceyrek kokorec|ekmek 65, piskembe 36, kuyrukyagi 8, pkuzukiyma 19, domates 11 > 139|a139
+Balık ekmek (yarım)|yarim ekmek balik,yarim ekmek arasi balik,balik yarim ekmek,yarim balik ekmek,balik ekmek yarim,balik ekmek,balikekmek,uskumru ekmek,ekmek arasi balik|ekmek 125, plevrek 100, sivi 10, sogan 25, marul 20, domates 25 > 305|a305
+Balık ekmek (çeyrek)|ceyrek ekmek balik,ceyrek ekmek arasi balik,balik ceyrek ekmek,ceyrek balik ekmek,balik ekmek ceyrek|ekmek 65, plevrek 55, sivi 6, sogan 14, marul 11, domates 14 > 165|a165
+Tavuk ekmek (yarım)|yarim ekmek tavuk,yarim ekmek arasi tavuk,tavuk yarim ekmek,yarim tavuk ekmek,tavuk ekmek yarim,yarim ekmek izgara tavuk,yarim ekmek arasi izgara tavuk,izgara tavuk yarim ekmek,yarim izgara tavuk ekmek,izgara tavuk ekmek yarim,ekmek arasi tavuk,tavuk ekmek arasi|ekmek 125, tavukpismis 90, sivi 6, domates 30, marul 20, mayonez 8 > 279|a279
+Tavuk ekmek (çeyrek)|ceyrek ekmek tavuk,ceyrek ekmek arasi tavuk,tavuk ceyrek ekmek,ceyrek tavuk ekmek,tavuk ekmek ceyrek,ceyrek ekmek izgara tavuk,ceyrek ekmek arasi izgara tavuk,izgara tavuk ceyrek ekmek,ceyrek izgara tavuk ekmek,izgara tavuk ekmek ceyrek|ekmek 65, tavukpismis 50, sivi 3, domates 16, marul 11, mayonez 4 > 149|a149
+Kavurma ekmek (yarım)|yarim ekmek kavurma,yarim ekmek arasi kavurma,kavurma yarim ekmek,yarim kavurma ekmek,kavurma ekmek yarim,ekmek arasi kavurma,kavurma ekmek arasi|ekmek 125, kavurma 80, domates 30 > 235|a235
+Kavurma ekmek (çeyrek)|ceyrek ekmek kavurma,ceyrek ekmek arasi kavurma,kavurma ceyrek ekmek,ceyrek kavurma ekmek,kavurma ekmek ceyrek|ekmek 65, kavurma 44, domates 16 > 125|a125
+Peynir ekmek (yarım)|yarim ekmek peynir,yarim ekmek arasi peynir,peynir yarim ekmek,yarim peynir ekmek,peynir ekmek yarim,yarim ekmek beyaz peynir,yarim ekmek arasi beyaz peynir,beyaz peynir yarim ekmek,yarim beyaz peynir ekmek,beyaz peynir ekmek yarim,ekmek arasi peynir,peynir ekmek arasi|ekmek 125, beyazpeynir 70, domates 40 > 235|a235
+Peynir ekmek (çeyrek)|ceyrek ekmek peynir,ceyrek ekmek arasi peynir,peynir ceyrek ekmek,ceyrek peynir ekmek,peynir ekmek ceyrek,ceyrek ekmek beyaz peynir,ceyrek ekmek arasi beyaz peynir,beyaz peynir ceyrek ekmek,ceyrek beyaz peynir ekmek,beyaz peynir ekmek ceyrek|ekmek 65, beyazpeynir 38, domates 22 > 125|a125
+Tavuklu salata|tavuklu yesil salata,tavuklu salata yagli|tavukpismis 110, marul 100, domates 80, salatalik 60, misir 20, zeytinyagi 14, limonsuyu 10 > 392|p390
+Yoğurtlu kebap|yogurtlu adana,yogurtlu kebab|pkuzukiyma 150, pide 80, yogurt 120, domates 70, tereyagi 12 > 428|p428
+@atistirmalik
+Ballı ekmek|bal ekmek dilim,tereyagli balli ekmek|ekmek 30, tereyagi 5, bal 14 > 49|d49|t
+Tereyağlı ekmek|tere yagli ekmek,yagli ekmek|ekmek 30, tereyagi 8 > 38|d38
+@pilav
+Salçalı makarna|makarna salcali,salcali spagetti|hmakarna 900, salca 45, sivi 35 > 975|t200 p200
+@icecek
+Light ayran|hafif ayran,yagsiz ayran,az yagli ayran,ayran light|yagsizyogurt 200, su 200 > 400|b200
+Double espresso|cift espresso,duble espresso,espresso double,double expresso|espresso 100 > 100|f60

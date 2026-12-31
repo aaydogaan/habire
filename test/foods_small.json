@@ -1,0 +1,402 @@
+{
+"version": 1,
+"foods": [
+{
+"id": "yumurta",
+"n": "Haşlanmış yumurta",
+"a": [
+"yumurta",
+"haslanmis yumurta"
+],
+"c": "kahvalti",
+"k": 155,
+"p": 12.6,
+"y": 10.6,
+"h": 1.1,
+"u": [
+[
+"adet",
+50
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "pirinc-pilavi",
+"n": "Pirinç pilavı",
+"a": [
+"pilav",
+"pirinc pilavi"
+],
+"c": "pilav",
+"k": 165,
+"p": 2.8,
+"y": 4.5,
+"h": 28,
+"u": [
+[
+"tabak",
+180
+],
+[
+"kaşık",
+25
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "tavuk-gogsu",
+"n": "Izgara tavuk göğsü",
+"a": [
+"tavuk",
+"tavuk gogsu",
+"izgara tavuk gogsu"
+],
+"c": "tavuk",
+"k": 165,
+"p": 31,
+"y": 3.6,
+"h": 0,
+"u": [
+[
+"porsiyon",
+150
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "ayran",
+"n": "Ayran",
+"a": [
+"ayran"
+],
+"c": "icecek",
+"k": 36,
+"p": 1.8,
+"y": 2,
+"h": 2.6,
+"u": [
+[
+"bardak",
+250
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "cay",
+"n": "Çay",
+"a": [
+"cay"
+],
+"c": "icecek",
+"k": 1,
+"p": 0,
+"y": 0,
+"h": 0.3,
+"u": [
+[
+"bardak",
+100
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "ekmek",
+"n": "Beyaz ekmek",
+"a": [
+"ekmek",
+"beyaz ekmek"
+],
+"c": "hamur",
+"k": 265,
+"p": 9,
+"y": 3.2,
+"h": 49,
+"u": [
+[
+"dilim",
+28
+],
+[
+"adet",
+200
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "beyaz-peynir",
+"n": "Beyaz peynir",
+"a": [
+"beyaz peynir",
+"peynir"
+],
+"c": "sut",
+"k": 275,
+"p": 16,
+"y": 23,
+"h": 2,
+"u": [
+[
+"dilim",
+30
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "zeytin",
+"n": "Siyah zeytin",
+"a": [
+"zeytin",
+"siyah zeytin"
+],
+"c": "kahvalti",
+"k": 170,
+"p": 1.2,
+"y": 16,
+"h": 6,
+"u": [
+[
+"adet",
+4
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "domates",
+"n": "Domates",
+"a": [
+"domates"
+],
+"c": "sebze",
+"k": 18,
+"p": 0.9,
+"y": 0.2,
+"h": 3.9,
+"u": [
+[
+"adet",
+120
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "mercimek",
+"n": "Mercimek çorbası",
+"a": [
+"mercimek corbasi",
+"mercimek corba"
+],
+"c": "corba",
+"k": 58,
+"p": 3.2,
+"y": 1.8,
+"h": 8,
+"u": [
+[
+"kase",
+250
+],
+[
+"kepçe",
+120
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "kornison",
+"n": "Kornişon turşu",
+"a": [
+"kornison",
+"kornison tursu",
+"tursu kornison"
+],
+"c": "salata",
+"k": 12,
+"p": 0.4,
+"y": 0.2,
+"h": 2.3,
+"u": [
+[
+"adet",
+8
+],
+[
+"kase",
+80
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "cikolata",
+"n": "Sütlü çikolata",
+"a": [
+"cikolata",
+"sutlu cikolata"
+],
+"c": "tatli",
+"k": 540,
+"p": 7,
+"y": 31,
+"h": 58,
+"u": [
+[
+"kare",
+6
+],
+[
+"paket",
+80
+]
+],
+"t": 1,
+"s": "usda"
+},
+{
+"id": "sut",
+"n": "Süt",
+"a": [
+"sut"
+],
+"c": "sut",
+"k": 61,
+"p": 3.2,
+"y": 3.3,
+"h": 4.8,
+"u": [
+[
+"bardak",
+200
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "su-boregi",
+"n": "Su böreği",
+"a": [
+"su boregi",
+"borek"
+],
+"c": "hamur",
+"k": 260,
+"p": 9,
+"y": 12,
+"h": 28,
+"u": [
+[
+"dilim",
+150
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "peynirli-borek",
+"n": "Peynirli börek",
+"a": [
+"peynirli borek"
+],
+"c": "hamur",
+"k": 290,
+"p": 9,
+"y": 16,
+"h": 28,
+"u": [
+[
+"dilim",
+120
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "kofte",
+"n": "Izgara köfte",
+"a": [
+"kofte",
+"izgara kofte"
+],
+"c": "et",
+"k": 240,
+"p": 18,
+"y": 17,
+"h": 4,
+"u": [
+[
+"adet",
+35
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "yogurt",
+"n": "Yoğurt",
+"a": [
+"yogurt"
+],
+"c": "sut",
+"k": 62,
+"p": 3.5,
+"y": 3.3,
+"h": 4.7,
+"u": [
+[
+"kase",
+200
+],
+[
+"kaşık",
+30
+]
+],
+"t": 0,
+"s": "usda"
+},
+{
+"id": "kivircik",
+"n": "Kıvırcık",
+"a": [
+"kivircik"
+],
+"c": "sebze",
+"k": 15,
+"p": 1.4,
+"y": 0.2,
+"h": 2.9,
+"u": [
+[
+"kase",
+50
+]
+],
+"t": 0,
+"s": "usda"
+}
+]
+}

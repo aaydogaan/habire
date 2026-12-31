@@ -1,0 +1,254 @@
+# Packaged products: exact Open Food Facts barcode. Label values can change; the barcode shows which record was used.
+@marka
+Ülker Çikolatalı Gofret|ulker gofret|o8690504135913|a36|t
+Ülker Albeni|albeni|o8690504034506|a40|t
+Ülker Halley|halley|o8690504034032|a30|t
+Ülker Biskrem|biskrem|o8690504114154|pk40 a8|t
+Ülker Dido|dido|o8690504028536|a35|t
+Ülker Metro|ulker metro,metro cikolata|o8690504039884|a36|t
+Ülker Çokonat|cokonat|o8690504027508|a33|t
+Ülker Laviva|laviva|o8690504065395|a35|t
+Ülker Caramio|caramio|o8690766149949|a32|t
+Ülker Çokoprens|cokoprens|o8690504007807|a30|t
+Ülker Coco Star|cocostar,coco star|o8690504050056|a25|t
+Ülker Çizi|cizi,cizi kraker|o8690504009207|pk63|
+Ülker Çubuk Kraker|ulker cubuk|o8690504017301|pk40|
+Ülker Krispi|krispi|o8690504108429|pk48|t
+Ülker Taç Kraker|tac kraker|o8690504009603|pk76|
+Ülker Altınbaşak|altinbasak,altinbasak kraker|o8690504011606|pk46|
+Ülker Altınbaşak Tahıl Cipsi|altinbasak cips,tahil cipsi|o8690504011361|pk50|t
+Ülker Rulokat|rulokat|o8690766086473|a10|t
+Ülker 9 Kat Tat|9 kat tat,dokuz kat tat|o8690504019503|a39|t
+Ülker Hanımeller|hanimeller,hanimeller kurabiye|o8690504012139|a11 pk82|t
+Ülker Probis|probis|o8690504007203|a28|t
+Ülker Rondo|rondo|o8690504012740|a13|t
+Ülker Haylayf|haylayf|o8690504008101|pk64|t
+Ülker Saklıköy|saklikoy|o8690504082668|a11 pk100|t
+Ülker İkram|ikram,ikram biskuvi|o8690504010104|a12 pk84|t
+Ülker Pötibör|ulker potibor|o8690504017264|a7|t
+Ülker Bebe Bisküvisi|bebe biskuvisi|o8690504016885|a5|t
+Ülker Kekstra|kekstra|o8690766082307|a45|t
+Ülker Dankek|dankek|o8690504067863|d30|t
+Ülker Olala Sufle|olala,olala sufle|o8690504081333|a70|t
+Ülker Bitter Çikolata %60|ulker bitter|o8690504142973|kr5 pk60|t
+Ülker Sütlü Çikolata|ulker cikolata,ulker kare cikolata|o8690504142959|kr5 pk60|t
+Ülker Napoliten|napoliten|o8690504023135|a5 pk33|t
+Ülker Çokokrem|cokokrem|o8690504121541|k20|t
+Ülker Teremyağ|teremyag|o8691375673085|k14|
+Cola Turka|kola turka|o8690504513100|ku330 b200|t
+Go Ahead Protein Bar|go ahead|o8683508112073|a45|
+Eti Browni Intense|browni intense,eti browni|o8690526076379|a50|t
+Eti Browni Gold|browni gold|o8690526053738|a45|t
+Eti Popkek|popkek,eti popkek kakaolu|o8690526083711|a60|t
+Eti Popkek Muzlu|popkek muzlu|o8690526083728|a60|t
+Eti Topkek|eti topkek,topkek eti|o8690526056128|a40|t
+Eti Karam|karam,eti karam|o8690526028040|kr5 pk60|t
+Eti Karam Gurme Gofret|karam gofret|o8690526095417|a50|t
+Eti Canga|canga|o8690526047256|a45|t
+Eti Wanted|wanted|o8690526018713|a35|t
+Eti Cin|cin biskuvi,eti cin portakalli|o8690526063140|a13|t
+Eti Puf|puf biskuvi|o86920124|a18|t
+Eti Tutku|tutku|o8690526083254|a13 pk100|t
+Eti Burçak|burcak,burcak biskuvi|o8690526061108|a7 pk131|t
+Eti Burçak Sütlü Çikolatalı|burcak cikolatali|o8690526063508|a10 pk114|t
+Eti Hoşbeş|hosbes,hosbes gofret|o8690526085340|a10 pk142|t
+Eti Crax|crax,crax cubuk|o8690533034010|pk40|
+Eti Crax Baharatlı|crax baharatli|o8690533014234|pk80|t
+Eti Gong|gong,gong misir patlagi|o8690526084671|pk34|t
+Eti Benimo|benimo|o8690526643298|a10 pk80|t
+Eti Negro|negro,eti nero|o8690526793184|a11 pk110|t
+Eti Cicibebe|cicibebe,cici bebe|o8690526001135|a6|t
+Eti Süt Burger|sut burger|o86924962|a35|t
+Eti Form Kepekli Bisküvi|eti form,form biskuvi|o86926249|pk50|
+Eti Whola Digestive|whola,whola digestive|o8690526082004|a13|t
+Eti Lifalif Yulaf Ezmesi|lifalif yulaf,lifalif|o8690526039503|k10 ks40|
+Eti Lifalif Granola|lifalif granola|o8690526024608|ks45|
+Eti Lifalif Yulaf Bar|lifalif bar|o8690526307756|a35|t
+Eti Fındıklı Kare Çikolata|eti cikolata,eti findikli cikolata|o8690526047515|kr6 pk60|t
+Eti Çikolatalı Gofret|eti gofret|o8690526016573|a34|t
+Eti Dare|dare|o8690526751450|a44|t
+Torku Banada|banada|o8690120161648|k20|t
+Torku No:1|torku no 1,no 1 gofret|o8690120060170|a35|t
+Torku Favorimo|favorimo|o8690120047935|a12|t
+Torku Tam Yulaflı Bisküvi|torku yulafli|o8690120060590|a11|t
+Torku Sütlü Çikolata|torku cikolata|o8690120150543|kr5 pk60|t
+Torku Helva|torku tahin helva|o8690120059914|d40|t
+Torku Tost Peyniri|torku kasar|o8680181125246|d20|
+Torku Süzme Peynir|torku peynir|o8680181055956|d30|
+Torku Sucuk|torku dana sucuk|o8680181084857|d8 p50|
+Torku Tam Yağlı Süt|torku sut|o8680181000017|b200|
+Pınar Süt|pinar sut,pinar tam yagli sut|o8690565100530|b200 ku200|
+Pınar Protein Süt|pinar protein,pinar protein sut,pinar kahveli protein|o8690565023594|si500|
+Pınar Protein Süt Çilekli|pinar protein cilek|o8690565019412|si500|
+Pınar Beyaz (krem peynir)|pinar beyaz|o8690565006702|k25|
+Pınar Süzme Peynir|pinar peynir|o8690565011928|d30|
+Pınar Ayran|ayran pinar|o8690565330289|si250 b200|
+Pınar Kido Muzlu Süt|kido,kido muzlu|o8690565022085|ku180|t
+Pınar Klasik Dana Sucuk|pinar sucuk|o8690527021149|d8 p50|
+Pınar Hindi Sosis|pinar sosis|o8690527030882|a45|
+Pınar Hindi Göğüs Füme|pinar hindi fume|o8690527200285|d15 pk60|
+Sütaş Yoğurt|sutas yogurt,sutas kaymakli yogurt|o8690767160127|ks200 k30|
+Sütaş Süzme Yoğurt|sutas suzme yogurt|o8690767673887|k35 ks150|
+Sütaş Ayran|ayran sutas|o8690767714450|b200 si300|
+Sütaş Kaşar|sutas kasar peyniri|o8690767716546|d20|
+Sütaş Beyaz Peynir|sutas peynir|o8690767670923|d30|
+Sütaş Süzme Peynir|sutas suzme|o8681324003056|d30|
+Sütaş Labne|labne sutas|o86938044|k25|
+Sütaş Tereyağı|sutas tereyag|o8681324003827|tk5 k14|
+Sütaş Üçgen Peynir|sutas ucgen|o8690767675430|a15|
+Sütaş Çikolatalı Süt|sutas kakaolu sut|o8681324004312|ku180|t
+Sütaş Kaf Kefir|kaf kefir|o8681324004510|si250|
+İçim Kefir|icim sade kefir|o8692971429564|si250|
+İçim Fit Protein Süt|icim fit,icim protein,icim fit protein|o8692971435619|si400|
+İçim Protein Süt Kahveli|icim protein kahveli|o8692971435664|si400|
+İçim Kaşar|icim kasar peyniri|o8692971433264|d20|
+İçim Beyaz Peynir|icim peynir|o8692971435190|d30|
+SEK Protein Süt|sek protein,sek protein 27g|o8692095344569|si330|
+SEK Quark Meyveli|sek quark,quark cilekli,meyveli quark|o8692095344330|ku140|t
+SEK Protein Quark|protein quark|o16920958|ku165|
+Eker Kefir|eker sade kefir|o8691316521208|b200|
+Danone Danette|danette,danette cikolatali puding|o8696368907024|ku100|t
+Danone Danino|danino|o8696368200842|ku50|t
+Danone Triple Zero Protein|triple zero,danone protein|o8696368906263|si330|
+Activia Yaban Mersinli|activia meyveli|o8696368011882|ku100|t
+Altınkılıç Kefir|altinkilic|o8692886622517|si250|
+Bahçıvan Mozzarella|bahcivan mozarella|o8690843095473|d28|
+Muratbey Tel Peynir|muratbey,muratbey peynir|o8695543008143|p30|
+Muratbey Taze Kaşar|muratbey kasar|o8695543000017|d20|
+Karper Üçgen Peynir|karper peynir|o8690601800929|a14|
+Tahsildaroğlu Ezine|tahsildaroglu,tahsildaroglu ezine peyniri|o8691225153521|d30|
+Nutella|nutela|o8000500082379|k20 tk10|t
+Sarelle|sarelle findik ezmesi|o8683417000102|k20|t
+Sarelle Gofret|sarelle gofrik|o8683417001338|a33|t
+Tadelle|tadele|o8683417000140|a30|t
+Nestlé Damak|damak,damak cikolata|o8690632706214|kr6 pk60|t
+KitKat Chunky|kitkat,kit kat|o8690632059150|a38|t
+Nesquik (kahvaltılık gevrek)|nesquik gevrek,nesquik|o8690632048680|ks30|t
+Nesquik Gofret|neskuik gofret|o8690632049168|a27|t
+Nesquik Kakaolu Süt|nesquik sut|o8690632049601|ku180|t
+Nesfit|nesfit gevrek|o8690632020297|ks40|
+Kellogg's Coco Pops|coco pops,cocopops|o8682530220107|ks30|t
+Nescafé 3'ü 1 Arada (hazırlanmış)|nescafe 3u 1 arada|o8690632018829|f190|t
+Nescafé Xpress|nescafe xpress,xpress kahve,kutu kahve|o8690632762869|ku250|t
+Starbucks Caffè Latte (kutu)|starbucks latte,starbucks kutu kahve|o5711953100345|ku220|t
+Starbucks Frappuccino (şişe)|starbucks frappuccino|o5711953072017|si250|t
+Milka Çilekli|milka|o7622300498429|kr4 pk100|t
+Milka Bonibon|bonibon|o8690515008329|pk24|t
+Milka Oreo|milka oreo cikolata|o7622210578266|kr4 pk100|t
+Oreo|oreo biskuvi|o7622202312434|a11|t
+Snickers|sinikers|o5900951311505|a50|t
+Mars|mars cikolata|o5900951311321|a51|t
+Twix|tviks|o5900951313073|a50|t
+Bounty|baunti|o40111216|a57|t
+M&M's|mms,m m s|o5000159471688|pk45|t
+Toblerone|toblerone cikolata|o7622201753979|a8 pk100|t
+Kinder Pingui|pingui|o4008400290126|a30|t
+Kinder Süt Dilimi|sut dilimi,kinder milk slice,kinder|o40084725|a28|t
+Kinder Chocolate|kinder cikolata|o80177616|a12|t
+Şölen Biscolata Mood|biscolata,biscolata mood|o8699141057060|pk40|t
+Biscolata Stix|biscolata stiks|o8691707140193|pk40|t
+Biscolata Starz|starz|o8699141055035|pk82|t
+Şölen Luppo|luppo|o8699141059125|a23|t
+Şölen Ozmo|ozmo|o8691707057149|a40|t
+Şölen Papita|papita|o8691707062419|a33|t
+Kahve Dünyası Gofrik|gofrik|o8699270013418|a33|t
+Kahve Dünyası Tambol Bademli|tambol|o8699270017621|kr10 pk77|t
+Haribo Altın Ayıcık|haribo,altin ayicik|o8691216020627|a3 pk80|t
+Olips|olips nane|o8690515599704|a3 pk28|t
+Mentos|mentos sakiz seker|o87345223|a3 pk38|t
+Falım Sakız|falim|o8690524055635|a1|
+Lay's Klasik|lays,lays klasik|o8690624100976|pk72 av20|t
+Lay's Fırından|lays firindan|o8690624105773|pk55 av20|t
+Lay's Yoğurt ve Mevsim Yeşillikleri|lays yogurtlu|o8690624105711|pk72 av20|t
+Ruffles Sade|ruffles|o8690624105742|pk72 av20|t
+Ruffles Peynir Soğan|ruffles peynirli|o8690624105735|pk72 av20|t
+Doritos Taco|doritos|o8690624203981|pk66 av20|t
+Doritos Turca|doritos turka|o8690624204001|pk66 av20|t
+Cheetos|citos,cheetos fistikli|o8690624304695|pk40|t
+Patos Rolls|patos|o8681506021106|pk55|t
+Çerezza Kokteyl|cerezza|o8690624303506|pk58|t
+Çerezza Popcorn|cerezza popcorn misir|o8690624303490|pk40|t
+Tadım Ay Çekirdeği|tadim cekirdek|o8690787251010|av30 pk100|
+Tadım Fıstıklı Bar|tadim bar|o8690787541012|a30|t
+Züber Protein Bar|zuber,zuber protein|o8681630146010|a45|
+Züber Meyve Bar (Chia, Hindistan Cevizi)|zuber bar,zuber meyve bar|o8681630105017|a40|
+Züber Noutos Nohut Cipsi|noutos|o8681630410197|pk55|
+Züber Nutzilla|nutzilla|o8681630361017|k20|
+Fellas Protein Bar|fellas,fellas bar|o8681185086311|a45|
+Fellas Fındıklı Bar|fellas findikli|o8684207695683|a30|
+Protein Ocean Protein Bar|protein ocean,proteinocean bar|o8682696002609|a50|
+Protein Ocean Whey|proteinocean whey,protein ocean whey protein|o8682696550155|olc25|
+Hardline Whey 3Matrix|hardline,hardline whey|o8697448351874|olc30|
+Bigjoy Whey|bigjoy,big joy|o8681571352105|olc30|
+Bigjoy Proteinli Makarna (kuru)|proteinli makarna,protein makarna|o8681429066079|p80|
+Uno Tost Ekmeği|uno ekmek,uno tost|o8690698511661|d25|
+Uno Premium Protein Ekmek|uno premium|o8690698511678|d28|
+Uno Tam Buğday Ekmeği|uno tam bugday|o8690698509149|d28|
+Uno Lavaş|uno lavas ekmek|o8690698515577|a65|
+Lipton Ice Tea Şeftali|lipton ice tea,lipton|o8690574114726|ku330|t
+Lipton Ice Tea Limon|lipton limon|o8690574114443|ku330|t
+Fuse Tea Şeftali|fuse tea,fusetea|o5000112666076|ku330|t
+Didi Soğuk Çay|didi|o8690105014594|si500 b200|t
+Uludağ Gazoz|uludag|o8690723163506|si250|t
+Uludağ Limonata|limonata uludag|o1500144801659|b200|t
+Uludağ Şekersiz Limonata|sekersiz limonata|o1500144801765|b200|
+Coca-Cola|coca cola kutu,coke|o5449000054227|ku330 b200 si250|t
+Pepsi|pepsi kola|o8690574114795|ku330 b200|t
+Fanta|fanta portakal|o5000112664560|ku330 b200|t
+Sprite|sprayt|o5000112664676|ku330 b200|t
+Yedigün|yedigun portakal|o8690574800315|ku330 b200|t
+Schweppes Mandalina|schweppes,sweps|o5449000089380|ku250|t
+Red Bull|redbull|o90448478|ku250|t
+Red Bull Şekersiz|redbull sekersiz|o90493867|ku250|
+Monster Energy|monster|o5061013944373|ku500|t
+Monster Ultra (şekersiz)|monster beyaz,monster ultra,monster zero|o5061013944465|ku500|
+Cappy Karışık Meyve|cappy|o5449000033109|b200 ku330|t
+Cappy Vişne|cappy visne suyu|o5000112669602|ku330 b200|t
+Cappy Pulpy Portakal|pulpy|o5000112664522|b200 si300|t
+Dimes Şeftali Nektarı|dimes,dimes seftali|o86900201|ku200|t
+Dimes %100 Meyve Suyu|dimes yuzde yuz|o8690558023907|b200|
+Capri-Sun|caprisun,capri sun|o4000177408100|pk200|t
+Beypazarı Maden Suyu Limonlu|beypazari,beypazari limonlu|o8691381000547|si200|t
+Kızılay Maden Suyu|kizilay soda,kizilay|o8692813005574|si200|
+Doğanay Şalgam|doganay|o8693354000578|b200 si330|
+Dardanel Ton Balığı|dardanel,dardanel ton|o8690559019824|ku75|
+Dardanel Kinoalı Ton|dardanel kinoa|o8690559022381|ku160|
+SuperFresh Donuk Patates|superfresh patates,donuk patates,dondurulmus patates|o8690612417901|p150|
+SuperFresh Falafel|falafel superfresh|o8690612417260|a17|
+SuperFresh İnce Pizza|superfresh pizza,hazir pizza,donuk pizza|o8690612518233|a200|
+Algida Cornetto Klasik|cornetto,kornetto|o8690637820052|a75|t
+Algida Cornetto Oreo|cornetto oreo|o8683130038161|a78|t
+Algida Magnum Bademli|magnum,magnum badem,magnum almond|o8683130003824|a80|t
+Magnum Double Çikolata|magnum double|o8683130003787|a75|t
+Magnum Beyaz|magnum white|o8683130003817|a75|t
+Algida Nogger Sandwich|nogger|o8690637852053|a80|t
+Algida Twister|twister|o8690637943447|a65|t
+Carte d'Or|cart dor,carte dor,kart dor|o8683130044889|top50|t
+Golf Roko|roko,golf dondurma|o8698313585431|a50|t
+Banvit Nugget|banvit nuget|o8690451712496|a18|
+Banvit Piliç Yaprak Döner|banvit doner|o8690451704477|p100|
+Lezita Aç Ye Piliç Fileto|lezita fileto,ac ye|o8696425020086|pk170|
+Namet Hindi Füme|namet fume,namet|o8697471724379|d15 pk60|
+Namet Kangal Sucuk|namet sucuk|o8697471727219|d8 p50|
+Polonez Hindi Füme|polonez,polonez fume|o8693407002788|d15|
+Knorr Ezogelin (hazırlanmış)|knorr ezogelin,hazir ezogelin|o8690637865275|ks250|
+Knorr Mantar Çorbası (hazırlanmış)|knorr mantar,hazir mantar corbasi|o8690637661136|ks250|
+Knorr Tavuk Bulyon|bulyon,tavuk bulyon,et bulyon|o8690701002353|a10|
+Calvé Mayonez|calve mayonez|o8690637905179|k15|
+Calvé Ketçap|calve ketcap|o8690637508622|k17|t
+Tat Ketçap|tat ketcap acili|o8690635151424|k17|t
+Pınar Ketçap|ketcap pinar|o8690565040638|k17|t
+Tat Domates Salçası|tat salca|o8690635030163|k16|
+Koska Tahin Helvası|koska helva|o8690710143610|d40|t
+Koska Tahin|koska tahini|o8690710030323|k15|
+Yayla Barbunya Pilaki|yayla barbunya|o8693374255477|ku400|
+Yayla Mercimekli Bulgur Pilavı|yayla bulgur|o8693374254401|pk250|
+Yayla Basmati Pilavı|basmati,basmati pilavi,yayla basmati|o8693374257761|pk250|
+Yayla Nohut Patlağı|nohut patlagi,yayla patlak|o8693374282886|a8|
+Dr. Oetker Puding (hazırlanmış)|dr oetker puding,doktor oetker puding|o8690629431730|ks150|t
+Dubai Magnum|magnum dubai|o8683130110850|a75|t
+Alpro Yulaf|alpro,alpro yulaf sutu|o5411188115366|b200|
+Alpro Badem Şekersiz|alpro badem|o5411188112709|b200|
+Kafkas Kestane Şekeri|kafkas|o8691028012018|a20|t
+Kinder Country|country|o80177180|a24|t
+Mr. No Peynirli Salamlı Sandviç|hazir sandvic,mr no|o8690559024026|a120|

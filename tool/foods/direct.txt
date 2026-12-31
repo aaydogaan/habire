@@ -1,0 +1,724 @@
+# Name | aliases | spec (s=USDA exact, ~=USDA nearest match, o=OFF product, o?=OFF typical product) | units | flags t=treat x=energy-check exception
+@kahvalti
+Haşlanmış yumurta|yumurta,haslama yumurta,kati yumurta,rafadan yumurta,rafadan,kayisi kivaminda yumurta,yumurta haslama,tam yumurta,bir yumurta|s173424|a50
+Sahanda yumurta|yagda yumurta,yumurta kizartma,kizarmis yumurta,goz yumurta,sahan yumurta|s173423|a50 p100
+Poşe yumurta|cilbirsiz yumurta,pose|s172186|a50
+Çırpılmış yumurta|karisik yumurta,scrambled egg,scrambled eggs|s172187|p120 k30
+Omlet|sade omlet,omlet sade,yumurta omlet|s172185|p120 d60
+Kaşarlı omlet|peynirli omlet,omlet kasarli,omlet peynirli|s2707208|p150
+Yumurta akı|yumurta beyazi,yumurtanin beyazi,cig yumurta aki|s172183|a33
+Yumurta sarısı|sari yumurta,yumurtanin sarisi|s172184|a17
+Bıldırcın yumurtası|bildircin yumurta|s2707178|a9
+Siyah zeytin|zeytin,kahvaltilik zeytin,sele zeytin,gemlik zeytini,gemlik zeytin,yagli zeytin|o8690100001155|a4 av30
+Yeşil zeytin|kirma zeytin,cizik zeytin,cekistev,yesil zeytin kirma|s2710089|a4 av30
+Biberli yeşil zeytin|dolgulu zeytin,biberli zeytin|s2710091|a4 av30
+Zeytin ezmesi|siyah zeytin ezmesi|o?zeytin ezme|k15 tk8
+Bal|suzme bal,cicek bali,cam bali,petek bal,kestane bali|s169640|tk10 k21|t
+Tereyağı|tereyag,tere yagi,tere yag,butter|s173410|tk5 k14
+Çilek reçeli|recel,cilek recel|s169641|tk10 k20|t
+Vişne reçeli|visne recel|~169641|tk10 k20|t
+Kayısı reçeli|kayisi recel|s170645|tk10 k20|t
+Gül reçeli|gul recel|~169641|tk10 k20|t
+İncir reçeli|incir recel|~169641|tk10 k20|t
+Portakal reçeli|portakal marmelati,marmelat|s168819|tk10 k20|t
+Diyet reçel|sekersiz recel,light recel,diyabetik recel|s167706|tk10 k20
+Üzüm pekmezi|pekmez,uzum pekmez|o?pekmez uzum|k20 tk10
+Keçiboynuzu pekmezi|harnup pekmezi,keciboynuzu pekmez,harnup|o?pekmez keciboynuzu|k20 tk10
+Dut pekmezi|dut pekmez|o?pekmez \bdut|k20 tk10
+Tahin|tahin sade|o?tahin -helva -pekmez -kakao -bar -kurabiye -sos|k15 tk8
+Fındık kreması|cikolatali findik kremasi,kakaolu findik kremasi,surulebilir cikolata,findik ezmesi kakaolu,cikolata kremasi|s2710289|k20 tk10|t
+Fıstık ezmesi|yer fistigi ezmesi,fistik ezme,peanut butter|s324860|k16 tk8
+Şekersiz fıstık ezmesi|dogal fistik ezmesi,yuzde yuz fistik ezmesi|o8681630310015|k16 tk8
+Badem ezmesi (şekersiz)|badem kremasi,almond butter|s2707533|k16 tk8
+Mısır gevreği|corn flakes,cornflakes,misir gevregi sade,kahvaltilik gevrek|o8690632074283|ks30 k5
+Kakaolu mısır gevreği|cikolatali gevrek,kakaolu gevrek|o8690632048680|ks30|t
+Tam tahıllı gevrek|kepekli gevrek|o8690632020297|ks40
+Granola|granola sade,yulafli granola|o?granola -bar -protein|ks45 k10
+Müsli|musli,meyveli musli|o8690526094700|ks45 k10
+Yulaf ezmesi|yulaf,yulaf ezmesi kuru,cig yulaf,kuru yulaf|s173904|p40 k10 ks40
+Yulaf lapası (su ile)|yulaf lapasi,porridge,yulaf pisirilmis|s2708381|ks240
+Yulaf kepeği|yulaf kepek,oat bran|s168872|k8|x
+Buğday kepeği|kepek,bugday kepek|s169722|k5|x
+Buğday ruşeymi|ruseym,bugday rusheymi|s2708477|k8
+Pankek|pancake,pankek sade|s2708304|a40
+Krep|krep sade,sade krep|s2708342|a60
+Fransız tostu|french toast|s2708331|d65
+Waffle (sade)|sade waffle,vafil sade|s2708325|a75
+Çiğ köfte (etsiz)|etsiz cig kofte hazir,cig kofte,cigkofte,etsiz cig kofte,adiyaman cig kofte|o?cig kofte|a20 p120
+@et
+Izgara biftek|biftek,dana biftek,bonfile izgara biftek,steak|s168729|p150 d75
+Dana bonfile (ızgara)|bonfile,dana bonfile,izgara bonfile,lokum bonfile|s168722|p150 d75
+Dana antrikot (ızgara)|antrikot,entrecote,dana antrikot|~171797|p180
+Dana kontrfile (ızgara)|kontrfile,kontrafile,new york steak|s169458|p180
+Yağsız dana eti (pişmiş)|dana eti,dana et,et,kirmizi et,yagsiz et,sigir eti|s170208|p100 d40
+Haşlama dana eti|dana haslama et,haslanmis et,haslama et|s170616|p120
+Dana kaburga (pişmiş)|dana kaburga,kaburga,short ribs|s168613|p150
+Dana döş (pişmiş)|dana dos,dana brisket,brisket|s169469|p120
+Dana nuar|nuar,rosto et,dana nuar rosto|s168710|p120 d40
+Dana antrikot (yağsız)|yagsiz antrikot|s174701|p150
+Kuzu pirzola|pirzola,izgara pirzola,kuzu pirzola izgara|s174378|a50 p150
+Kuzu külbastı|kulbasti,kuzu kulbasti,dana kulbasti|s172583|p150
+Kuzu but (fırın)|kuzu but,firin kuzu,kuzu firin|s174373|p150 d50
+Kuzu kol (pişmiş)|kuzu kol,kuzu eti,kuzu et|s172554|p120
+Kuzu incik|incik,kuzu incik haslama,incik haslama|s172482|p200
+Kuzu gerdan|gerdan,kuzu gerdan haslama|~172554|p200
+Kuzu tandır|tandir,tandir kebabi,kuzu tandir kebabi,buryan,buryan kebabi,biryan,firin kebabi,konya firin kebabi|~172497|p150
+Kuyu kebabı|kuyu tandir,cag tandir,kuyu kebab|~172497|p150
+Kuzu şiş|kuzu sis kebap,cop sis kuzu,sis kuzu|~172509|ss70 p150
+Dana ciğer (tavada)|dana ciger,karaciger,ciger,dana cigeri|s168626|p120
+Kuzu ciğer|kuzu cigeri,kuzu ciger tava|s172533|p120
+Dana dil (haşlama)|dana dil,dil sogus,sogus dil|s170598|d25 p100
+Dana işkembe (haşlanmış)|iskembe,haslanmis iskembe|s174769|p150
+Dana pastırma|pastirma,kayseri pastirmasi,cemenli pastirma|o?pastirma -hindi -tavuk|d8 p40
+Kavurma|dana kavurma,kuzu kavurma,et kavurma,sac kavurma sade,kavurma et|o?kavurma -hindi -tavuk -leblebi -cekirdek|p100 k25
+Sucuk|dana sucuk,kangal sucuk,sucuk dilim,parmak sucuk,sucuk izgara|o?sucuk -hindi -pilic -tavuk -burger -tost|d8 p50
+Hindi sucuk|tavuk sucuk,pilic sucuk,light sucuk|o?sucuk (pilic/tavuk/hindi)|d8 p50
+Dana sosis|sosis,sosis dana|s323121|a45
+Piliç sosis|tavuk sosis,hindi sosis,kokteyl sosis|o8690451066797|a45
+Dana salam|salam,macar salam,dana macar salam|o8697471727493|d10
+Hindi salam|tavuk salam,pilic salam|o8690527011294|d12
+Hindi füme|fume hindi,hindi fume et,hindi gogus fume|o8697471724379|d15 p60
+Tavuk füme|pilic fume,fume tavuk|o8696425019004|d15 p60
+Füme et|dana fume,fume dana,dana jambon,jambon,rosto dilim|s170204|d15 p60
+Hindi pastırma|hindi pastirmasi|s172927|d10
+Kurutulmuş et (jerky)|beef jerky,kuru et,jerky|s167536|p25
+Tavşan eti|tavsan,tavsan yahni et|s172522|p150
+Keçi eti (pişmiş)|keci eti,keci et,oglak,oglak eti|s175304|p150
+Kemik iliği|ilik,kemik ilik|~171400|k14
+@tavuk
+Izgara tavuk göğsü|tavuk,tavuk gogsu,tavuk gogus,izgara tavuk,izgara tavuk gogus,tavuk izgara,gogus,haslama tavuk gogsu,pilic gogsu,pilic gogus,pilic,tavuk gogsu izgara,tavuk gogus izgara|s171477|p150 d60
+Çiğ tavuk göğsü|tavuk gogsu cig,cig tavuk gogus|s2646170|p200 a180
+Tavuk but (fırın, derili)|tavuk but,but,tavuk butu,firin but,pilic but|s173617|a130
+Tavuk but (derisiz)|derisiz but,derisiz tavuk but|s172388|a110
+Tavuk pirzola|tavuk kalca,pilic pirzola,kalca izgara,tavuk uyluk|s173625|a90 p180
+Tavuk baget|baget tavuk,baget,pilic baget|s173612|a60
+Tavuk kanat|kanat,izgara kanat,tavuk kanadi,kanat izgara,pilic kanat|s173630|a35 p200
+Tavuk çevirme|pilic cevirme,cevirme tavuk,firin tavuk,butun tavuk,kizarmis tavuk,tavuk firin,derili tavuk|s171450|p200
+Tavuk haşlama|haslanmis tavuk,tavuk haslama but,didiklenmis tavuk|s172389|p120
+Tavuk ciğeri|tavuk ciger,ciger tavuk|s174491|p120
+Tavuk taşlığı|taslik,tavuk taslik|s171457|p100
+Tavuk yüreği|tavuk yurek,yurek|s171059|p100 a8
+Tavuk nugget|nugget,nuggets,pilic nugget,cicken nugget,chicken nuggets|o8690451712496|a18 p110
+Tavuk şinitzel (hazır)|hazir sinitzel,pilic sinitzel,hazir tavuk sinitzel|o8690451709830|a90
+Kızarmış tavuk (paneli)|citir tavuk,crispy tavuk,tavuk kizartma,kfc tavuk,kentucky tavuk,fried chicken|s170744|a120
+Tavuk tenders|tenders,tavuk citir,tavuk fileto citir,crispy fileto,chicken tenders,tavuk strips|~172088|a45 p140
+Hindi göğsü|hindi,hindi gogus,hindi eti,izgara hindi|s174516|p150 d50
+Hindi but|hindi butu|s2706125|p180
+Ördek (kızarmış)|ordek,ordek kizartma|s2706139|p150
+Kaz eti (Kars kazı)|kaz,kaz eti,kars kazi,kaz tandir|s172414|p150
+Bıldırcın|bildircin izgara,bildircin eti|s169902|a80
+@balik
+Izgara somon|somon,somon izgara,firin somon,somon balik,somon firin|s175168|p150 d150
+Çiğ somon|somon cig,somon fileto,cig somon fileto|s175167|p150
+Füme somon|somon fume,smoked salmon|s2706292|d20 p60
+Izgara levrek|levrek,levrek izgara,firin levrek|s173694|a200 p150
+Izgara çipura|cipura,cupra,cupura,cipura izgara,cipra,cuppra|~173699|a200 p150
+Alabalık|alabalik izgara,alabalik firin,alabalik tava,kirmizi benekli alabalik|s173718|a200 p150
+Izgara lüfer|lufer,cinekop,lufer izgara,sarikanat,kofana|s174229|a150 p150
+Izgara palamut|palamut,palamut izgara,torik|~173707|d150 p150
+Izgara uskumru|uskumru,uskumru izgara,norvec uskumru|s175120|a150 p150
+Izgara istavrit|istavrit izgara,istavrit firin|~173674|a30 p150
+Izgara sardalya|sardalya,sardalya izgara,sardalye|~175117|a35 p150
+Izgara mezgit|mezgit,mezgit bugulama,mezgit firin|s175161|a60 p150
+Kalkan|kalkan balik,kalkan baligi,kalkan izgara|s174245|p150
+Dil balığı|dil baligi izgara,dil balik|s174197|p150
+Barbun|barbun baligi,tekir,barbunya baligi,tekir baligi|~175124|a45 p150
+Kefal|kefal baligi,kefal izgara,has kefal|s175124|p150
+İnci kefali (Van)|inci kefali,van baligi,inci kefal|~175124|a70 p150
+Kılıç balığı|kilic,kilic balik,kilic sis|s173704|p150
+Orkinos (ton) ızgara|orkinos,taze ton,ton steak|s173707|p150
+Morina|morina baligi,cod|s171956|p150
+Sazan|sazan baligi|s174185|p150
+Yayın balığı|yayin,yayin balik|s175166|p150
+Sudak|sudak baligi|~171997|p150
+Turna balığı|turna|s175127|p150
+Mersin balığı|mersin balik|s175148|p150
+Halibut|pisi baligi|~169812|p150
+Fener balığı|fener,fener balik|~171956|p150
+Mercan balığı|mercan,mercan balik,fangri,karagoz baligi,sargoz|~174241|a200 p150
+Minekop (iskorpit benzeri)|minekop,eskina,kotek,iskorpit|~171993|p150
+Yılan balığı|yilan balik|s174194|p150
+Ringa balığı|ringa|s175117|p150
+Ton balığı (yağlı, süzülmüş)|ton balik,ton,ton baligi,tonbaligi,konserve ton balik,konserve ton|s173708|ku120 k25
+Ton balığı (light, suda)|light ton balik,suda ton baligi,ton light,ton baligi light,yagsiz ton baligi|s334194|ku112 k25
+Konserve sardalya|sardalya konserve|s175139|ku90
+Ançüez|ancuez,ancuvez,tuzlu hamsi,hamsi tuzlama|s174183|a4 p25
+Havyar|siyah havyar,havyar balik yumurtasi|s2706332|k16
+Karides (haşlanmış)|karides,karides haslama,jumbo karides|s175180|a10 p100
+Paneli karides|kizarmis karides,citir karides|s171970|a12 p120
+Ahtapot (haşlanmış/ızgara)|ahtapot,izgara ahtapot,ahtapot izgara|s174249|p120
+Midye (haşlanmış)|midye,midye haslama,haslanmis midye|s174217|a6 p100
+Yengeç|yengec eti|s174205|p100
+Istakoz|istakoz izgara|s174209|p150
+Kerevit|kerevides,kerevit haslama|~175180|p100
+İstiridye|istiridye cig|s2706351|a15
+Surimi|yengec cubugu,surimi cubuk|s174203|a16
+Balık köftesi (hazır fish stick)|balik parmak,fish finger,balik kroket|s174195|a28 p110
+@sebze
+Haşlanmış brokoli|brokoli,brokoli haslama,buharda brokoli|s169967|p150 a15
+Haşlanmış karnabahar|karnabahar haslama,karnabahar|s170397|p150
+Haşlanmış ıspanak|ispanak haslama|s168463|p150
+Haşlanmış patates|patates haslama,haslama patates,patates|s170438|a130 p150
+Fırın patates|firinda patates,patates firin,kozlenmis patates|s170434|a170
+Patates kızartması|patates kizartma,kizarmis patates,patates tava,parmak patates,ev patates kizartma|s2709461|p120 t150
+Haşlanmış havuç|havuc haslama|s170394|p100
+Haşlanmış taze fasulye|fasulye haslama|s169141|p150
+Haşlanmış kabak|kabak haslama|s169292|p150
+Haşlanmış mısır|misir,haslama misir,sut misir,kozde misir,misir kocan,bardakta misir|s169999|a120 b150
+Konserve mısır|misir konserve,salatalik misir,misir konservesi|s169214|k15 ku165
+Haşlanmış pancar|pancar haslama,kirmizi pancar|s169146|p100
+Haşlanmış kuşkonmaz|kuskonmaz,kuskonmaz izgara,asparagus|s168390|a15 p100
+Haşlanmış brüksel lahanası|bruksel lahanasi,bruksel lahana|s2709883|a19 p120
+Fırın tatlı patates|tatli patates,firinda tatli patates|s2709699|a130
+Haşlanmış bezelye|bezelye haslama|s170420|p100 k15
+Haşlanmış enginar|enginar haslama,sade enginar|s168386|a90
+Patlıcan (haşlanmış/közlenmiş)|kozlenmis patlican,koz patlican,patlican koz,patlican|s169229|a180 p100
+Mantar (sote)|mantar sote,sote mantar,mantar kavurma|s2709938|p120
+@bakliyat
+Haşlanmış nohut|nohut haslama,haslama nohut|s173757|ks160 k20
+Haşlanmış mercimek|mercimek haslama,haslama yesil mercimek|s172421|ks180 k20
+Haşlanmış kuru fasulye|beyaz fasulye haslama,fasulye konserve|s175203|ks170 k20
+Meksika fasulyesi|kirmizi fasulye,kidney beans,meksika fasulye|s175194|ks170 k20
+Siyah fasulye|haslanmis siyah fasulye|s173735|ks170 k20
+Haşlanmış soya fasulyesi|soya fasulyesi,soya|s174271|ks170 k20
+Edamame|soya cekirdegi|s168411|ks150
+Haşlanmış kırık bezelye|sari bezelye,kirik bezelye|s172429|ks190
+Acı bakla (lüpen, termiye)|termiye,tirmis,aci bakla,lupen,lupin|s172424|av50 ks160
+Tofu|tofu sert,soya peyniri|~172461|d80
+Tempeh|tempe|s174272|d80
+Maş fasulyesi (kuru)|mas,mas fasulyesi,kuru mas fasulye|s174256|k15
+@pilav
+Haşlanmış pirinç (sade)|pirinc haslama,haslanmis pirinc,beyaz pirinc,yagsiz pilav,sade pirinc|s2708408|t150 k20
+Esmer pirinç pilavı|esmer pirinc,kepekli pirinc,esmer pilav|s2708414|t150 k20
+Haşlanmış bulgur|bulgur haslama,yagsiz bulgur|s170287|t150 k18
+Haşlanmış makarna|makarna,sade makarna,makarna haslama,spagetti,spaghetti,yagsiz makarna,penne,burgu makarna|s168928|t180 ks140
+Tam buğday makarna (haşlanmış)|kepekli makarna,tam bugday makarna,tam bugdayli makarna|s168910|t180 ks140
+Kinoa (haşlanmış)|kinoa,kinoa pilavi,quinoa|s168917|ks185 k18
+Karabuğday (haşlanmış)|karabugday,greska,karabugday pilavi|s170686|ks170 k18
+Kuskus (haşlanmış)|kuskus,kuskus pilavi,couscous|s169700|ks160 k15
+Haşlanmış arpa|arpa,arpa haslama|s170285|ks160
+Haşlanmış siyez/kaplıca buğdayı|siyez,siyez bugdayi,kavuzlu bugday,kaplica|~169746|ks190
+Erişte (haşlanmış)|yumurtali eriste,noodle haslanmis,yumurtali noodle|s169732|t180
+Yabani pirinç|siyah pirinc,wild rice|s168897|ks165
+Mac and cheese|cheddarli makarna,peynir soslu makarna|s2708811|p200
+Lazanya|kiymali lazanya,lasagna,lazanya kiymali|s2708750|p250 d200
+Hazır noodle (kuru)|indomie,hazir noodle,hazir eriste,ramen kuru|o8680908020007|pk70
+@hamur
+Beyaz ekmek|ekmek,somun ekmek,francala,somun,normal ekmek,carsi ekmegi,ekmek dilim,bir dilim ekmek|s172675|d25 a200
+Tam buğday ekmeği|tam bugday ekmek,tam bugdayli ekmek,esmer ekmek,kahverengi ekmek|s335240|d28
+Kepekli ekmek|kepek ekmegi,kepek ekmek|o8690698512835|d28
+Çavdar ekmeği|cavdar ekmek,cavdarli ekmek|s172684|d30
+Çok tahıllı ekmek|tahilli ekmek,cok tahilli|s168013|d30
+Ekşi mayalı ekmek|eksi maya,eksi mayali,eksi maya ekmek,koy ekmegi,koy ekmek,trabzon ekmegi,vakfikebir ekmegi|~172675|d40
+Tost ekmeği|tost ekmek,sandvic ekmegi dilim|o8690698511661|d25
+Kızarmış ekmek|ekmek kizartma,kizarmis ekmek dilimi|s174911|d20
+Glutensiz ekmek|gluten free ekmek|s168009|d30
+Yulaflı ekmek|yulaf ekmegi,yulaf ekmek|s172676|d30
+Proteinli ekmek|protein ekmek,yuksek proteinli ekmek|o8690698511678|d28
+Hamburger ekmeği|burger ekmegi,hamburger ekmek|s172796|a60
+Sandviç ekmeği|sandvic ekmek,rol ekmek,hot dog ekmegi|~172796|a80
+Pita ekmeği|gobit ekmek,gobit,pita|s174915|a60
+Lavaş|lavas ekmegi,lavas ekmek,durum lavasi|o?lavas|a60
+Tortilla|tortilla ekmegi,wrap ekmegi|s175037|a45
+Yufka ekmeği|yufka ekmek,sac yufka,saç ekmegi,sac ekmegi,yufka|o?yufka -borek|a80
+Ramazan pidesi|pide ekmegi,ramazan pide,tirnak pide,tirnakli ekmek,tirnakli pide,sade pide|~174915|d50 a300
+Bazlama|koy bazlamasi,bazlama ekmek|~174915|a110
+Mısır ekmeği|misir ekmek,karadeniz misir ekmegi,cadi|s174910|d60
+Simit|sokak simidi,gevrek,izmir gevregi,susamli simit,simit sade,ankara simidi|o?\bsimit -cracker -kraker|a110
+Galeta|grissini,grisini,gressini,galeta cubuk|o8690698512217|a8 pk40
+Etimek|kizarmis dilim ekmek,peksimet,gevrek ekmek,wasa|s174981|a8 d8
+Çavdar kıtır ekmek|crispbread,wasa cavdar,cavdar krispi|s172739|a10
+Pirinç patlağı|pirinc patlagi galeta,rice cake,misir patlagi|s168855|a9
+Kruvasan|croissant,kurvasan,kuruvasan,tereyagli kruvasan|s174987|a57
+Bagel|beygil|s175049|a100
+Milföy hamuru|milfoy,milfoy hamur|~174987|a80
+Baget ekmek|fransiz ekmegi,fransiz baget|s172675|d30 a250
+Ciabatta|ciabatta ekmek,cabata|~172675|a90
+@salata
+Kornişon turşu|kornison,kornison tursu,kornison tursusu,tursu kornison,kornisyon,kornisyon tursu,kornison salatalik tursusu,kornişon turşusu|s168558|a8 ks80
+Salatalık turşusu|salatalik tursu,hiyar tursusu,hiyar tursu,tursu salatalik|s169379|a35 ks100
+Lahana turşusu|lahana tursu,tursu lahana,sauerkraut|~169279|ks100 k25
+Kırmızı lahana turşusu|mor lahana tursusu,kirmizi lahana tursu,mor lahana tursu|~2710076|ks100 k25
+Biber turşusu|biber tursu,tursu biber,aci biber tursusu,sivri biber tursusu,tombul biber tursusu|s169766|a15 ks80
+Tatlı biber turşusu|kirmizi biber tursusu,kapya tursusu|~2710095|a20 ks80
+Jalapeno turşusu|jalapeno,halapeno,jalepeno,jalapeno biber|s170080|k15 d4
+Pancar turşusu|pancar tursu,tursu pancar|~2710071|ks100 d15
+Havuç turşusu|havuc tursu|~2710095|ks80
+Karışık turşu|tursu,karisik tursu,ev tursusu,tursu karisik,karisik tursusu|o?karisik tursu|ks80 k25
+Kapari|kapari tursusu,gebre otu|~168558|k9
+Közlenmiş biber|koz biber,kozlenmis kirmizi biber,koz kirmizi biber,kozlenmis kapya|~2709801|a60 k25
+Humus|humus sade,hummus|s2707402|k30 ks100
+Falafel|falafel kofte|o8690612417260|a17 p100
+Guacamole|avokado ezmesi,avokado sos|s2709307|k30
+Coleslaw|kolslo,lahana salatasi mayonezli,colslaw|s2709815|ks120
+Ton balıklı mayonezli salata|mayonezli ton balik|s175160|ks150
+Yaprak sarma (konserve)|konserve sarma,konserve yaprak sarma|o8690575052911|a15 ku400
+@fastfood
+Hamburger|burger,sade hamburger|s170693|a110
+Çizburger|cheeseburger,cizburger,peynirli hamburger|s170690|a125
+Büyük hamburger (çift köfte)|double burger,cift kofteli burger,duble burger|s2706936|a200
+Big Mac|bigmac,mcdonalds big mac|s170720|a219
+McChicken|mcdonalds mcchicken,mc chicken|s173305|a147
+McDonald's hamburger|mcdonalds hamburger|s170717|a100
+McDonald's cheeseburger|mcdonalds cheeseburger|s170320|a115
+Whopper|burger king whopper,vopper|s170727|a270
+McDonald's patates|mcdonalds patates,burger king patates|s170721|p115
+Tavuk burger|chicken burger,tavukburger,tavuklu burger,crispy burger|s2707008|a180
+Balık burger|fish burger,fishburger|s2707026|a150
+Vejetaryen burger|vegan burger,veggie burger|s2707481|a180
+Soğan halkası|sogan halkalari,onion rings|s2710055|a10 p90
+Peynirli pizza|pizza,margarita pizza,margherita,pizza margarita,mozzarella pizza,pizza margherita|s172047|d105 a450
+Sucuklu pizza|pepperoni pizza,karisik pizza,pizza karisik,pizza sucuklu,salamli pizza|s172048|d110 a500
+İnce hamur pizza|ince pizza,ince hamurlu pizza|~2708676|d85 a380
+Taco|tako|s2708515|a100
+Burrito|burito|s2708534|a250
+Nachos|nacho,peynirli nachos|s2708576|p200
+Quesadilla|kesadilla|s2708590|p180
+Sushi|susi,sushi roll,suchi|s2708965|a28 p220
+California roll|kaliforniya roll|s2708961|a28 p220
+Çin pilavı|fried rice,sebzeli pirinc cin|s2708952|t200
+Tavuk dürüm (ızgara)|tavuk wrap,tavuklu wrap,chicken wrap,tavuk sis durum|~2707017|a220
+@meyve
+Elma|kirmizi elma,yesil elma,starking,amasya elmasi,golden elma,granny smith|s1105781|a180 d25
+Armut|deveci armudu,santa maria armut,armut deveci|s169118|a170
+Muz|ithal muz,anamur muzu,yerli muz|s173944|a115
+Portakal|washington portakal,finike portakali|s169097|a160 d20
+Mandalina|mandarin,mandalin,satsuma|s169105|a80
+Greyfurt|greyfrut,greyfurt meyve,grapefruit|s2709165|a240
+Limon|limon meyve|s167746|a60 d8
+Üzüm|yesil uzum,siyah uzum,cekirdeksiz uzum,kirmizi uzum,uzum salkim|s174683|ks100 slk150 av70 a5
+Çilek|cilek taze|s167762|a15 ks150
+Kiraz|kiraz taze|s171719|a7 ks140 av70
+Vişne|visne taze|s173954|a6 ks140
+Kayısı|taze kayisi,malatya kayisi|s171697|a40
+Şeftali|seftali tuysuz degil,seftali bursa|s325430|a150
+Nektarin|tuysuz seftali,nektari|s169914|a140
+Erik|kirmizi erik,murdum erigi,murdum,siyah erik|s169949|a55
+Yeşil erik (can erik)|can erik,yesil erik,caneriği,can erigi,papaz erigi,papaz erik|~169949|a12 av60
+Karpuz|karpuz dilim,diyarbakir karpuzu|s167765|d280 ks150
+Kavun|kirkagac kavun,kavun dilim|s169911|d160 ks150
+İncir|taze incir,yas incir,bursa siyahi|s173021|a50
+Nar|nar tanesi,nar taneleri|s169134|a200 ks150
+Kivi|kivi yesil|s168153|a75
+Ananas|taze ananas|s169124|d85
+Ananas (konserve)|konserve ananas|s2709262|d45
+Mango|mango meyve|s169910|a200
+Avokado|avakado,avacado,avokado yarim|s171706|a150 d25
+Yaban mersini|blueberry,mavi yemis,likapa,ligarba,maviyemis|s171711|ks100 av50
+Ahududu|frambuaz,agac cilegi|s167755|ks120
+Böğürtlen|bogurtlen meyve,karamuk bogurtlen|s173946|ks140
+Turna yemişi (taze)|kizilcik taze,cranberry taze,kizilcik|~171722|ks100
+Dut|beyaz dut,kara dut,karadut,siyah dut|s169913|ks140 a3
+Trabzon hurması|cennet hurmasi,cennet elmasi,hurma trabzon,trabzon hurma|s169941|a170
+Yenidünya|malta erigi,yeni dunya,maltaerigi|s169908|a18
+Ayva|ayva meyve|s168163|a200 d30
+Muşmula|dongel,besbiyik|~169908|a18
+Papaya|papaya meyve|s169926|ks145
+Çarkıfelek|passiflora,passion fruit,carkifelek meyvesi|s2709248|a18|
+Liçi|lychee,lici meyve|s169086|a10
+Ejder meyvesi|pitaya,dragon fruit|s2709234|a200
+Bektaşi üzümü|bektasi uzum|s173030|ks150
+Altın çilek|altin cilek meyve,physalis,yer kirazi|s173043|ks140 a5
+Mürver|kara murver|s171727|ks145
+Kuşburnu|kusburnu meyve|~168998|av30|
+Hünnap|hunnap kuru,innap,cigde|s168152|a4 av30
+Hurma|medine hurmasi,kudus hurmasi,medjool,hurma kuru,medjul hurma|s168191|a20
+Kuru hurma (küçük)|iran hurmasi,deglet nour|s171726|a8
+Kuru incir|incir kuru,aydin inciri|s326905|a15
+Kuru kayısı|kayisi kurusu,gun kurusu,gun kurusu kayisi,kayisi kuru|s173941|a8 av40
+Kuru erik|erik kurusu,mürdüm kurusu|s168162|a9 av40
+Kuru üzüm|uzum kurusu,cekirdeksiz kuru uzum,besni uzumu|s168165|k10 av30
+Kuş üzümü|kusuzumu,kus uzum|s171724|k10
+Kuru dut|dut kurusu,dut kuru|o8695876200122|av30 k10
+Kuru elma|elma kurusu|s171691|av20
+Kuru turna yemişi|kuru cranberry,kurutulmus kizilcik,cranberry,cranberry kuru|s171723|k10 av30
+Muz kurusu (toz)|muz tozu|s173945|k7
+Hindistan cevizi (taze)|hindistan cevizi,hindistancevizi|s170169|d45
+Şeftali kompostosu (konserve)|konserve seftali,seftali konserve|s169112|ks200|t
+Elma püresi (şekersiz)|elma puresi|s167772|ks120
+@kuruyemis
+Ceviz|ceviz ici,cevizici|s170187|a8 av30
+Tam ceviz içi (yarım)|yarim ceviz|s170187|a4
+Fındık|cig findik,findik ici,giresun findigi|s170581|a1 av30
+Kavrulmuş fındık|findik kavrulmus|s170583|a1 av30
+Badem|cig badem,datca bademi|s170567|a1 av30
+Kavrulmuş badem|tuzlu badem,badem kavrulmus|s2707487|a1 av30
+Antep fıstığı|antepfistigi,antep fistik,sam fistigi,siirt fistigi,fistik|s169426|a1 av30
+Antep fıstığı içi (çiğ)|yesil fistik,fistik ici,boz fistik|s170184|k10 av30
+Yer fıstığı|yerfistigi,tuzlu fistik,yer fistik,kavrulmus yer fistigi,osmaniye fistigi|s173806|a1 av30
+Çiğ yer fıstığı|yer fistigi cig|s2515376|av30
+Kaju|kaju fistigi,kaju kavrulmus|s169421|a2 av30
+Çiğ kaju|kaju cig|s170162|a2 av30
+Ay çekirdeği|cekirdek,aycekirdegi,siyah cekirdek,ay cekirdek,cigdem,gunebakan,citlenmis cekirdek|o8690787261033|av30 pk100
+Ay çekirdeği içi|cekirdek ici,aycekirdegi ici|s170562|k10 av30
+Kabak çekirdeği|kabak cekirdek,beyaz cekirdek,kabakcekirdegi|o8690787141038|av30 pk100
+Kabak çekirdeği içi|kabak cekirdek ici|s170556|k10 av30
+Karışık kuruyemiş|kuruyemis,karisik cerez,cerez,luks karisik,karisik kuru yemis|s170585|av30 ks60
+Karışık çiğ kuruyemiş|cig kuruyemis,cig karisik|s2707505|av30
+Karışık kuruyemiş ve kuru meyve|trail mix,meyveli kuruyemis|s2707574|av30
+Leblebi|sari leblebi,corum leblebisi,kavrulmus nohut|o?leblebi -seker -soslu -un|av30 k10
+Beyaz leblebi|leblebi beyaz|~173756|av30
+Soslu mısır (kavrulmuş)|soslu misir,misir cerez,corn nuts|s2708195|av30|t
+Kestane kebap|kestane,kestane kebabi,kavrulmus kestane,firin kestane|s170190|a9 av60
+Haşlanmış kestane|kestane haslama|~170575|a9
+Çam fıstığı|dolmalik fistik,cam fistik|s170591|k9 av30
+Brezilya cevizi|brezilya fistigi|s170569|a5
+Pikan cevizi|pecan,pekan cevizi|s170182|a2 av30
+Makademya|macadamia,makademya fistigi|s170178|a2 av30
+Susam|susam tohumu|s170150|k9 tk3
+Keten tohumu|keten|s169414|k10|
+Chia tohumu|chia,cia tohumu,ciya tohumu|s170554|k12|
+Haşhaş tohumu|hashas,hashas tohumu|s171330|k9
+Hindistan cevizi rendesi (taze)|rendelenmis hindistan cevizi|~170169|k6
+@sut
+Tam yağlı süt|sut,inek sutu,bir bardak sut,sut tam yagli|s171265|b200 k15
+Yarım yağlı süt|sut yarim yagli,light sut,az yagli sut,diyet sut|o8690767670053|b200 k15
+Yağsız süt|sut yagsiz,kaymaksiz sut|s169868|b200
+Laktozsuz süt|laktozsuz yarim yagli sut|o8690565005538|b200
+Keçi sütü|keci sut|s171278|b200
+Koyun sütü|koyun sut|s170882|b200
+Çikolatalı süt|kakaolu sut,cikolatali sut kutu,kakaolu sut kutu|o8692971478791|ku180 b200|t
+Çilekli süt|cilekli sut kutu|o8690565022054|ku180 b200|t
+Muzlu süt|muzlu sut kutu|o8690565022085|ku180 b200|t
+Proteinli süt|protein sut,protein sutu,yuksek proteinli sut|o8692971435619|si500 b200
+Yoğurt|tam yagli yogurt,ev yogurdu,sade yogurt,yogurt sade,yogurt tam yagli,inek yogurdu|s171284|ks200 k30
+Yarım yağlı yoğurt|yogurt yarim yagli,az yagli yogurt|o8680181052801|ks200 k30
+Light yoğurt|yagsiz yogurt,diyet yogurt,yogurt light|s170887|ks200 k30
+Süzme yoğurt|torba yogurt,suzme,yogurt suzme,yunan yogurdu,greek yogurt|o?suzme yogurt|ks150 k35
+Yağsız süzme yoğurt|light suzme yogurt,yagsiz yunan yogurdu,protein yogurt|s330137|ks150 k35
+Kaymaklı yoğurt|tava yogurdu,silivri yogurdu,yogurt kaymakli|o8691316521666|ks200 k30
+Manda yoğurdu|manda yogurt|~170882|ks200 k30
+Meyveli yoğurt|cilekli yogurt,yogurt meyveli|o8696368011929|ku125 ks150|t
+Probiyotik yoğurt|probiyotik,activia,activia sade|o8696368011332|ku100
+Ayran|ayran bardak,yogurtlu ayran,kopuklu ayran,susurluk ayrani,yayik ayrani,yayik ayran|o8690767671081|b200 si300
+Kefir|sade kefir,kefir sade|o8692886310711|b200
+Meyveli kefir|cilekli kefir,kefir meyveli|o8691316521628|b200|t
+Beyaz peynir|peynir,inek peyniri,beyaz peynir tam yagli,kahvaltilik peynir,sert beyaz peynir,klasik beyaz peynir|o?beyaz peynir -light -yagsiz|d30 kr10
+Light beyaz peynir|yarim yagli beyaz peynir,yagsiz peynir,az yagli peynir,diyet peynir,light peynir|o8690565021149|d30
+Süzme peynir|suzme beyaz peynir,taze beyaz peynir|o8690767675225|d30
+Ezine peyniri|ezine,ezine peynir,koyun peyniri,koyun peynir,keci peyniri,keci peynir|o8691225153521|d30
+Kaşar peyniri|kasar,taze kasar,kasar peynir,tost peyniri,kaser,rende kasar,dilim kasar|o?kasar -light|d20 k10
+Light kaşar|kasar light,az yagli kasar|o8690843097194|d20
+Eski kaşar|kars kasari,kars kasar,eski kasar peyniri|o?eski kasar|d20
+Kars gravyeri|gravyer,gravyer peyniri|s171242|d20
+Tulum peyniri|tulum,tulum peynir,erzincan tulumu,izmir tulumu,izmir tulum,bergama tulumu,erzincan tulum|~173433|k15 d30
+Lor peyniri|lor,taze lor,tuzsuz lor,lor peynir,cokelek taze|~171248|k25 ks100
+Çökelek|cokelek peyniri,kesh,kes peyniri,minci,jajik kuru|~2705753|k20
+Hellim|helim,hellim peyniri,hellim izgara,izgara hellim|o8690843097163|d30
+Dil peyniri|dil peynir,mozzarella cubuk|o8691225155464|d25 a25
+Örgü peyniri|orgu peynir,diyarbakir orgu peyniri,orgu|o?\borgu|d25
+Çeçil peyniri|cecil,civil peyniri,civil,tel peyniri,cecil peynir,tel peynir|o?cecil|av25 a25
+Van otlu peyniri|otlu peynir,van otlu peynir,van peyniri|~2705714|d30
+Mihaliç peyniri|mihalic,kelle peyniri,mihalic peynir|~171249|d20
+Obruk peyniri|obruk,kufflu peynir,kuflu peynir,konya kuflu|~172175|d25
+Kolot peyniri|kolot,trabzon peyniri,muhlama peyniri,telli peynir|~170847|d30
+Antep peyniri|antep sikma peynir,sikma peynir,maras peyniri|~172223|d30
+Krem peynir|surulebilir peynir,krempeynir,beyaz krem peynir|o8690565006702|k25 tk12
+Üçgen peynir|ucgen,karper,eritme peynir,krem ucgen peynir|~171254|a14
+Labne|labne peyniri,labne peynir,pinar labne|o8690565006832|k25 tk12
+Mozzarella|mozarella,mozarella peyniri,pizza peyniri,mozzarella peyniri|s170845|d28 a125
+Çedar|cheddar,cedar peyniri,cheddar peyniri|s328637|d20
+Parmesan|parmesan peyniri,parmezan|s170848|k5 d15
+Gouda|gouda peyniri|s171241|d20
+Edam|edam peyniri|s173419|d20
+Emmental|isvicre peyniri,emmental peyniri|s326135|d20
+Rokfor|rokfor peyniri,mavi peynir,blue cheese,roquefort|s172175|d25
+Brie|bri peyniri|s172177|d25
+Kamember|camembert|s172178|d25
+Ricotta|rikotta|s323444|k30
+Mascarpone|maskarpone|~173418|k25
+Cottage cheese|kotej peyniri,cottage peynir,suzme lor kremali|s172179|k30 ks150
+Quark|kuark,quark sade|o8692095344392|ku140
+Süt kreması|krema,sivi krema,yemeklik krema|o8681324005968|k15 ku200
+Krem şanti (hazırlanmış)|krem santi,cirpilmis krema,santi|s170860|k6 p30|t
+Ekşi krema|sour cream|s171257|k15
+Kaymak|afyon kaymagi,manda kaymagi,bal kaymak kaymagi,sut kaymagi|o8691316520546|k20 p50
+Süt tozu|sut tozu tam yagli|s170876|k8
+Süzme süt tozu (yağsız)|yagsiz sut tozu|s171273|k8
+Yoğunlaştırılmış süt (şekerli)|kondanse sut,sutlu recel,condensed milk|s2705402|k20|t
+Badem sütü (şekersiz)|badem sutu,badem sut|o8682983760083|b200
+Yulaf sütü|yulaf sut,oat milk|o8682983760038|b200
+Soya sütü|soya sut|s2705405|b200
+Hindistan cevizi sütü (içecek)|hindistan cevizi sutu|o8682983760540|b200
+Fındık sütü|findik sut|o8682009080072|b200
+@tatli
+Cevizli baklava|ev baklavasi,baklava cevizli|~2708044|a45 p135|t
+Sütlaç (hazır)|hazir sutlac|o?sutlac|ku150|t
+Supangle|sup,supangl|o?supangle|ks150|t
+Kazandibi|kazan dibi|o?kazandibi|p130|t
+Çikolatalı puding|puding,kakaolu puding|s2705679|ks130|t
+Vanilyalı puding|vanilyali muhallebi|s169608|ks130|t
+Tiramisu|tramisu,tiramusu|s2705702|p120|t
+Cheesecake|cizkek,cheese cake,limonlu cheesecake,san sebastian,san sebastian cheesecake|s2707861|d120|t
+Meyveli cheesecake|frambuazli cheesecake,cilekli cheesecake|s2707862|d130|t
+Brownie|browni,islak brownie|s2707904|d55|t
+Havuçlu kek|havuclu tarcinli kek,havuclu cevizli kek|s2707859|d80|t
+Pandispanya|sunger kek,pasta tabani|s172707|d50|t
+Ekler|eclair,ekler pasta|s167534|a50|t
+Elmalı turta|elmali pay,apple pie|s2707995|d120|t
+Donut|donat,donut sade,dount|s174992|a55|t
+Çikolatalı donut|cikolatali donat|s174991|a60|t
+Vanilyalı dondurma|dondurma,sade dondurma,kaymakli dondurma,dondurma top,kulahta dondurma|s167575|top60 ks120|t
+Çikolatalı dondurma|kakaolu dondurma,dondurma cikolatali|s168809|top60 ks120|t
+Maraş dondurması|maras dondurma,dovme dondurma|o8690637894091|top60 p120|t
+Meyveli sorbe|sorbe,limonlu dondurma,meyveli dondurma,sorbet|s167577|top60|t
+Donmuş yoğurt|frozen yogurt,frozen yoghurt|s2705451|ks120|t
+Tahin helvası|helva,tahin helva,sade helva,helva sade|o?helva tahin -kakao -fistik|d40 p60|t
+Kakaolu tahin helvası|kakaolu helva,helva kakaolu|o8690710001811|d40 p60|t
+Antep fıstıklı helva|fistikli helva,helva fistikli|o?helva fistik|d40 p60|t
+Pişmaniye|pismaniye sade,cekme helva,tel helva,izmit pismaniyesi,flos helva|o8690710137411|a20 pk250|t
+Lokum|gullu lokum,turk lokumu,sade lokum,meyveli lokum|o?lokum -fistik -findik -cikolata -ceviz -pistach|a15|t
+Fıstıklı lokum|antep fistikli lokum,duble fistikli lokum,findikli lokum|o8690710009060|a18|t
+Cezerye|cezerye mersin,havuclu cezerye|o?cezerye|a20 d25|t
+Cevizli sucuk (köme)|cevizli sucuk,kome,orcik,tatli sucuk|~2710355|a30 d15|t
+Pestil|dut pestili,uzum pestili,kayisi pestili,meyve pestili|o?pestil|d20|t
+Marshmallow|marsmelov,masmelov|s167995|a7|t
+Krem karamel|krem karamela,creme caramel|s167574|a130|t
+Jöle|jelly,meyveli jole,jole sade|s169596|ks130|t
+@atistirmalik
+Patates cipsi|cips,patates cips,sade cips,klasik cips|s2709422|pk50 av20|t
+Fırınlanmış patates cipsi|firin cips,firindan cips|s2709434|pk50 av20|t
+Mısır cipsi|tortilla cips,misir cips|s2708204|pk50 av20|t
+Tuzlu çubuk kraker|cubuk kraker,tuzlu cubuk,pretzel,stick kraker|s2708248|pk40 a2
+Tuzlu kraker|kraker,balik kraker,kraker tuzlu|s174982|pk50 a4
+Patlamış mısır (yağsız)|yagsiz patlamis misir,diyet patlamis misir|s167959|ks10 b8
+Patlamış mısır|popcorn,misir patlamis,patlamis misir yagli,patlamis misir tuzlu,sinema misiri|s169861|ks15 b11|t
+Karamelli patlamış mısır|karamelli misir,karamelli popcorn|s2708239|ks35|t
+Bisküvi|sade biskuvi,cay biskuvisi,petibor,potibor,petit beurre,petibor biskuvi|o8690504017264|a7 pk100|t
+Kremalı bisküvi|sandvic biskuvi,kakaolu kremali biskuvi|s172720|a12 pk80|t
+Yulaflı bisküvi|yulafli kurabiye,digestive biskuvi,digestive|o8690526082004|a13|t
+Kepekli bisküvi|diyet biskuvi,lifli biskuvi|o86926249|a8 pk50
+Çikolatalı gofret|gofret,cikolatali gofret|o8690526016573|a35|t
+Kremalı gofret|findikli gofret,kakaolu gofret|s172736|a9 pk40|t
+Damla çikolatalı kurabiye|cookie,cikolatali kurabiye,cokie,kukis|s2707909|a15|t
+Sütlü çikolata|cikolata,cikolata sutlu|s167587|kr5 pk60|t
+Bitter çikolata|cikolata bitter,siyah cikolata|s170274|kr5 pk60|t
+Bitter çikolata %70+|yuzde 70 bitter,yuzde 80 bitter,85 bitter cikolata|s170273|kr5 pk60|t
+Beyaz çikolata|cikolata beyaz|s167571|kr5 pk60|t
+Fıstıklı çikolata|antep fistikli cikolata,findikli cikolata,cikolata findikli|s168754|kr6 pk60|t
+Dubai çikolatası|dubai cikolata,kadayifli cikolata|o8690504143727|kr12 pk93|t
+Karamel|karamelli seker,karamela|s167974|a8|t
+Akide şekeri|sert seker,seker sert,bonbon,akide,mevlana sekeri,lolipop,lolipop seker|s2710360|a5|t
+Jelibon|jelly bon,jel seker,yumusak seker,gummy|o8691216020627|a3 pk80|t
+Pamuk şeker|pamuk sekeri,pamuk helva|s2710363|a30|t
+Sakız (şekerli)|sakiz,ciklet|s168771|a3|t
+Susam barı (şekerli)|susamli bar,susam krokan,krokan susamli|s169588|a25|t
+Yer fıstıklı bar|fistikli bar,krokan fistikli,fistik krokan,findik krokan|s169585|a40|t
+Granola bar|musli bar,yulaf bar,tahil bari,tahilli bar,yulafli bar|s2708101|a35|t
+Protein bar|protein bari,proteinli bar,high protein bar|o8681630146010|a45
+Kuruyemiş barı|kuruyemisli bar,findikli bar,nut bar|o8684207695683|a30
+Meyve barı (şeker ilavesiz)|meyve bar,hurmali bar|o8681630101019|a40
+Nohut cipsi|firinlanmis nohut cipsi,saglikli cips|o8681630410197|pk55
+Mercimek cipsi|lentil chips,mercimek cips|o?mercimek cips|pk50
+Pirinç/mısır patlağı (glutensiz)|glutensiz patlak,cok tahilli patlak|o8683347032570|a7
+Meyveli gofret|limonlu gofret,cilekli gofret|o8690526095264|pk40|t
+@icecek
+Su|icme suyu,bir bardak su,water|s2710707|b200 si500
+Maden suyu|soda,sade soda,maden suyu sade,dogal maden suyu|o8692813005574|si200
+Limonlu soda|meyveli soda,limonlu maden suyu,elmali soda,cilekli soda,meyveli maden suyu|o8691381000547|si200|t
+Çay|cay sekersiz,siyah cay,demli cay,bir bardak cay,sade cay,cay bardak,bardak cay,rize cayi|~2710517|b100 f150
+Yeşil çay|cay yesil|s171917|f200 b200
+Bitki çayı|papatya cayi,ihlamur,ihlamur cayi,adacayi,ada cayi,rezene cayi,nane limon,kis cayi,nane cayi,melisa cayi,kekik cayi,zencefil cayi|~171946|f200
+Hibiskus çayı|hibiskus,hibisküs|s171946|f200
+Türk kahvesi (sade)|turk kahvesi,sade turk kahvesi,sade kahve,kahve,kahve sade|~2710375|f65
+Türk kahvesi (orta şekerli)|orta turk kahvesi,orta kahve,orta sekerli turk kahvesi,az sekerli turk kahvesi,turk kahvesi orta,orta sekerli kahve,turk kahvesi az sekerli|s2710377|f70
+Filtre kahve|americano,filtre,sutsuz kahve,siyah kahve,amerikano,black coffee|s2710375|f240 b350
+Espresso|expresso,espreso|s2710378|f30
+Çözünebilir kahve (sade)|nescafe,neskafe,granul kahve,hazir kahve|s174130|f200
+Cappuccino|kapucino,kapuccino,cappucino,capuccino|s2710472|f240 b350
+Latte|cafe latte,kafe latte,sutlu kahve,cafelatte,caffe latte|s2710386|b350 f240
+Mocha|cafe mocha,moka|s2710410|b350 f240|t
+Macchiato|makiyato,machiato|s2710382|f60
+Buzlu latte|iced latte,soguk kahve,soguk latte,ice latte|s2710431|b350
+Buzlu mocha|iced mocha,ice mocha|s2710443|b350|t
+Buzlu americano|iced americano,buzlu filtre kahve,soguk filtre kahve,cold brew,ice americano|s2710428|b350
+Frappe|frappuccino,frapucino,frape,buzlu kahve sekerli|s2710398|b350|t
+Sıcak çikolata|hot chocolate,sicak cikolata sutlu|s2705472|b250 f200|t
+Salep|sahlep,salep sutlu,hazir salep|o8690629432126|f200 b200|t
+Boza|vefa bozasi,vefa boza,boza leblebili|o8682392110219|b200|t
+Şalgam|salgam suyu,salgam sade,acili salgam,adana salgami|o8693354001094|b200 si330
+Turşu suyu|tursu su|~168558|b200
+Kola|cola,koka kola,cocacola,kutu kola,koka|s174852|ku330 b200 si250|t
+Şekersiz kola|kola zero,zero kola,diyet kola,cola zero,light kola,coca cola zero,zero,pepsi max,cola light,coca cola light|o5000112664881|ku330 b200
+Gazoz|sade gazoz,beyaz gazoz|s173205|si250 b200|t
+Portakallı gazoz|sari gazoz,portakalli gazli icecek|s174854|ku330 b200|t
+Soğuk çay|ice tea,icetea,limonlu ice tea,ays ti,seftalili ice tea,soguk cay seftali|o8690105014594|ku330 b200|t
+Şekersiz soğuk çay|light ice tea,sekersiz ice tea|s2710517|ku330 b200
+Enerji içeceği|enerji icecegi kutu,energy drink|s2710756|ku250|t
+Şekersiz enerji içeceği|sekersiz energy drink|s2710768|ku250
+Sporcu içeceği|powerade,gatorade,izotonik icecek|s2710771|si500|t
+Limonata|ev limonatasi,limonata sade|o1500144801659|b250|t
+Taze portakal suyu|portakal suyu,sikma portakal suyu,portakal suyu taze|s169098|b200
+Elma suyu|elma suyu yuzde yuz|s167771|b200
+Üzüm suyu|uzum suyu yuzde yuz|s2709325|b200
+Nar suyu|nar suyu taze|s167787|b200
+Domates suyu|domates suyu kutu|s2709728|b200
+Havuç suyu|havuc suyu taze|s2709683|b200
+Greyfurt suyu|greyfurt suyu taze|s167774|b200
+Vişne suyu (nektar)|visne suyu,visne nektari,visneli meyve suyu|o8690558027554|b200 ku200|t
+Şeftali suyu (nektar)|seftali suyu,seftali nektari,meyve suyu|o86900201|b200 ku200|t
+Kayısı suyu (nektar)|kayisi suyu,kayisi nektari|s2709341|b200 ku200|t
+Karışık meyve suyu|karisik meyve nektari,meyve nektari,atom hazir|o8690558013236|b200 ku200|t
+Cranberry suyu|kizilcik suyu,turna yemisi suyu|s171903|b200|t
+Smoothie|meyveli smoothie,smuti|s2705513|b300
+Hindistan cevizi suyu|coconut water|s2707572|b250
+Aloe vera içeceği|aloe vera|s2709833|b200|t
+Kombucha|kombu cayi,kombucha cayi|s2710509|b250
+Bira|beer,efes bira,fici bira,lager,efes,tuborg,bomonti|s168746|si500 ku330 b400|x
+Light bira|hafif bira|s2710617|si500 ku330|
+Rakı|yeni raki,tekirdag rakisi,aslan sutu,sek raki,raki duble,duble raki,raki sek|~171919|dbl45 si350|x
+Kırmızı şarap|sarap,kirmizi sarap kadeh|s173190|kad150|x
+Beyaz şarap|beyaz sarap kadeh|s174837|kad150|x
+Roze şarap|roze,pembe sarap|s171908|kad150|x
+Şampanya|kopuklu sarap,prosecco|~174837|kad120|x
+Votka|vodka|s174818|b40|x
+Viski|whisky,whiskey|s2710700|b40|x
+Cin|gin|s174815|b40|x
+Tekila|tequila,tekila shot|s2710705|b40|x
+Rom|rum|s174817|b40|x
+Cin tonik|gin tonic,cin tonic|s2710633|b250|x
+Kahve likörü|likor,kahlua|s2710625|b40|tx
+Whey protein (içecek, su ile)|protein shake,protein icecegi,protein kahve|o8690565019436|si500 b250
+@sos
+Ketçap|ketcap,kecap,ketchup,kecup|s2709733|k17 tk6|t
+Mayonez|mayoneyz,mayonez tam yagli|s171009|k14 tk5
+Light mayonez|mayonez light|s2710220|k15 tk5
+Hardal|hardal sos,mustard|s2710085|tk5 k15
+Ballı hardal sos|balli hardal,honey mustard|s2710202|k15
+Barbekü sos|bbq sos,barbeku,barbeku sosu|s2709750|k17|t
+Acı sos|aci biber sosu,tabasco,hot sauce|s174527|tk5
+Sriracha|siracha|s171186|tk6
+Soya sosu|soya sos|s2707442|k16
+Teriyaki sosu|teriyaki sos,teriyaki|s2707445|k18
+Ekşi tatlı sos|sweet chili,tatli eksi sos,aci tatli sos|s2710296|k18|t
+Ranch sos|renc sos,ranch|o8683130067796|k15
+Sezar sos|caesar sos,sezar sosu|s2710199|k15
+Bin ada sosu|thousand island,burger sos,hamburger sosu|s2710213|k16
+Tartar sos|tarator tartar|s2710173|k15
+Pesto sos|pesto|s171580|k15
+Cheddar sos|cedar sos,peynir sosu|o8690637921100|k15
+Domates sosu|makarna sosu,napoliten sos|s170054|k30 ks120
+Alfredo sos|alfredo sos|s2705809|k30
+Nar ekşisi|nar eksisi sos,nar eksili sos|o?nar eksi|k15 tk6
+Domates salçası|salca,domates salca|s170459|k16 tk7
+Biber salçası|biber salca|o?biber salca|k16 tk7
+Sirke|elma sirkesi,uzum sirkesi|s173469|k15
+Balzamik sirke|balsamik,balsamik sirke|s172241|k16
+Limon suyu|limon sosu,sikma limon|s167747|k15 tk5
+Zeytinyağı|zeytin yagi,sizma zeytinyagi,zeytinyag,zeytin yag|s171413|k14 tk5
+Ayçiçek yağı|aycicek yag,sivi yag,sivi yagi,aycicegi yagi,yag|s171025|k14 tk5
+Mısır yağı|misirozu yagi,misirozu,misirozu yag|s2710183|k14 tk5
+Kanola yağı|kanola|s172336|k14 tk5
+Fındık yağı|findik yag|s171427|k14 tk5
+Susam yağı|susam yag|s171016|k14 tk5
+Hindistan cevizi yağı|coconut oil|s171412|k14 tk5
+Sadeyağ|sade yag,sadeyag urfa,urfa yagi,ghee,urfa sadeyagi|s171314|k13 tk5
+Kuyruk yağı|ic yagi,kuyruk yag|~171400|k13
+Margarin|sana yag,margarin yag|o8691375673085|k14 tk5
+Şeker|toz seker,cay sekeri,beyaz seker|s169655|tk4 ck2 k12|t
+Küp şeker|kesme seker,kup seker tek|s169655|a3|t
+Esmer şeker|kahverengi seker|s168833|tk4 k12|t
+Pudra şekeri|pudra seker|s169656|k8|t
+Akçaağaç şurubu|maple syrup,akcaagac surubu|s169661|k20|t
+Agave şurubu|agave|s170277|k20|t
+Çikolata sosu|cikolatali sos|s2710276|k20|t
+Karamel sosu|karamel sos|o8694587138489|k20|t
+@malzeme
+Un|beyaz un,bugday unu|s169761|k8 b110
+Tam buğday unu|kepekli un|s168893|k8 b120
+Mısır unu|misirunu|s169697|k9 b120
+Pirinç unu|pirincunu|s169714|k9
+Çavdar unu|cavdar un|s168887|k8
+Nohut unu|nohut un|s174288|k8
+Badem unu|badem un|~170567|k7
+İrmik|irmik kuru|s168933|k11 b170
+Mısır nişastası|nisasta,bugday nisastasi|s169698|k8
+Galeta unu|ekmek kirintisi,panko|s174928|k8
+Bulgur (kuru)|pilavlik bulgur,koftelik bulgur,ince bulgur|s170688|k12 b160
+Pirinç (kuru)|baldo pirinc,osmancik pirinc,cig pirinc|s169760|k15 b185
+Makarna (kuru)|cig makarna,kuru makarna|s168927|p80 pk500
+Kinoa (kuru)|cig kinoa,kuru kinoa|s168874|k12
+Karabuğday (kuru)|cig karabugday|s170685|k12
+Kırmızı mercimek (kuru)|kirmizi mercimek,cig kirmizi mercimek|s174284|k13 b190
+Yeşil mercimek (kuru)|yesil mercimek,cig yesil mercimek|s172420|k13 b190
+Nohut (kuru)|cig nohut,kuru nohut|s173756|k13 b180
+Kuru fasulye (çiğ)|cig fasulye,cig kuru fasulye|s175202|k13 b180
+Barbunya (kuru)|cig barbunya,kuru barbunya|s175199|k13 b180
+Börülce (kuru)|kuru borulce|s175208|k13
+Aşurelik buğday|yarma,bugday,dovme bugday,asurelik|s168890|k13 b185
+Tarhana (kuru)|kuru tarhana,tarhana tozu,maras tarhanasi,maras tarhana|o?tarhana|k15
+Şehriye (kuru)|sehriye,tel sehriye|s168927|k12
+Kuru maya|maya,instant maya|s2710005|pk10|x
+Kabartma tozu|kabartma tozu paket|s172805|pk10|x
+Kakao|kakao tozu,toz kakao|s169593|k5 tk3|x
+Hazır nescafe tozu|granul kahve tozu|s171893|tk2|
+Kıyma (çiğ, orta yağlı)|kiyma,dana kiyma,cig kiyma|s174036|p100
+Kıyma (çiğ, az yağlı)|yagsiz kiyma,az yagli kiyma|s174030|p100
+Kuzu kıyma (çiğ)|kuzu kiyma|s174370|p100
+Dana kuşbaşı (çiğ)|cig kusbasi,kusbasi et cig|s171206|p100
+Tavuk kıyma (çiğ)|tavuk kiyma,pilic kiyma|s171116|p100
+Hindi kıyma (çiğ)|hindi kiyma|s171505|p100
+Domates|salkim domates,cherry domates,ceri domates,cig domates|s170457|a120 d20
+Kuru domates|domates kurusu|s168567|a5
+Salatalık|hiyar,cengelkoy salatalik,badem salatalik|s168409|a120 d8
+Yeşil biber|biber,sivri biber,carliston biber,carliston,dolmalik biber|s170427|a25 ks100
+Kırmızı biber|kapya biber,kapya,kirmizi kapya biber|s170108|a110
+Sarı biber|sari dolmalik biber|s169383|a150
+Acı biber|acili biber,aci sivri biber|s170497|a15
+Soğan|kuru sogan,sogan cig,beyaz sogan,mor sogan,kirmizi sogan|s170000|a110 d10
+Taze soğan|yesil sogan|s170005|a15
+Sarımsak|sarmisak,sarimsak dis|s169230|a3
+Patates (çiğ)|cig patates|s170026|a150
+Tatlı patates (çiğ)|cig tatli patates|s168482|a130
+Havuç|havuc cig,cig havuc|s170393|a70
+Patlıcan (çiğ)|cig patlican|s169228|a230
+Kabak (çiğ)|cig kabak,sakiz kabagi|s169291|a200
+Balkabağı (çiğ)|bal kabagi,balkabagi|s168448|ks115
+Ispanak (çiğ)|bebek ispanak,baby ispanak|s168462|ks30
+Marul|goebek marul,gobek marul,kivircik,kivircik marul,yedikule marul|s169247|ks50 a300
+Aysberg|iceberg,atom marul,aysberg marul|s169248|ks70
+Roka|roka demet|s169387|ks20 av10
+Tere|tere otu|s168407|ks25
+Su teresi|suteresi|s170068|ks30
+Semizotu|semiz otu,pirpirim cig|s169274|ks45
+Maydanoz|maydonoz|s170416|k4 av10
+Dereotu|dere otu|s172233|k3
+Taze nane|nane|s173475|k3
+Fesleğen|reyhan,taze feslegen|s172232|k3
+Taze kişniş|kisnis|s169997|k3
+Lahana (çiğ)|beyaz lahana,cig lahana,beyaz lahana cig|s169975|ks80
+Kırmızı lahana|mor lahana|s169977|ks80
+Pırasa (çiğ)|cig pirasa|s169246|a90
+Kereviz (çiğ)|cig kereviz|s170400|a250
+Sap kereviz|kereviz sapi|s169988|a40
+Turp|kirmizi turp,findik turp|s169276|a10 ks100
+Şalgam turpu|salgam koku|s170465|a120
+Pazı|pazi yapragi|s169991|a30
+Karalahana|kara lahana|s170406|ks40
+Kale|kivircik lahana|s168421|ks25
+Taze fasulye (çiğ)|yesil fasulye cig|s169961|ks100
+Bezelye (çiğ)||s170419|ks145
+Bamya (çiğ)|cig bamya|s169260|ks100
+Mantar (çiğ)|mantar,kultur mantari,cig mantar|s169251|a18 ks70
+Kuzugöbeği mantarı|kuzugobegi|s168423|a13
+Enginar (çiğ)|cig enginar|s169205|a120
+Rezene|rezene koku,arapsaci|s169385|a230
+Yer elması|yerelmasi|s169236|ks150|
+Isırgan otu|isirgan|~169819|ks90
+Hindiba|radika,karahindiba,aci marul|~169226|ks55
+Asma yaprağı (salamura)|asma yapragi,salamura yaprak,uzum yapragi,tokat yapragi|s169393|a4|
+Zencefil|taze zencefil|s169231|tk2 d2
+Karabiber|kara biber|s170931|ck2|x
+Kırmızı toz biber|toz biber,pul biber,pulbiber,isot,maras biberi,urfa biberi|s171329|ck2|x
+Kimyon|kimyon toz|s170923|ck2|
+Tarçın|tarcin toz|s171320|ck3|x
+Kekik|kuru kekik|s170938|ck1|x
+Kuru nane|nane kurusu|s172239|ck1|
+Zerdeçal|zerdacal|s172231|ck3|
+Tuz|sofra tuzu|s173468|ck6
+Whey protein tozu|whey,protein tozu,whey protein,whey tozu,protein toz,whey olcek|o8697448351874|olc30 k10
+Whey izolat|whey isolate,izole whey,isolate protein|o8682696881198|olc30
+Vegan protein tozu|bezelye proteini,vegan protein|o8697448351881|olc30
+Pirinç kreması (cream of rice)|cream of rice,rice cream,pirinc kremasi|o8683789571125|p50
+Yağsız soya unu|soya unu|s1104705|k8
+Toz içecek (oralet)|oralet,oralet tozu,toz icecek,elma cayi|~169655|p10|t

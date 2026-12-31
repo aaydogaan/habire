@@ -1,0 +1,1599 @@
+haslanmis-yumurta	usda	0	FDC 173424 Egg, whole, cooked, hard-boiled
+sahanda-yumurta	usda	0	FDC 173423 Egg, whole, cooked, fried
+pose-yumurta	usda	0	FDC 172186 Egg, whole, cooked, poached
+cirpilmis-yumurta	usda	0	FDC 172187 Egg, whole, cooked, scrambled
+omlet	usda	0	FDC 172185 Egg, whole, cooked, omelet
+kasarli-omlet	usda	0	FDC 2707208 Egg omelet or scrambled egg, with cheese, made with oil
+yumurta-aki	usda	0	FDC 172183 Egg, white, raw, fresh
+yumurta-sarisi	usda	0	FDC 172184 Egg, yolk, raw, fresh
+bildircin-yumurtasi	usda	0	FDC 2707178 Quail egg, canned
+siyah-zeytin	off	0	OFF 8690100001155  CEBEL Siyah Zeytin
+yesil-zeytin	usda	0	FDC 2710089 Olives, green
+biberli-yesil-zeytin	usda	0	FDC 2710091 Olives, stuffed
+zeytin-ezmesi	off	0	OFF medoid of 7: 8690982101745 Zeytin Ezmesi Plain Black Olive Paste
+bal	usda	0	FDC 169640 Honey
+tereyagi	usda	0	FDC 173410 Butter, salted
+cilek-receli	usda	0	FDC 169641 Jams and preserves
+visne-receli	usda	0	FDC 169641 Jams and preserves [PROXY]
+kayisi-receli	usda	0	FDC 170645 Jams and preserves, apricot
+gul-receli	usda	0	FDC 169641 Jams and preserves [PROXY]
+incir-receli	usda	0	FDC 169641 Jams and preserves [PROXY]
+portakal-receli	usda	0	FDC 168819 Marmalade, orange
+diyet-recel	usda	0	FDC 167706 Jams, preserves, marmalade, reduced sugar
+uzum-pekmezi	off	0	OFF medoid of 15: 8690120061344 Üzüm pekmezi
+keciboynuzu-pekmezi	off	0	OFF medoid of 5: 8690777400619 Keciboynuzu Pekmezi / Carob Molasses - 680 GR
+dut-pekmezi	off	0	OFF medoid of 3: 8690661081108 Dut Pekmezi Mulberry Molasses
+tahin	off	0	OFF medoid of 111: 8693638902314 Tahini
+findik-kremasi	usda	0	FDC 2710289 Chocolate hazelnut spread
+fistik-ezmesi	usda	0	FDC 324860 Peanut butter, smooth style, with salt
+sekersiz-fistik-ezmesi	off	0	OFF 8681630310015 Züber Züber 100% Peanut Butter 315 g
+badem-ezmesi-sekersiz	usda	0	FDC 2707533 Almond butter
+misir-gevregi	off	0	OFF 8690632074283 Nestlé Corn Flakes
+kakaolu-misir-gevregi	off	0	OFF 8690632048680 Nestlé Nesquik Nesquik Kakaolu Buğday ve Mısır Gevreği
+tam-tahilli-gevrek	off	0	OFF 8690632020297 Nestlé Nesfit Nesfit Karışık Meyveli Tam Tahıl ve Pirinç Gevreği
+granola	off	0	OFF medoid of 137: 8684992003854 GLUTENSİZ GRANOLA KAKAOLU & FINDIKLI
+musli	off	0	OFF 8690526094700 Eti Lifalif Müsli Kuru Meyveli ve Fındıklı
+yulaf-ezmesi	usda	0	FDC 173904 Cereals, oats, regular and quick, not fortified, dry
+yulaf-lapasi-su-ile	usda	0	FDC 2708381 Oatmeal, regular or quick, made with water, no added fat
+yulaf-kepegi	usda	1	FDC 168872 Oat bran, raw
+bugday-kepegi	usda	1	FDC 169722 Wheat bran, crude
+bugday-ruseymi	usda	0	FDC 2708477 Wheat germ
+pankek	usda	0	FDC 2708304 Pancakes, plain
+krep	usda	0	FDC 2708342 Crepe, plain
+fransiz-tostu	usda	0	FDC 2708331 French toast, NFS
+waffle-sade	usda	0	FDC 2708325 Waffle, plain
+cig-kofte-etsiz	off	0	OFF medoid of 30: 8690804371998 Etsiz çiğ köfte
+izgara-biftek	usda	0	FDC 168729 Beef, top sirloin, steak, separable lean and fat, trimmed to 1/8" fat, choice, cooked, broiled
+dana-bonfile-izgara	usda	0	FDC 168722 Beef, tenderloin, steak, separable lean and fat, trimmed to 1/8" fat, choice, cooked, broiled
+dana-antrikot-izgara	usda	0	FDC 171797 Beef, ground, 80% lean meat / 20% fat, patty, cooked, broiled [PROXY]
+dana-kontrfile-izgara	usda	0	FDC 169458 Beef, top sirloin, steak, separable lean and fat, trimmed to 0" fat, choice, cooked, broiled
+yagsiz-dana-eti-pismis	usda	0	FDC 170208 Beef, composite of trimmed retail cuts, separable lean only, trimmed to 0" fat, all grades, cooked
+haslama-dana-eti	usda	0	FDC 170616 Beef, chuck, arm pot roast, separable lean only, trimmed to 0" fat, select, cooked, braised
+dana-kaburga-pismis	usda	0	FDC 168613 Beef, rib, shortribs, separable lean and fat, choice, cooked, braised
+dana-dos-pismis	usda	0	FDC 169469 Beef, brisket, flat half, separable lean only, trimmed to 0" fat, select, cooked, braised
+dana-nuar	usda	0	FDC 168710 Beef, round, top round, steak, separable lean and fat, trimmed to 1/8" fat, choice, cooked, broiled
+dana-antrikot-yagsiz	usda	0	FDC 174701 Beef, ribeye filet, boneless, separable lean only, trimmed to 0" fat, all grades, cooked, grilled
+kuzu-pirzola	usda	0	FDC 174378 Lamb, rib, separable lean and fat, trimmed to 1/8" fat, choice, cooked, broiled
+kuzu-kulbasti	usda	0	FDC 172583 Lamb, Australian, imported, fresh, leg, sirloin chops, boneless, separable lean and fat, trimmed to 1/8" fat, cooked, broiled
+kuzu-but-firin	usda	0	FDC 174373 Lamb, leg, whole (shank and sirloin), separable lean and fat, trimmed to 1/8" fat, choice, cooked, roasted
+kuzu-kol-pismis	usda	0	FDC 172554 Lamb, shoulder, whole (arm and blade), separable lean and fat, trimmed to 1/8" fat, choice, cooked, braised
+kuzu-incik	usda	0	FDC 172482 Lamb, foreshank, separable lean and fat, trimmed to 1/4" fat, choice, cooked, braised
+kuzu-gerdan	usda	0	FDC 172554 Lamb, shoulder, whole (arm and blade), separable lean and fat, trimmed to 1/8" fat, choice, cooked, braised [PROXY]
+kuzu-tandir	usda	0	FDC 172497 Lamb, shoulder, whole (arm and blade), separable lean and fat, trimmed to 1/4" fat, choice, cooked, braised [PROXY]
+kuyu-kebabi	usda	0	FDC 172497 Lamb, shoulder, whole (arm and blade), separable lean and fat, trimmed to 1/4" fat, choice, cooked, braised [PROXY]
+kuzu-sis	usda	0	FDC 172509 Lamb, cubed for stew or kabob (leg and shoulder), separable lean only, trimmed to 1/4" fat, cooked, braised [PROXY]
+dana-ciger-tavada	usda	0	FDC 168626 Beef, variety meats and by-products, liver, cooked, braised
+kuzu-ciger	usda	0	FDC 172533 Lamb, variety meats and by-products, liver, cooked, pan-fried
+dana-dil-haslama	usda	0	FDC 170598 Beef, variety meats and by-products, tongue, cooked, simmered
+dana-iskembe-haslanmis	usda	0	FDC 174769 Beef, variety meats and by-products, tripe, cooked, simmered
+dana-pastirma	off	0	OFF medoid of 19: 8693407004423 Çemeni Sıyrılmış Dana Pastırma
+kavurma	off	0	OFF medoid of 9: 8690982017237 Dana Kavurma
+sucuk	off	0	OFF medoid of 40: 8695077016041 Dilimli Dana Sucuk
+hindi-sucuk	off	0	OFF medoid of 3: 8696425003195 Piliç Dilimli Sucuk
+dana-sosis	usda	0	FDC 323121 Frankfurter, beef, unheated
+pilic-sosis	off	0	OFF 8690451066797 Banvit Banvit Jumbo Chicken Sausage 330 g
+dana-salam	off	0	OFF 8697471727493 Namet Namet Macar salam 50
+hindi-salam	off	0	OFF 8690527011294 Pinar, Pınar Aç Bitir Hindi salam
+hindi-fume	off	0	OFF 8697471724379 Namet Namet 7/24 Smoked Turkey 60 g
+tavuk-fume	off	0	OFF 8696425019004 Lezita Aç Ye Piliç Füme
+fume-et	usda	0	FDC 170204 Beef, cured, pastrami
+hindi-pastirma	usda	0	FDC 172927 Pastrami, turkey
+kurutulmus-et-jerky	usda	0	FDC 167536 Snacks, beef jerky, chopped and formed
+tavsan-eti	usda	0	FDC 172522 Game meat, rabbit, domesticated, composite of cuts, cooked, roasted
+keci-eti-pismis	usda	0	FDC 175304 Game meat, goat, cooked, roasted
+kemik-iligi	usda	0	FDC 171400 Fat, beef tallow [PROXY]
+izgara-tavuk-gogsu	usda	0	FDC 171477 Chicken, broilers or fryers, breast, meat only, cooked, roasted
+cig-tavuk-gogsu	usda	0	FDC 2646170 Chicken, breast, boneless, skinless, raw
+tavuk-but-firin-derili	usda	0	FDC 173617 Chicken, broilers or fryers, leg, meat and skin, cooked, roasted
+tavuk-but-derisiz	usda	0	FDC 172388 Chicken, broilers or fryers, thigh, meat only, cooked, roasted
+tavuk-pirzola	usda	0	FDC 173625 Chicken, broilers or fryers, thigh, meat and skin, cooked, roasted
+tavuk-baget	usda	0	FDC 173612 Chicken, broilers or fryers, drumstick, meat and skin, cooked, roasted
+tavuk-kanat	usda	0	FDC 173630 Chicken, broilers or fryers, wing, meat and skin, cooked, roasted
+tavuk-cevirme	usda	0	FDC 171450 Chicken, broilers or fryers, meat and skin, cooked, roasted
+tavuk-haslama	usda	0	FDC 172389 Chicken, broilers or fryers, thigh, meat only, cooked, stewed
+tavuk-cigeri	usda	0	FDC 174491 Chicken, liver, all classes, cooked, pan-fried
+tavuk-tasligi	usda	0	FDC 171457 Chicken, gizzard, all classes, cooked, simmered
+tavuk-yuregi	usda	0	FDC 171059 Chicken, heart, all classes, cooked, simmered
+tavuk-nugget	off	0	OFF 8690451712496 Banvit Banvit Chicken Nuggets 700 g
+tavuk-sinitzel-hazir	off	0	OFF 8690451709830 Banvit Banvit Chicken Schnitzel 300 g
+kizarmis-tavuk-paneli	usda	0	FDC 170744 KFC, Fried Chicken, ORIGINAL RECIPE, Breast, meat and skin with breading
+tavuk-tenders	usda	0	FDC 172088 POPEYES, Mild Chicken Strips, analyzed 2006 [PROXY]
+hindi-gogsu	usda	0	FDC 174516 Turkey, retail parts, breast, meat only, cooked, roasted
+hindi-but	usda	0	FDC 2706125 Turkey, thigh, cooked, skin eaten
+ordek-kizarmis	usda	0	FDC 2706139 Duck, roasted, skin eaten
+kaz-eti-kars-kazi	usda	0	FDC 172414 Goose, domesticated, meat only, cooked, roasted
+bildircin	usda	0	FDC 169902 Quail, cooked, total edible
+izgara-somon	usda	0	FDC 175168 Fish, salmon, Atlantic, farmed, cooked, dry heat
+cig-somon	usda	0	FDC 175167 Fish, salmon, Atlantic, farmed, raw
+fume-somon	usda	0	FDC 2706292 Fish, salmon, smoked
+izgara-levrek	usda	0	FDC 173694 Fish, sea bass, mixed species, cooked, dry heat
+izgara-cipura	usda	0	FDC 173699 Fish, snapper, mixed species, cooked, dry heat [PROXY]
+alabalik	usda	0	FDC 173718 Fish, trout, rainbow, farmed, cooked, dry heat
+izgara-lufer	usda	0	FDC 174229 Fish, bluefish, cooked, dry heat
+izgara-palamut	usda	0	FDC 173707 Fish, tuna, fresh, bluefin, cooked, dry heat [PROXY]
+izgara-uskumru	usda	0	FDC 175120 Fish, mackerel, Atlantic, cooked, dry heat
+izgara-istavrit	usda	0	FDC 173674 Fish, mackerel, spanish, cooked, dry heat [PROXY]
+izgara-sardalya	usda	0	FDC 175117 Fish, herring, Atlantic, cooked, dry heat [PROXY]
+izgara-mezgit	usda	0	FDC 175161 Fish, whiting, mixed species, cooked, dry heat
+kalkan	usda	0	FDC 174245 Fish, turbot, european, cooked, dry heat
+dil-baligi	usda	0	FDC 174197 Fish, flatfish (flounder and sole species), cooked, dry heat
+barbun	usda	0	FDC 175124 Fish, mullet, striped, cooked, dry heat [PROXY]
+kefal	usda	0	FDC 175124 Fish, mullet, striped, cooked, dry heat
+inci-kefali-van	usda	0	FDC 175124 Fish, mullet, striped, cooked, dry heat [PROXY]
+kilic-baligi	usda	0	FDC 173704 Fish, swordfish, cooked, dry heat
+orkinos-ton-izgara	usda	0	FDC 173707 Fish, tuna, fresh, bluefin, cooked, dry heat
+morina	usda	0	FDC 171956 Fish, cod, Atlantic, cooked, dry heat
+sazan	usda	0	FDC 174185 Fish, carp, cooked, dry heat
+yayin-baligi	usda	0	FDC 175166 Fish, catfish, channel, farmed, cooked, dry heat
+sudak	usda	0	FDC 171997 Fish, pike, walleye, cooked, dry heat [PROXY]
+turna-baligi	usda	0	FDC 175127 Fish, pike, northern, cooked, dry heat
+mersin-baligi	usda	0	FDC 175148 Fish, sturgeon, mixed species, cooked, dry heat
+halibut	usda	0	FDC 169812 Fish, halibut, cooked, with skin (Alaska Native) [PROXY]
+fener-baligi	usda	0	FDC 171956 Fish, cod, Atlantic, cooked, dry heat [PROXY]
+mercan-baligi	usda	0	FDC 174241 Fish, scup, cooked, dry heat [PROXY]
+minekop-iskorpit-benzeri	usda	0	FDC 171993 Fish, drum, freshwater, cooked, dry heat [PROXY]
+yilan-baligi	usda	0	FDC 174194 Fish, eel, mixed species, cooked, dry heat
+ringa-baligi	usda	0	FDC 175117 Fish, herring, Atlantic, cooked, dry heat
+ton-baligi-yagli-suzulmus	usda	0	FDC 173708 Fish, tuna, light, canned in oil, drained solids
+ton-baligi-light-suda	usda	0	FDC 334194 Fish, tuna, light, canned in water, drained solids
+konserve-sardalya	usda	0	FDC 175139 Fish, sardine, Atlantic, canned in oil, drained solids with bone
+ancuez	usda	0	FDC 174183 Fish, anchovy, european, canned in oil, drained solids
+havyar	usda	0	FDC 2706332 Caviar
+karides-haslanmis	usda	0	FDC 175180 Crustaceans, shrimp, cooked
+paneli-karides	usda	0	FDC 171970 Crustaceans, shrimp, mixed species, cooked, breaded and fried
+ahtapot-haslanmis-izgara	usda	0	FDC 174249 Mollusks, octopus, common, cooked, moist heat
+midye-haslanmis	usda	0	FDC 174217 Mollusks, mussel, blue, cooked, moist heat
+yengec	usda	0	FDC 174205 Crustaceans, crab, blue, cooked, moist heat
+istakoz	usda	0	FDC 174209 Crustaceans, lobster, northern, cooked, moist heat
+kerevit	usda	0	FDC 175180 Crustaceans, shrimp, cooked [PROXY]
+istiridye	usda	0	FDC 2706351 Oysters, raw
+surimi	usda	0	FDC 174203 Crustaceans, crab, alaska king, imitation, made from surimi
+balik-koftesi-hazir-fish-stick	usda	0	FDC 174195 Fish, fish sticks, frozen, prepared
+haslanmis-brokoli	usda	0	FDC 169967 Broccoli, cooked, boiled, drained, without salt
+haslanmis-karnabahar	usda	0	FDC 170397 Cauliflower, cooked, boiled, drained, without salt
+haslanmis-ispanak	usda	0	FDC 168463 Spinach, cooked, boiled, drained, without salt
+haslanmis-patates	usda	0	FDC 170438 Potatoes, boiled, cooked in skin, flesh, without salt
+firin-patates	usda	0	FDC 170434 Potatoes, white, flesh and skin, baked
+patates-kizartmasi	usda	0	FDC 2709461 Potato, french fries, fast food
+haslanmis-havuc	usda	0	FDC 170394 Carrots, cooked, boiled, drained, without salt
+haslanmis-taze-fasulye	usda	0	FDC 169141 Beans, snap, green, cooked, boiled, drained, without salt
+haslanmis-kabak	usda	0	FDC 169292 Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt
+haslanmis-misir	usda	0	FDC 169999 Corn, sweet, yellow, cooked, boiled, drained, without salt
+konserve-misir	usda	0	FDC 169214 Corn, sweet, yellow, canned, whole kernel, drained solids
+haslanmis-pancar	usda	0	FDC 169146 Beets, cooked, boiled, drained
+haslanmis-kuskonmaz	usda	0	FDC 168390 Asparagus, cooked, boiled, drained
+haslanmis-bruksel-lahanasi	usda	0	FDC 2709883 Brussels sprouts, NS as to form, cooked
+firin-tatli-patates	usda	0	FDC 2709699 Sweet potato, baked, no added fat
+haslanmis-bezelye	usda	0	FDC 170420 Peas, green, cooked, boiled, drained, without salt
+haslanmis-enginar	usda	0	FDC 168386 Artichokes, (globe or french), cooked, boiled, drained, without salt
+patlican-haslanmis-kozlenmis	usda	0	FDC 169229 Eggplant, cooked, boiled, drained, without salt
+mantar-sote	usda	0	FDC 2709938 Mushrooms, NS as to form, cooked
+haslanmis-nohut	usda	0	FDC 173757 Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt
+haslanmis-mercimek	usda	0	FDC 172421 Lentils, mature seeds, cooked, boiled, without salt
+haslanmis-kuru-fasulye	usda	0	FDC 175203 Beans, white, mature seeds, cooked, boiled, without salt
+meksika-fasulyesi	usda	0	FDC 175194 Beans, kidney, red, mature seeds, cooked, boiled, without salt
+siyah-fasulye	usda	0	FDC 173735 Beans, black, mature seeds, cooked, boiled, without salt
+haslanmis-soya-fasulyesi	usda	0	FDC 174271 Soybeans, mature cooked, boiled, without salt
+edamame	usda	0	FDC 168411 Edamame, frozen, prepared
+haslanmis-kirik-bezelye	usda	0	FDC 172429 Peas, split, mature seeds, cooked, boiled, without salt
+aci-bakla-lupen-termiye	usda	0	FDC 172424 Lupins, mature seeds, cooked, boiled, without salt
+tofu	usda	0	FDC 172461 MORI-NU, Tofu, silken, firm [PROXY]
+tempeh	usda	0	FDC 174272 Tempeh
+mas-fasulyesi-kuru	usda	0	FDC 174256 Mung beans, mature seeds, raw
+haslanmis-pirinc-sade	usda	0	FDC 2708408 Rice, white, cooked, no added fat
+esmer-pirinc-pilavi	usda	0	FDC 2708414 Rice, brown, cooked, no added fat
+haslanmis-bulgur	usda	0	FDC 170287 Bulgur, cooked
+haslanmis-makarna	usda	0	FDC 168928 Pasta, cooked, unenriched, without added salt
+tam-bugday-makarna-haslanmis	usda	0	FDC 168910 Pasta, whole-wheat, cooked (Includes foods for USDA's Food Distribution Program)
+kinoa-haslanmis	usda	0	FDC 168917 Quinoa, cooked
+karabugday-haslanmis	usda	0	FDC 170686 Buckwheat groats, roasted, cooked
+kuskus-haslanmis	usda	0	FDC 169700 Couscous, cooked
+haslanmis-arpa	usda	0	FDC 170285 Barley, pearled, cooked
+haslanmis-siyez-kaplica-bugdayi	usda	0	FDC 169746 Spelt, cooked [PROXY]
+eriste-haslanmis	usda	0	FDC 169732 Noodles, egg, enriched, cooked
+yabani-pirinc	usda	0	FDC 168897 Wild rice, cooked
+mac-and-cheese	usda	0	FDC 2708811 Macaroni or noodles with cheese
+lazanya	usda	0	FDC 2708750 Lasagna with meat
+hazir-noodle-kuru	off	0	OFF 8680908020007 indomie Chicken Flavor Noodle
+beyaz-ekmek	usda	0	FDC 172675 Bread, french or vienna (includes sourdough)
+tam-bugday-ekmegi	usda	0	FDC 335240 Bread, whole-wheat, commercially prepared
+kepekli-ekmek	off	0	OFF 8690698512835 Uno Bran Bread
+cavdar-ekmegi	usda	0	FDC 172684 Bread, rye
+cok-tahilli-ekmek	usda	0	FDC 168013 Bread, multi-grain (includes whole-grain)
+eksi-mayali-ekmek	usda	0	FDC 172675 Bread, french or vienna (includes sourdough) [PROXY]
+tost-ekmegi	off	0	OFF 8690698511661 Uno Tost Ekmeği
+kizarmis-ekmek	usda	0	FDC 174911 Bread, french or vienna, toasted (includes sourdough)
+glutensiz-ekmek	usda	0	FDC 168009 Schar, Gluten-Free, Wheat-Free, Classic White Bread
+yulafli-ekmek	usda	0	FDC 172676 Bread, oat bran
+proteinli-ekmek	off	0	OFF 8690698511678 uno premium
+hamburger-ekmegi	usda	0	FDC 172796 Rolls, hamburger or hotdog, plain
+sandvic-ekmegi	usda	0	FDC 172796 Rolls, hamburger or hotdog, plain [PROXY]
+pita-ekmegi	usda	0	FDC 174915 Bread, pita, white, enriched
+lavas	off	0	OFF medoid of 53: 8695077127723 Lavaş
+tortilla	usda	0	FDC 175037 Tortillas, ready-to-bake or -fry, flour, refrigerated
+yufka-ekmegi	off	0	OFF medoid of 36: 8699032005514 Yufka Ekmeği Tandır Lavaş
+ramazan-pidesi	usda	0	FDC 174915 Bread, pita, white, enriched [PROXY]
+bazlama	usda	0	FDC 174915 Bread, pita, white, enriched [PROXY]
+misir-ekmegi	usda	0	FDC 174910 Bread, cornbread, prepared from recipe, made with low fat (2%) milk
+simit	off	0	OFF medoid of 11: 8681925066344 Simit
+galeta	off	0	OFF 8690698512217 Uno Grissuno
+etimek	usda	0	FDC 174981 Crackers, rusk toast
+cavdar-kitir-ekmek	usda	0	FDC 172739 Crackers, crispbread, rye
+pirinc-patlagi	usda	0	FDC 168855 Snacks, rice cakes, brown rice, rye
+kruvasan	usda	0	FDC 174987 Croissants, butter
+bagel	usda	0	FDC 175049 Bagels, plain, enriched, without calcium propionate (includes onion, poppy, sesame)
+milfoy-hamuru	usda	0	FDC 174987 Croissants, butter [PROXY]
+baget-ekmek	usda	0	FDC 172675 Bread, french or vienna (includes sourdough)
+ciabatta	usda	0	FDC 172675 Bread, french or vienna (includes sourdough) [PROXY]
+kornison-tursu	usda	0	FDC 168558 Pickles, cucumber, dill or kosher dill
+salatalik-tursusu	usda	0	FDC 169379 Pickles, cucumber, sour
+lahana-tursusu	usda	0	FDC 169279 Sauerkraut, canned, solids and liquids [PROXY]
+kirmizi-lahana-tursusu	usda	0	FDC 2710076 Cabbage, red, pickled [PROXY]
+biber-tursusu	usda	0	FDC 169766 Peppers, hot pickled, canned
+tatli-biber-tursusu	usda	0	FDC 2710095 Peppers, hot, pickled [PROXY]
+jalapeno-tursusu	usda	0	FDC 170080 Peppers, jalapeno, canned, solids and liquids
+pancar-tursusu	usda	0	FDC 2710071 Beets, pickled [PROXY]
+havuc-tursusu	usda	0	FDC 2710095 Peppers, hot, pickled [PROXY]
+karisik-tursu	off	0	OFF medoid of 13: 8690777125284 Karisik Tursu
+kapari	usda	0	FDC 168558 Pickles, cucumber, dill or kosher dill [PROXY]
+kozlenmis-biber	usda	0	FDC 2709801 Peppers, sweet, red, raw [PROXY]
+humus	usda	0	FDC 2707402 Hummus, plain
+falafel	off	0	OFF 8690612417260 Superfresh Falafel
+guacamole	usda	0	FDC 2709307 Guacamole, NFS
+coleslaw	usda	0	FDC 2709815 Coleslaw
+ton-balikli-mayonezli-salata	usda	0	FDC 175160 Fish, tuna salad
+yaprak-sarma-konserve	off	0	OFF 8690575052911 Tamek Feuilles de Vigne Farcies au Riz
+hamburger	usda	0	FDC 170693 Fast foods, hamburger; single, regular patty; plain
+cizburger	usda	0	FDC 170690 Fast foods, cheeseburger; single, regular patty; plain
+buyuk-hamburger-cift-kofte	usda	0	FDC 2706936 Double hamburger, on white bun, 2 small patties
+big-mac	usda	0	FDC 170720 McDONALD'S, BIG MAC
+mcchicken	usda	0	FDC 173305 McDONALD'S, McCHICKEN Sandwich
+mcdonald-s-hamburger	usda	0	FDC 170717 McDONALD'S, Hamburger
+mcdonald-s-cheeseburger	usda	0	FDC 170320 McDONALD'S, Cheeseburger
+whopper	usda	0	FDC 170727 BURGER KING, WHOPPER, no cheese
+mcdonald-s-patates	usda	0	FDC 170721 McDONALD'S, french fries
+tavuk-burger	usda	0	FDC 2707008 Chicken fillet sandwich, fried, on white bun
+balik-burger	usda	0	FDC 2707026 Fish sandwich, NFS
+vejetaryen-burger	usda	0	FDC 2707481 Veggie burger, on bun
+sogan-halkasi	usda	0	FDC 2710055 Fried onion rings
+peynirli-pizza	usda	0	FDC 172047 LITTLE CAESARS 14" Original Round Cheese Pizza, Regular Crust
+sucuklu-pizza	usda	0	FDC 172048 LITTLE CAESARS 14" Original Round Pepperoni Pizza, Regular Crust
+ince-hamur-pizza	usda	0	FDC 2708676 White pizza, cheese, thin crust [PROXY]
+taco	usda	0	FDC 2708515 Taco, corn tortilla, beef, cheese
+burrito	usda	0	FDC 2708534 Burrito, NFS
+nachos	usda	0	FDC 2708576 Nachos, NFS
+quesadilla	usda	0	FDC 2708590 Quesadilla, NFS
+sushi	usda	0	FDC 2708965 Sushi roll tuna
+california-roll	usda	0	FDC 2708961 Sushi roll, California
+cin-pilavi	usda	0	FDC 2708952 Rice, fried, NFS
+tavuk-durum-izgara	usda	0	FDC 2707017 Chicken fillet wrap sandwich, grilled, from fast food [PROXY]
+elma	usda	0	FDC 1105781 Apples, gala, with skin, raw
+armut	usda	0	FDC 169118 Pears, raw
+muz	usda	0	FDC 173944 Bananas, raw
+portakal	usda	0	FDC 169097 Oranges, raw, all commercial varieties
+mandalina	usda	0	FDC 169105 Tangerines, (mandarin oranges), raw
+greyfurt	usda	0	FDC 2709165 Grapefruit, raw
+limon	usda	0	FDC 167746 Lemons, raw, without peel
+uzum	usda	0	FDC 174683 Grapes, red or green (European type, such as Thompson seedless), raw
+cilek	usda	0	FDC 167762 Strawberries, raw
+kiraz	usda	0	FDC 171719 Cherries, sweet, raw
+visne	usda	0	FDC 173954 Cherries, sour, red, raw
+kayisi	usda	0	FDC 171697 Apricots, raw
+seftali	usda	0	FDC 325430 Peaches, yellow, raw
+nektarin	usda	0	FDC 169914 Nectarines, raw
+erik	usda	0	FDC 169949 Plums, raw
+yesil-erik-can-erik	usda	0	FDC 169949 Plums, raw [PROXY]
+karpuz	usda	0	FDC 167765 Watermelon, raw
+kavun	usda	0	FDC 169911 Melons, honeydew, raw
+incir	usda	0	FDC 173021 Figs, raw
+nar	usda	0	FDC 169134 Pomegranates, raw
+kivi	usda	0	FDC 168153 Kiwifruit, green, raw
+ananas	usda	0	FDC 169124 Pineapple, raw, all varieties
+ananas-konserve	usda	0	FDC 2709262 Pineapple, canned, in syrup
+mango	usda	0	FDC 169910 Mangos, raw
+avokado	usda	0	FDC 171706 Avocados, raw, California
+yaban-mersini	usda	0	FDC 171711 Blueberries, raw
+ahududu	usda	0	FDC 167755 Raspberries, raw
+bogurtlen	usda	0	FDC 173946 Blackberries, raw
+turna-yemisi-taze	usda	0	FDC 171722 Cranberries, raw [PROXY]
+dut	usda	0	FDC 169913 Mulberries, raw
+trabzon-hurmasi	usda	0	FDC 169941 Persimmons, japanese, raw
+yenidunya	usda	0	FDC 169908 Loquats, raw
+ayva	usda	0	FDC 168163 Quinces, raw
+musmula	usda	0	FDC 169908 Loquats, raw [PROXY]
+papaya	usda	0	FDC 169926 Papayas, raw
+carkifelek	usda	0	FDC 2709248 Passion fruit, raw
+lici	usda	0	FDC 169086 Litchis, raw
+ejder-meyvesi	usda	0	FDC 2709234 Dragon fruit
+bektasi-uzumu	usda	0	FDC 173030 Gooseberries, raw
+altin-cilek	usda	0	FDC 173043 Groundcherries, (cape-gooseberries or poha), raw
+murver	usda	0	FDC 171727 Elderberries, raw
+kusburnu	usda	0	FDC 168998 Rose Hips, wild (Northern Plains Indians) [PROXY]
+hunnap	usda	0	FDC 168152 Jujube, Chinese, fresh, dried
+hurma	usda	0	FDC 168191 Dates, medjool
+kuru-hurma-kucuk	usda	0	FDC 171726 Dates, deglet noor
+kuru-incir	usda	0	FDC 326905 Figs, dried, uncooked
+kuru-kayisi	usda	0	FDC 173941 Apricots, dried, sulfured, uncooked
+kuru-erik	usda	0	FDC 168162 Plums, dried (prunes), uncooked
+kuru-uzum	usda	0	FDC 168165 Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)
+kus-uzumu	usda	0	FDC 171724 Currants, zante, dried
+kuru-dut	off	0	OFF 8695876200122 Peyman Peyman dut kurusu
+kuru-elma	usda	0	FDC 171691 Apples, dried, sulfured, uncooked
+kuru-turna-yemisi	usda	0	FDC 171723 Cranberries, dried, sweetened (Includes foods for USDA's Food Distribution Program)
+muz-kurusu-toz	usda	0	FDC 173945 Bananas, dehydrated, or banana powder
+hindistan-cevizi-taze	usda	0	FDC 170169 Nuts, coconut meat, raw
+seftali-kompostosu-konserve	usda	0	FDC 169112 Peaches, canned, heavy syrup pack, solids and liquids
+elma-puresi-sekersiz	usda	0	FDC 167772 Applesauce, canned, unsweetened, with added ascorbic acid
+ceviz	usda	0	FDC 170187 Nuts, walnuts, english
+tam-ceviz-ici-yarim	usda	0	FDC 170187 Nuts, walnuts, english
+findik	usda	0	FDC 170581 Nuts, hazelnuts or filberts
+kavrulmus-findik	usda	0	FDC 170583 Nuts, hazelnuts or filberts, dry roasted, without salt added
+badem	usda	0	FDC 170567 Nuts, almonds
+kavrulmus-badem	usda	0	FDC 2707487 Almonds, salted
+antep-fistigi	usda	0	FDC 169426 Nuts, pistachio nuts, dry roasted, with salt added
+antep-fistigi-ici-cig	usda	0	FDC 170184 Nuts, pistachio nuts, raw
+yer-fistigi	usda	0	FDC 173806 Peanuts, all types, dry-roasted, without salt
+cig-yer-fistigi	usda	0	FDC 2515376 Peanuts, raw
+kaju	usda	0	FDC 169421 Nuts, cashew nuts, dry roasted, with salt added
+cig-kaju	usda	0	FDC 170162 Nuts, cashew nuts, raw
+ay-cekirdegi	off	0	OFF 8690787261033 Tadım Roasted sunflower
+ay-cekirdegi-ici	usda	0	FDC 170562 Seeds, sunflower seed kernels, dried
+kabak-cekirdegi	off	0	OFF 8690787141038 Tadim Pépins De Courge 200g
+kabak-cekirdegi-ici	usda	0	FDC 170556 Seeds, pumpkin and squash seed kernels, dried
+karisik-kuruyemis	usda	0	FDC 170585 Nuts, mixed nuts, dry roasted, with peanuts, without salt added
+karisik-cig-kuruyemis	usda	0	FDC 2707505 Mixed nuts, unroasted
+karisik-kuruyemis-ve-kuru-meyve	usda	0	FDC 2707574 Trail mix, NFS
+leblebi	off	0	OFF medoid of 20: 8690787161029 Tuzlu Sarı Leblebi
+beyaz-leblebi	usda	0	FDC 173756 Chickpeas (garbanzo beans, bengal gram), mature seeds, raw [PROXY]
+soslu-misir-kavrulmus	usda	0	FDC 2708195 Corn nuts
+kestane-kebap	usda	0	FDC 170190 Nuts, chestnuts, european, roasted
+haslanmis-kestane	usda	0	FDC 170575 Nuts, chestnuts, european, raw, peeled [PROXY]
+cam-fistigi	usda	0	FDC 170591 Nuts, pine nuts, dried
+brezilya-cevizi	usda	0	FDC 170569 Nuts, brazilnuts, dried, unblanched
+pikan-cevizi	usda	0	FDC 170182 Nuts, pecans
+makademya	usda	0	FDC 170178 Nuts, macadamia nuts, raw
+susam	usda	0	FDC 170150 Seeds, sesame seeds, whole, dried
+keten-tohumu	usda	0	FDC 169414 Seeds, flaxseed
+chia-tohumu	usda	0	FDC 170554 Seeds, chia seeds, dried
+hashas-tohumu	usda	0	FDC 171330 Spices, poppy seed
+hindistan-cevizi-rendesi-taze	usda	0	FDC 170169 Nuts, coconut meat, raw [PROXY]
+tam-yagli-sut	usda	0	FDC 171265 Milk, whole, 3.25% milkfat, with added vitamin D
+yarim-yagli-sut	off	0	OFF 8690767670053 Sütaş Sütaş süt 1 litre yarım yağlı
+yagsiz-sut	usda	0	FDC 169868 Milk, fluid, nonfat, calcium fortified (fat free or skim)
+laktozsuz-sut	off	0	OFF 8690565005538 Pınar Denge Laktozsuz Yarım Yağlı UHT Süt
+keci-sutu	usda	0	FDC 171278 Milk, goat, fluid, with added vitamin D
+koyun-sutu	usda	0	FDC 170882 Milk, sheep, fluid
+cikolatali-sut	off	0	OFF 8692971478791 İçim İçim İçimino Chocolate Milk 180 ml
+cilekli-sut	off	0	OFF 8690565022054 Pınar Pınar Kido süt 180 çilek
+muzlu-sut	off	0	OFF 8690565022085 Pınar Kido muzlu süt
+proteinli-sut	off	0	OFF 8692971435619 İçim Fit protein
+yogurt	usda	0	FDC 171284 Yogurt, plain, whole milk
+yarim-yagli-yogurt	off	0	OFF 8680181052801 Torku Yarım Yağlı Yoğurt
+light-yogurt	usda	0	FDC 170887 Yogurt, plain, skim milk
+suzme-yogurt	off	0	OFF medoid of 24: 8695077013033 Dost süzme yoğurt
+yagsiz-suzme-yogurt	usda	0	FDC 330137 Yogurt, Greek, plain, nonfat
+kaymakli-yogurt	off	0	OFF 8691316521666 Eker Eker Kaymaklı Tava Yogurt 1 kg
+manda-yogurdu	usda	0	FDC 170882 Milk, sheep, fluid [PROXY]
+meyveli-yogurt	off	0	OFF 8696368011929 Danone Orman meyveli yoğurt
+probiyotik-yogurt	off	0	OFF 8696368011332 Activia Probiotic Plain Yogurt
+ayran	off	0	OFF 8690767671081 Sütaş Sütaş ayran
+kefir	off	0	OFF 8692886310711 Altınkılıç Kefir Sade Şeker İlavesiz
+meyveli-kefir	off	0	OFF 8691316521628 Eker Eker Strawberry Kefir 200 ml
+beyaz-peynir	off	0	OFF medoid of 47: 8695077027757 Beyaz peynir
+light-beyaz-peynir	off	0	OFF 8690565021149 Pınar Yarım Yağlı %30 Daha Az Tuzlu Süzme Peynir
+suzme-peynir	off	0	OFF 8690767675225 Sütaş Sütaş Strained Cheese 250 g
+ezine-peyniri	off	0	OFF 8691225153521 Tahsildaroğlu Keçi Sütü Ağırlıklı Ezine Peyniri
+kasar-peyniri	off	0	OFF medoid of 78: 8680181158275 Kaşar Peyniri Tam Yagli
+light-kasar	off	0	OFF 8690843097194 Bahçıvan Laktozsuz Dilimli Tost Peyniri
+eski-kasar	off	0	OFF medoid of 3: 8698686746231 Fesleğenli Eski Kaşar Peyniri
+kars-gravyeri	usda	0	FDC 171242 Cheese, gruyere
+tulum-peyniri	usda	0	FDC 173433 Cheese, goat, semisoft type [PROXY]
+lor-peyniri	usda	0	FDC 171248 Cheese, ricotta, part skim milk [PROXY]
+cokelek	usda	0	FDC 2705753 Cheese, cottage, dry curd [PROXY]
+hellim	off	0	OFF 8690843097163 Bahçıvan Bahçıvan Halloumi Cheese 225 g
+dil-peyniri	off	0	OFF 8691225155464 tahsildaroglu dil peyniri
+orgu-peyniri	off	0	OFF medoid of 3: 8682214706606 Mis örgü Peyniri
+cecil-peyniri	off	0	OFF medoid of 13: 8690843095602 Bahçıvan Çeçil Cheese 200 g
+van-otlu-peyniri	usda	0	FDC 2705714 Cheese, Feta [PROXY]
+mihalic-peyniri	usda	0	FDC 171249 Cheese, romano [PROXY]
+obruk-peyniri	usda	0	FDC 172175 Cheese, blue [PROXY]
+kolot-peyniri	usda	0	FDC 170847 Cheese, mozzarella, part skim milk [PROXY]
+antep-peyniri	usda	0	FDC 172223 Cheese, fresh, queso fresco [PROXY]
+krem-peynir	off	0	OFF 8690565006702 Pınar Pınar Fresh Cream Cheese
+ucgen-peynir	usda	0	FDC 171254 Cheese spread, pasteurized process, American [PROXY]
+labne	off	0	OFF 8690565006832 Pinar Pinar Labneh 180 g
+mozzarella	usda	0	FDC 170845 Cheese, mozzarella, whole milk
+cedar	usda	0	FDC 328637 Cheese, cheddar
+parmesan	usda	0	FDC 170848 Cheese, parmesan, hard
+gouda	usda	0	FDC 171241 Cheese, gouda
+edam	usda	0	FDC 173419 Cheese, edam
+emmental	usda	0	FDC 326135 Cheese, swiss
+rokfor	usda	0	FDC 172175 Cheese, blue
+brie	usda	0	FDC 172177 Cheese, brie
+kamember	usda	0	FDC 172178 Cheese, camembert
+ricotta	usda	0	FDC 323444 Cheese, ricotta, whole milk
+mascarpone	usda	0	FDC 173418 Cheese, cream [PROXY]
+cottage-cheese	usda	0	FDC 172179 Cheese, cottage, creamed, large or small curd
+quark	off	0	OFF 8692095344392 SEK Quark sade
+sut-kremasi	off	0	OFF 8681324005968 Sütaş Krema
+krem-santi-hazirlanmis	usda	0	FDC 170860 Cream, whipped, cream topping, pressurized
+eksi-krema	usda	0	FDC 171257 Cream, sour, cultured
+kaymak	off	0	OFF 8691316520546 Eker Eker Kaymak 200 g
+sut-tozu	usda	0	FDC 170876 Milk, dry, whole, with added vitamin D
+suzme-sut-tozu-yagsiz	usda	0	FDC 171273 Milk, dry, nonfat, calcium reduced
+yogunlastirilmis-sut-sekerli	usda	0	FDC 2705402 Milk, condensed, sweetened
+badem-sutu-sekersiz	off	0	OFF 8682983760083 Nilky Almond Şekersiz
+yulaf-sutu	off	0	OFF 8682983760038 Nilky Oat Milk
+soya-sutu	usda	0	FDC 2705405 Soy milk, unsweetened
+hindistan-cevizi-sutu-icecek	off	0	OFF 8682983760540 Nilky Hindistan Cevizi Sütü
+findik-sutu	off	0	OFF 8682009080072 Fomilk Fomilk Unsweetened Hazelnut Drink 1 L
+cevizli-baklava	usda	0	FDC 2708044 Baklava [PROXY]
+sutlac-hazir	off	0	OFF medoid of 6: 8690629229641 Sutlaç
+supangle	off	0	OFF medoid of 6: 8690770325360 Pakmaya Supangle 138 g
+kazandibi	off	0	OFF medoid of 5: 8699118019435 Kazandibi
+cikolatali-puding	usda	0	FDC 2705679 Pudding, chocolate, NFS
+vanilyali-puding	usda	0	FDC 169608 Puddings, vanilla, ready-to-eat
+tiramisu	usda	0	FDC 2705702 Tiramisu
+cheesecake	usda	0	FDC 2707861 Cheesecake, plain
+meyveli-cheesecake	usda	0	FDC 2707862 Cheesecake, fruit
+brownie	usda	0	FDC 2707904 Cookie, brownie, without icing
+havuclu-kek	usda	0	FDC 2707859 Cake or cupcake, carrot
+pandispanya	usda	0	FDC 172707 Cake, sponge, prepared from recipe
+ekler	usda	0	FDC 167534 Cream puff, eclair, custard or cream filled, iced
+elmali-turta	usda	0	FDC 2707995 Pie, apple
+donut	usda	0	FDC 174992 Doughnuts, cake-type, plain, sugared or glazed
+cikolatali-donut	usda	0	FDC 174991 Doughnuts, cake-type, plain, chocolate-coated or frosted
+vanilyali-dondurma	usda	0	FDC 167575 Ice creams, vanilla
+cikolatali-dondurma	usda	0	FDC 168809 Ice creams, chocolate
+maras-dondurmasi	off	0	OFF 8690637894091 Algida Sade Dövme (Yasal olarak Dondurma diyemiyorlar)
+meyveli-sorbe	usda	0	FDC 167577 Sherbet, orange
+donmus-yogurt	usda	0	FDC 2705451 Frozen yogurt, NFS
+tahin-helvasi	off	0	OFF medoid of 34: 8690710143689 Tahin Helva Halva
+kakaolu-tahin-helvasi	off	0	OFF 8690710001811 Koska Koska Kakaolu Tahin Helvasi
+antep-fistikli-helva	off	0	OFF medoid of 13: 8680518477079 Antep Fıstıklı Helva
+pismaniye	off	0	OFF 8690710137411 Koska Pismaniye
+lokum	off	0	OFF medoid of 87: 8690123813544 Lokum
+fistikli-lokum	off	0	OFF 8690710009060 Koska Turkish Delight
+cezerye	off	0	OFF medoid of 4: 8697415554970 Cezerye yaprak
+cevizli-sucuk-kome	usda	0	FDC 2710355 Candy, nougat with nuts [PROXY]
+pestil	off	0	OFF medoid of 6: 8699237142878 Rulo pestil
+marshmallow	usda	0	FDC 167995 Candies, marshmallows
+krem-karamel	usda	0	FDC 167574 Desserts, flan, caramel custard, prepared-from-recipe
+jole	usda	0	FDC 169596 Gelatin desserts, dry mix, prepared with water
+patates-cipsi	usda	0	FDC 2709422 Potato chips, plain
+firinlanmis-patates-cipsi	usda	0	FDC 2709434 Potato chips, baked, plain
+misir-cipsi	usda	0	FDC 2708204 Tortilla chips, flavored
+tuzlu-cubuk-kraker	usda	0	FDC 2708248 Pretzels, hard, NFS
+tuzlu-kraker	usda	0	FDC 174982 Crackers, standard snack-type, regular
+patlamis-misir-yagsiz	usda	0	FDC 167959 Snacks, popcorn, air-popped
+patlamis-misir	usda	0	FDC 169861 Snacks, popcorn, home-prepared, oil-popped, unsalted
+karamelli-patlamis-misir	usda	0	FDC 2708239 Popcorn, caramel coated
+biskuvi	off	0	OFF 8690504017264 Ülker ülker Pötibör Bisküvi
+kremali-biskuvi	usda	0	FDC 172720 Cookies, chocolate sandwich, with extra creme filling
+yulafli-biskuvi	off	0	OFF 8690526082004 Eti Whola Digestive Biscuits Classic
+kepekli-biskuvi	off	0	OFF 86926249 Eti Limon Lifli Kepekli Bisküvi
+cikolatali-gofret	off	0	OFF 8690526016573 Eti Chocolate Gofret
+kremali-gofret	usda	0	FDC 172736 Cookies, sugar wafers with creme filling, regular
+damla-cikolatali-kurabiye	usda	0	FDC 2707909 Cookie, chocolate chip
+sutlu-cikolata	usda	0	FDC 167587 Candies, milk chocolate
+bitter-cikolata	usda	0	FDC 170274 Candies, chocolate, dark, NFS (45-59% cacao solids 90%; 60-69% cacao solids 5%; 70-85% cacao solids 5%)
+bitter-cikolata-70	usda	0	FDC 170273 Chocolate, dark, 70-85% cacao solids
+beyaz-cikolata	usda	0	FDC 167571 Candies, white chocolate
+fistikli-cikolata	usda	0	FDC 168754 Candies, milk chocolate, with almonds
+dubai-cikolatasi	off	0	OFF 8690504143727 Ülker Ülker Dubai-Style Chocolate with Pistachio and Kadayif 93 g
+karamel	usda	0	FDC 167974 Candies, caramels
+akide-sekeri	usda	0	FDC 2710360 Candy, hard
+jelibon	off	0	OFF 8691216020627 Haribo Haribo Altin Ayicik / Goldbaren - 80 Gr
+pamuk-seker	usda	0	FDC 2710363 Candy, cotton
+sakiz-sekerli	usda	0	FDC 168771 Chewing gum
+susam-bari-sekerli	usda	0	FDC 169588 Candies, sesame crunch
+yer-fistikli-bar	usda	0	FDC 169585 Candies, peanut bar
+granola-bar	usda	0	FDC 2708101 Cereal or Granola bar, NFS
+protein-bar	off	0	OFF 8681630146010 Züber Hi Protein Bar
+kuruyemis-bari	off	0	OFF 8684207695683 Fellas Fındıklı Kakaolu Kuruyemiş Bar
+meyve-bari-seker-ilavesiz	off	0	OFF 8681630101019 Züber Züber Pistachio Chocolate Fruit Bar 40 g
+nohut-cipsi	off	0	OFF 8681630410197 Züber Noutos Yoğurt ve Mevsim Yeşillikleri Çeşnili Fırınlanmış Nohut Cipsi
+mercimek-cipsi	off	0	OFF medoid of 3: 8684952889009 Chili Lime Çeşnili Fırınlanmış Mercimek Çipsi
+pirinc-misir-patlagi-glutensiz	off	0	OFF 8683347032570 wefood Glutensiz Çok Tahıllı Patlak
+meyveli-gofret	off	0	OFF 8690526095264 Eti Hosbes Wafer With Strawberry Cream
+su	usda	0	FDC 2710707 Water, tap
+maden-suyu	off	0	OFF 8692813005574 KIZILAY DOĞAL MADEN SUYU
+limonlu-soda	off	0	OFF 8691381000547 Beypazari Limonlu Maden suyu
+cay	usda	0	FDC 2710517 Tea, iced, brewed, black, unsweetened [PROXY]
+yesil-cay	usda	0	FDC 171917 Beverages, tea, green, brewed, regular
+bitki-cayi	usda	0	FDC 171946 Beverages, tea, hibiscus, brewed [PROXY]
+hibiskus-cayi	usda	0	FDC 171946 Beverages, tea, hibiscus, brewed
+turk-kahvesi-sade	usda	0	FDC 2710375 Coffee, brewed [PROXY]
+turk-kahvesi-orta-sekerli	usda	0	FDC 2710377 Coffee, Turkish
+filtre-kahve	usda	0	FDC 2710375 Coffee, brewed
+espresso	usda	0	FDC 2710378 Coffee, espresso
+cozunebilir-kahve-sade	usda	0	FDC 174130 Beverages, coffee, instant, regular, prepared with water
+cappuccino	usda	0	FDC 2710472 Coffee, Cappuccino
+latte	usda	0	FDC 2710386 Coffee, Latte
+mocha	usda	0	FDC 2710410 Coffee, Cafe Mocha
+macchiato	usda	0	FDC 2710382 Coffee, macchiato
+buzlu-latte	usda	0	FDC 2710431 Coffee, Iced Latte
+buzlu-mocha	usda	0	FDC 2710443 Coffee, Iced Cafe Mocha
+buzlu-americano	usda	0	FDC 2710428 Iced Coffee, brewed
+frappe	usda	0	FDC 2710398 Frozen coffee drink
+sicak-cikolata	usda	0	FDC 2705472 Hot chocolate / cocoa, NFS
+salep	off	0	OFF 8690629432126 Dr. Oetker Dr Oetker Salep
+boza	off	0	OFF 8682392110219 Vefa Boza
+salgam	off	0	OFF 8693354001094 DOĞANAY doganay salgam
+tursu-suyu	usda	0	FDC 168558 Pickles, cucumber, dill or kosher dill [PROXY]
+kola	usda	0	FDC 174852 Beverages, carbonated, cola, regular
+sekersiz-kola	off	0	OFF 5000112664881 Coca-Cola Coca-Cola Zero Sugar
+gazoz	usda	0	FDC 173205 Beverages, carbonated, lemon-lime soda, no caffeine
+portakalli-gazoz	usda	0	FDC 174854 Beverages, carbonated, orange
+soguk-cay	off	0	OFF 8690105014594 çaykur didi Şeftali Aromalı Soğuk Çay
+sekersiz-soguk-cay	usda	0	FDC 2710517 Tea, iced, brewed, black, unsweetened
+enerji-icecegi	usda	0	FDC 2710756 Energy Drink
+sekersiz-enerji-icecegi	usda	0	FDC 2710768 Energy drink, sugar free
+sporcu-icecegi	usda	0	FDC 2710771 Sports drink, NFS
+limonata	off	0	OFF 1500144801659 Uludağ ULUDAĞ LİMONATA 1L
+taze-portakal-suyu	usda	0	FDC 169098 Orange juice, raw (Includes foods for USDA's Food Distribution Program)
+elma-suyu	usda	0	FDC 167771 Apple juice, canned or bottled, unsweetened, with added ascorbic acid
+uzum-suyu	usda	0	FDC 2709325 Grape juice, 100%
+nar-suyu	usda	0	FDC 167787 Pomegranate juice, bottled
+domates-suyu	usda	0	FDC 2709728 Tomato juice, 100%
+havuc-suyu	usda	0	FDC 2709683 Carrot juice, 100%
+greyfurt-suyu	usda	0	FDC 167774 Grapefruit juice, pink, raw
+visne-suyu-nektar	off	0	OFF 8690558027554 Dimes Sour Cherry Drink
+seftali-suyu-nektar	off	0	OFF 86900201 Dimes Classic Peach Nectar
+kayisi-suyu-nektar	usda	0	FDC 2709341 Apricot nectar
+karisik-meyve-suyu	off	0	OFF 8690558013236 Dimes Dimes Mixed Fruit Nectar 1 L
+cranberry-suyu	usda	0	FDC 171903 Cranberry juice cocktail, bottled
+smoothie	usda	0	FDC 2705513 Fruit smoothie, NFS
+hindistan-cevizi-suyu	usda	0	FDC 2707572 Coconut water, unsweetened
+aloe-vera-icecegi	usda	0	FDC 2709833 Aloe vera juice drink
+kombucha	usda	0	FDC 2710509 Tea, kombucha
+bira	usda	1	FDC 168746 Alcoholic beverage, beer, regular, all
+light-bira	usda	0	FDC 2710617 Beer, light
+raki	usda	1	FDC 171919 Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 86 proof [PROXY]
+kirmizi-sarap	usda	1	FDC 173190 Alcoholic beverage, wine, table, red
+beyaz-sarap	usda	1	FDC 174837 Alcoholic beverage, wine, table, white
+roze-sarap	usda	1	FDC 171908 Alcoholic beverages, wine, rose
+sampanya	usda	1	FDC 174837 Alcoholic beverage, wine, table, white [PROXY]
+votka	usda	1	FDC 174818 Alcoholic beverage, distilled, vodka, 80 proof
+viski	usda	1	FDC 2710700 Whiskey
+cin	usda	1	FDC 174815 Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof
+tekila	usda	1	FDC 2710705 Tequila
+rom	usda	1	FDC 174817 Alcoholic beverage, distilled, rum, 80 proof
+cin-tonik	usda	1	FDC 2710633 Gin and tonic
+kahve-likoru	usda	1	FDC 2710625 Liqueur, coffee flavored
+whey-protein-icecek-su-ile	off	0	OFF 8690565019436 Pinar Pinar boisson melangee au lait écrémé sans lactose
+ketcap	usda	0	FDC 2709733 Ketchup
+mayonez	usda	0	FDC 171009 Salad dressing, mayonnaise, regular
+light-mayonez	usda	0	FDC 2710220 Mayonnaise, light
+hardal	usda	0	FDC 2710085 Mustard
+balli-hardal-sos	usda	0	FDC 2710202 Honey mustard dressing
+barbeku-sos	usda	0	FDC 2709750 Barbecue sauce
+aci-sos	usda	0	FDC 174527 Sauce, ready-to-serve, pepper or hot
+sriracha	usda	0	FDC 171186 Sauce, hot chile, sriracha
+soya-sosu	usda	0	FDC 2707442 Soy sauce
+teriyaki-sosu	usda	0	FDC 2707445 Teriyaki sauce
+eksi-tatli-sos	usda	0	FDC 2710296 Sweet and sour sauce
+ranch-sos	off	0	OFF 8683130067796 Calve Ranch Sos
+sezar-sos	usda	0	FDC 2710199 Caesar dressing
+bin-ada-sosu	usda	0	FDC 2710213 Thousand Island dressing
+tartar-sos	usda	0	FDC 2710173 Tartar sauce
+pesto-sos	usda	0	FDC 171580 Sauce, pesto, ready-to-serve, shelf stable
+cheddar-sos	off	0	OFF 8690637921100 Calve Calve Cheddar Sauce 240 g
+domates-sosu	usda	0	FDC 170054 Tomato products, canned, sauce
+alfredo-sos	usda	0	FDC 2705809 Alfredo sauce
+nar-eksisi	off	0	OFF medoid of 34: 8697436524617 Nar Ekşisi
+domates-salcasi	usda	0	FDC 170459 Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)
+biber-salcasi	off	0	OFF medoid of 16: 8693891700375 Domates & Biber Karışık salça
+sirke	usda	0	FDC 173469 Vinegar, cider
+balzamik-sirke	usda	0	FDC 172241 Vinegar, balsamic
+limon-suyu	usda	0	FDC 167747 Lemon juice, raw
+zeytinyagi	usda	0	FDC 171413 Oil, olive, salad or cooking
+aycicek-yagi	usda	0	FDC 171025 Oil, sunflower, linoleic, (approx. 65%)
+misir-yagi	usda	0	FDC 2710183 Corn oil
+kanola-yagi	usda	0	FDC 172336 Oil, canola
+findik-yagi	usda	0	FDC 171427 Oil, hazelnut
+susam-yagi	usda	0	FDC 171016 Oil, sesame, salad or cooking
+hindistan-cevizi-yagi	usda	0	FDC 171412 Oil, coconut
+sadeyag	usda	0	FDC 171314 Butter, Clarified butter (ghee)
+kuyruk-yagi	usda	0	FDC 171400 Fat, beef tallow [PROXY]
+margarin	off	0	OFF 8691375673085 Ülker Ulker Teremyag Margarin / Unsalted Margarine - 250 GR
+seker	usda	0	FDC 169655 Sugars, granulated
+kup-seker	usda	0	FDC 169655 Sugars, granulated
+esmer-seker	usda	0	FDC 168833 Sugars, brown
+pudra-sekeri	usda	0	FDC 169656 Sugars, powdered
+akcaagac-surubu	usda	0	FDC 169661 Syrups, maple
+agave-surubu	usda	0	FDC 170277 Sweetener, syrup, agave
+cikolata-sosu	usda	0	FDC 2710276 Chocolate syrup
+karamel-sosu	off	0	OFF 8694587138489 Kent boringer, kent Caramel Sauce
+un	usda	0	FDC 169761 Wheat flour, white, all-purpose, unenriched
+tam-bugday-unu	usda	0	FDC 168893 Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)
+misir-unu	usda	0	FDC 169697 Cornmeal, whole-grain, yellow
+pirinc-unu	usda	0	FDC 169714 Rice flour, white, unenriched
+cavdar-unu	usda	0	FDC 168887 Rye flour, light
+nohut-unu	usda	0	FDC 174288 Chickpea flour (besan)
+badem-unu	usda	0	FDC 170567 Nuts, almonds [PROXY]
+irmik	usda	0	FDC 168933 Semolina, unenriched
+misir-nisastasi	usda	0	FDC 169698 Cornstarch
+galeta-unu	usda	0	FDC 174928 Bread, crumbs, dry, grated, plain
+bulgur-kuru	usda	0	FDC 170688 Bulgur, dry
+pirinc-kuru	usda	0	FDC 169760 Rice, white, medium-grain, raw, unenriched
+makarna-kuru	usda	0	FDC 168927 Pasta, dry, unenriched
+kinoa-kuru	usda	0	FDC 168874 Quinoa, uncooked
+karabugday-kuru	usda	0	FDC 170685 Buckwheat groats, roasted, dry
+kirmizi-mercimek-kuru	usda	0	FDC 174284 Lentils, pink or red, raw
+yesil-mercimek-kuru	usda	0	FDC 172420 Lentils, raw
+nohut-kuru	usda	0	FDC 173756 Chickpeas (garbanzo beans, bengal gram), mature seeds, raw
+kuru-fasulye-cig	usda	0	FDC 175202 Beans, white, mature seeds, raw
+barbunya-kuru	usda	0	FDC 175199 Beans, pinto, mature seeds, raw (Includes foods for USDA's Food Distribution Program)
+borulce-kuru	usda	0	FDC 175208 Cowpeas, catjang, mature seeds, raw
+asurelik-bugday	usda	0	FDC 168890 Wheat, hard red winter
+tarhana-kuru	off	0	OFF medoid of 23: 8680518476461 Tarhana
+sehriye-kuru	usda	0	FDC 168927 Pasta, dry, unenriched
+kuru-maya	usda	1	FDC 2710005 Yeast
+kabartma-tozu	usda	1	FDC 172805 Leavening agents, baking powder, low-sodium
+kakao	usda	1	FDC 169593 Cocoa, dry powder, unsweetened
+hazir-nescafe-tozu	usda	0	FDC 171893 Beverages, coffee, instant, regular, powder
+kiyma-cig-orta-yagli	usda	0	FDC 174036 Beef, ground, 80% lean meat / 20% fat, raw
+kiyma-cig-az-yagli	usda	0	FDC 174030 Beef, ground, 90% lean meat / 10% fat, raw
+kuzu-kiyma-cig	usda	0	FDC 174370 Lamb, ground, raw
+dana-kusbasi-cig	usda	0	FDC 171206 Beef, chuck for stew, separable lean and fat, all grades, raw
+tavuk-kiyma-cig	usda	0	FDC 171116 Chicken, ground, raw
+hindi-kiyma-cig	usda	0	FDC 171505 Turkey, Ground, raw
+domates	usda	0	FDC 170457 Tomatoes, red, ripe, raw, year round average
+kuru-domates	usda	0	FDC 168567 Tomatoes, sun-dried
+salatalik	usda	0	FDC 168409 Cucumber, with peel, raw
+yesil-biber	usda	0	FDC 170427 Peppers, sweet, green, raw
+kirmizi-biber	usda	0	FDC 170108 Peppers, sweet, red, raw
+sari-biber	usda	0	FDC 169383 Peppers, sweet, yellow, raw
+aci-biber	usda	0	FDC 170497 Peppers, hot chili, green, raw
+sogan	usda	0	FDC 170000 Onions, raw
+taze-sogan	usda	0	FDC 170005 Onions, spring or scallions (includes tops and bulb), raw
+sarimsak	usda	0	FDC 169230 Garlic, raw
+patates-cig	usda	0	FDC 170026 Potatoes, flesh and skin, raw
+tatli-patates-cig	usda	0	FDC 168482 Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)
+havuc	usda	0	FDC 170393 Carrots, raw
+patlican-cig	usda	0	FDC 169228 Eggplant, raw
+kabak-cig	usda	0	FDC 169291 Squash, summer, zucchini, includes skin, raw
+balkabagi-cig	usda	0	FDC 168448 Pumpkin, raw
+ispanak-cig	usda	0	FDC 168462 Spinach, raw
+marul	usda	0	FDC 169247 Lettuce, cos or romaine, raw
+aysberg	usda	0	FDC 169248 Lettuce, iceberg (includes crisphead types), raw
+roka	usda	0	FDC 169387 Arugula, raw
+tere	usda	0	FDC 168407 Cress, garden, raw
+su-teresi	usda	0	FDC 170068 Watercress, raw
+semizotu	usda	0	FDC 169274 Purslane, raw
+maydanoz	usda	0	FDC 170416 Parsley, fresh
+dereotu	usda	0	FDC 172233 Dill weed, fresh
+taze-nane	usda	0	FDC 173475 Spearmint, fresh
+feslegen	usda	0	FDC 172232 Basil, fresh
+taze-kisnis	usda	0	FDC 169997 Coriander (cilantro) leaves, raw
+lahana-cig	usda	0	FDC 169975 Cabbage, raw
+kirmizi-lahana	usda	0	FDC 169977 Cabbage, red, raw
+pirasa-cig	usda	0	FDC 169246 Leeks, (bulb and lower leaf-portion), raw
+kereviz-cig	usda	0	FDC 170400 Celeriac, raw
+sap-kereviz	usda	0	FDC 169988 Celery, raw
+turp	usda	0	FDC 169276 Radishes, raw
+salgam-turpu	usda	0	FDC 170465 Turnips, raw
+pazi	usda	0	FDC 169991 Chard, swiss, raw
+karalahana	usda	0	FDC 170406 Collards, raw
+kale	usda	0	FDC 168421 Kale, raw
+taze-fasulye-cig	usda	0	FDC 169961 Beans, snap, green, raw
+bezelye-cig	usda	0	FDC 170419 Peas, green, raw
+bamya-cig	usda	0	FDC 169260 Okra, raw
+mantar-cig	usda	0	FDC 169251 Mushrooms, white, raw
+kuzugobegi-mantari	usda	0	FDC 168423 Mushrooms, morel, raw
+enginar-cig	usda	0	FDC 169205 Artichokes, (globe or french), raw
+rezene	usda	0	FDC 169385 Fennel, bulb, raw
+yer-elmasi	usda	0	FDC 169236 Jerusalem-artichokes, raw
+isirgan-otu	usda	0	FDC 169819 Stinging Nettles, blanched (Northern Plains Indians) [PROXY]
+hindiba	usda	0	FDC 169226 Dandelion greens, raw [PROXY]
+asma-yapragi-salamura	usda	0	FDC 169393 Grape leaves, canned
+zencefil	usda	0	FDC 169231 Ginger root, raw
+karabiber	usda	1	FDC 170931 Spices, pepper, black
+kirmizi-toz-biber	usda	1	FDC 171329 Spices, paprika
+kimyon	usda	0	FDC 170923 Spices, cumin seed
+tarcin	usda	1	FDC 171320 Spices, cinnamon, ground
+kekik	usda	1	FDC 170938 Spices, thyme, dried
+kuru-nane	usda	0	FDC 172239 Spearmint, dried
+zerdecal	usda	0	FDC 172231 Spices, turmeric, ground
+tuz	usda	0	FDC 173468 Salt, table
+whey-protein-tozu	off	0	OFF 8697448351874 Hardline Nutrition Whey 3Matrix
+whey-izolat	off	0	OFF 8682696881198 Protein Ocean Protein Ocean Whey Isolate
+vegan-protein-tozu	off	0	OFF 8697448351881 Hardline Vmax Protein
+pirinc-kremasi-cream-of-rice	off	0	OFF 8683789571125 Grizzone Gofret Rice Cream
+yagsiz-soya-unu	usda	0	FDC 1104705 Flour, soy, defatted
+toz-icecek-oralet	usda	0	FDC 169655 Sugars, granulated [PROXY]
+menemen	recipe	0	yield 520 g: yumurta 200, domates 300, yesilbiber 100, sivi 25 > 520
+soganli-menemen	recipe	0	yield 560 g: yumurta 200, domates 280, yesilbiber 100, sogan 80, sivi 28 > 560
+peynirli-menemen	recipe	0	yield 560 g: yumurta 200, domates 280, yesilbiber 90, beyazpeynir 60, sivi 25 > 560
+sucuklu-yumurta	recipe	0	yield 200 g: yumurta 150, sucuk 60, tereyagi 5 > 200
+pastirmali-yumurta	recipe	0	yield 185 g: yumurta 150, pastirma 40, tereyagi 12 > 185
+kavurmali-yumurta	recipe	0	yield 195 g: yumurta 150, kavurma 60 > 195
+kiymali-yumurta	recipe	0	yield 220 g: yumurta 150, kiyma 80, sogan 40, sivi 5 > 220
+sosisli-yumurta	recipe	0	yield 200 g: yumurta 150, sosis 60, sivi 6 > 200
+ispanakli-yumurta	recipe	0	yield 370 g: yumurta 150, ispanak 250, sogan 60, sivi 18 > 370
+patatesli-yumurta	recipe	0	yield 380 g: yumurta 150, patates 250, sivi 30 > 380
+patatesli-omlet	recipe	0	yield 520 g: yumurta 200, patates 300, sogan 80, zeytinyagi 40 > 520
+mantarli-omlet	recipe	0	yield 215 g: yumurta 150, mantar 100, sivi 10 > 215
+sucuklu-omlet	recipe	0	yield 210 g: yumurta 150, sucuk 40, kasar 25, sivi 5 > 210
+protein-omlet-yumurta-aki	recipe	0	yield 185 g: yumurtaaki 200, sivi 4 > 185
+kaygana	recipe	0	yield 370 g: yumurta 200, un 60, sut 120, sivi 30 > 370
+hamsili-kaygana	recipe	0	yield 520 g: hamsi 250, yumurta 150, misirunu 60, sogan 60, maydanoz 15, sivi 40 > 520
+mihlama-kuymak	recipe	0	yield 590 g: misirunu 60, tereyagi 80, kasar 200, su 300 > 590
+cilbir	recipe	0	yield 260 g: yumurta 100, yogurt 150, tereyagi 12, sarimsak 3 > 260
+kahvalti-tabagi-serpme-ortalama	recipe	0	yield 378 g: yumurta 50, beyazpeynir 40, kasar 25, zeytin 25, domates 80, salatalik 60, bal 15, tereyagi 10, ekmek 75 > 378
+yumurtali-ekmek	recipe	0	yield 370 g: ekmek 200, yumurta 100, sut 60, sivi 40 > 370
+kasarli-tost	recipe	0	yield 100 g: tostekmek 60, kasar 40, tereyagi 6 > 100
+sucuklu-tost	recipe	0	yield 95 g: tostekmek 60, sucuk 35, tereyagi 5 > 95
+karisik-tost	recipe	0	yield 114 g: tostekmek 60, sucuk 25, kasar 30, tereyagi 5 > 114
+ayvalik-tostu	recipe	0	yield 305 g: sandvic 120, sucuk 30, sosis 30, salam 20, kasar 35, domates 40, kornison 15, ketcap 10, mayonez 12, tereyagi 6 > 305
+bazlama-tost	recipe	0	yield 172 g: pide 110, kasar 40, sucuk 25, tereyagi 6 > 172
+light-tost-tam-bugday	recipe	0	yield 84 g: ekmek 55, beyazpeynir 35 > 84
+avokadolu-tost	recipe	0	yield 178 g: ekmek 60, avokado 70, yumurta 50, limonsuyu 5 > 178
+yulaf-lapasi-sut-ile	recipe	0	yield 270 g: yulaf 50, sut 250 > 270
+muzlu-yulaf-lapasi	recipe	0	yield 345 g: yulaf 50, sut 200, muz 100, bal 10, ceviz 10 > 345
+gece-yulafi	recipe	0	yield 315 g: yulaf 50, yogurt 100, sut 100, muz 60, bal 8 > 315
+yulafli-pankek	recipe	0	yield 260 g: yulaf 60, muz 100, yumurta 100, sut 50 > 260
+balli-kaymak	recipe	0	yield 90 g: kaymak 50, bal 40 > 90
+tahin-pekmez	recipe	0	yield 100 g: tahin 50, pekmez 50 > 100
+acuka-cevizli	recipe	0	yield 345 g: bibersalcasi 200, ceviz 60, galetaunu 30, zeytinyagi 50, sarimsak 8, kimyon 4 > 345
+lorlu-kahvaltilik	recipe	0	yield 370 g: lor 200, domates 100, yesilbiber 50, zeytinyagi 25 > 370
+pisi	recipe	0	yield 850 g: un 500, su 300, maya 8, sivi 130 > 850
+sigara-boregi	recipe	0	yield 530 g: yufka 250, beyazpeynir 200, maydanoz 20, yumurta 30, sivi 60 > 530
+mercimek-corbasi	recipe	0	yield 1700 g: kmercimek 200, su 1500, sogan 100, havuc 80, un 15, tereyagi 20, sivi 10, salca 10 > 1700
+ezogelin-corbasi	recipe	0	yield 1600 g: kmercimek 130, pirinc 40, bulgur 40, sogan 80, salca 25, tereyagi 25, su 1500 > 1600
+yayla-corbasi	recipe	0	yield 1500 g: yogurt 400, pirinc 80, un 20, yumurtasarisi 18, tereyagi 25, su 1100 > 1500
+tarhana-corbasi	recipe	0	yield 1200 g: tarhana 90, su 1200, tereyagi 20, salca 15 > 1200
+domates-corbasi	recipe	0	yield 1400 g: domates 700, un 35, tereyagi 30, sut 200, salca 20, su 600, kasar 30 > 1400
+tavuk-suyu-corbasi	recipe	0	yield 1450 g: phaslamatavuk 200, tavuksuyu 1200, makarna 60, havuc 60, limonsuyu 10 > 1450
+terbiyeli-tavuk-corbasi	recipe	0	yield 1400 g: phaslamatavuk 200, tavuksuyu 1100, un 35, yogurt 100, yumurtasarisi 18, tereyagi 25 > 1400
+sehriye-corbasi	recipe	0	yield 1450 g: makarna 90, domates 150, salca 15, tereyagi 20, su 1300 > 1450
+iskembe-corbasi	recipe	0	yield 1450 g: piskembe 350, un 35, tereyagi 30, yumurtasarisi 18, su 1100 > 1450
+tuzlama	recipe	0	yield 1400 g: piskembe 500, un 30, tereyagi 30, yumurtasarisi 18, su 900 > 1400
+kelle-paca-corbasi	recipe	0	yield 1300 g: pkuzukiyma 150, pdil 150, etsuyu 1000, un 25, tereyagi 20, sarimsak 8 > 1300
+beyran	recipe	0	yield 1250 g: pismiskuzu 200, hpirinc 200, etsuyu 900, kuyrukyagi 25, sarimsak 15, baharat 5 > 1250
+dugun-corbasi	recipe	0	yield 1450 g: pkusbasi 200, etsuyu 1100, un 40, yogurt 150, yumurtasarisi 36, tereyagi 35 > 1450
+mantar-corbasi	recipe	0	yield 1350 g: mantar 350, un 35, tereyagi 30, sut 300, krema 50, su 700 > 1350
+brokoli-corbasi	recipe	0	yield 1500 g: brokoli 500, patates 150, sogan 80, sut 200, tereyagi 20, su 700 > 1500
+kabak-corbasi	recipe	0	yield 1400 g: kabak 600, sogan 80, patates 100, sut 150, tereyagi 20, su 600 > 1400
+balkabagi-corbasi	recipe	0	yield 1400 g: balkabagi 700, sogan 80, havuc 80, krema 50, tereyagi 20, su 600 > 1400
+sebze-corbasi	recipe	0	yield 1350 g: havuc 100, patates 150, kabak 150, pirasa 80, bezelye 60, sivi 20, su 900 > 1350
+ispanak-corbasi	recipe	0	yield 1300 g: ispanak 400, sogan 80, un 25, sut 200, tereyagi 20, su 700 > 1300
+bezelye-corbasi	recipe	0	yield 1300 g: bezelye 400, sogan 80, tereyagi 20, sut 100, su 800 > 1300
+kereviz-corbasi	recipe	0	yield 1350 g: kereviz 400, patates 100, sogan 80, sut 200, tereyagi 20, su 700 > 1350
+karnabahar-corbasi	recipe	0	yield 1350 g: karnabahar 500, sogan 80, un 25, sut 250, tereyagi 20, su 600 > 1350
+pirasa-corbasi	recipe	0	yield 1450 g: pirasa 400, patates 200, tereyagi 20, sut 150, su 800 > 1450
+lahana-corbasi	recipe	0	yield 1650 g: lahana 500, domates 200, havuc 100, sogan 100, sivi 15, su 900 > 1650
+karalahana-corbasi	recipe	0	yield 1700 g: karalahana 400, barbunya 80, misirunu 50, misir 60, tereyagi 35, sogan 80, su 1200 > 1700
+balik-corbasi	recipe	0	yield 1450 g: balik 350, patates 150, havuc 80, sogan 80, un 20, yumurtasarisi 18, zeytinyagi 20, su 900 > 1450
+yesil-mercimek-corbasi	recipe	0	yield 1650 g: ymercimek 180, eriste 60, sogan 80, salca 20, tereyagi 25, su 1500 > 1650
+toyga-corbasi	recipe	0	yield 1550 g: yogurt 400, bugday 80, nohut 40, un 20, yumurta 50, tereyagi 30, su 1100 > 1550
+lebeniye-corbasi	recipe	0	yield 1600 g: yogurt 500, pirinc 50, nohut 50, kiyma 120, yumurta 50, tereyagi 25, su 1000 > 1600
+yuvalama	recipe	0	yield 1700 g: pirincunu 150, kiyma 100, kuzukusbasi 200, nohut 70, yogurt 500, tereyagi 35, su 900 > 1700
+anali-kizli	recipe	0	yield 1750 g: bulgur 200, kiyma 200, danakusbasi 150, nohut 60, bibersalcasi 40, sivi 35, su 1300 > 1750
+eksili-kofte-corbasi	recipe	0	yield 1500 g: kiyma 300, pirinc 40, patates 200, havuc 100, un 25, yogurt 80, yumurtasarisi 18, sivi 10, su 900 > 1500
+arabasi-corbasi	recipe	0	yield 1400 g: phaslamatavuk 200, tavuksuyu 1100, un 70, tereyagi 35, salca 25, yogurt 50 > 1400
+ogmac-corbasi	recipe	0	yield 1500 g: un 100, yumurta 25, domates 150, salca 20, tereyagi 25, su 1300 > 1500
+eriste-corbasi	recipe	0	yield 1500 g: eriste 120, hmercimek 150, yogurt 200, tereyagi 25, salca 15, su 1100 > 1500
+ayran-asi-corbasi	recipe	0	yield 1550 g: yogurt 600, bugday 100, nohut 40, su 900 > 1550
+misir-corbasi	recipe	0	yield 1300 g: misir 300, phaslamatavuk 100, un 20, sut 200, tereyagi 20, su 700 > 1300
+sifa-corbasi	recipe	0	yield 1650 g: kmercimek 120, havuc 150, patates 150, sogan 100, zeytinyagi 20, su 1300 > 1650
+tandir-corbasi	recipe	0	yield 1650 g: kmercimek 80, bugday 60, nohut 50, ymercimek 50, sogan 80, tereyagi 25, salca 20, su 1500 > 1650
+malhita-corbasi	recipe	0	yield 1600 g: kmercimek 200, pirinc 30, salca 25, sivi 30, sogan 80, su 1400 > 1600
+isirgan-corbasi	recipe	0	yield 1350 g: isirgan 300, patates 150, sogan 80, tereyagi 20, misirunu 25, su 900 > 1350
+et-suyu-kemik-suyu	recipe	0	yield 100 g: etsuyu 100 > 100
+hazir-mercimek-corbasi-toz-pismis	recipe	0	yield 950 g: kmercimek 60, un 15, sivi 6, salca 5, su 900 > 950
+izgara-kofte	recipe	0	yield 500 g: pkiyma 370, sogan 50, galetaunu 40, yumurta 45 > 500
+inegol-kofte	recipe	0	yield 500 g: pkiyma 440, sogan 60, sut 10 > 500
+tekirdag-koftesi	recipe	0	yield 500 g: pkiyma 420, sogan 45, galetaunu 30, sivi 8 > 500
+akcaabat-koftesi	recipe	0	yield 500 g: pkiyma 430, ekmek 40, sogan 20, kuyrukyagi 10 > 500
+sultanahmet-koftesi	recipe	0	yield 500 g: pkiyma 430, sogan 45, ekmek 25 > 500
+islama-kofte	recipe	0	yield 310 g: pkiyma 150, sogan 15, ekmek 80, tereyagi 12, etsuyu 60 > 310
+satir-kofte	recipe	0	yield 495 g: pkuzukiyma 200, pkiyma 250, sogan 45 > 495
+kasarli-kofte	recipe	0	yield 510 g: pkiyma 370, kasar 80, sogan 40, galetaunu 25 > 510
+kadinbudu-kofte	recipe	0	yield 610 g: kiyma 400, hpirinc 120, sogan 80, yumurta 100, un 30, sivi 45 > 610
+dalyan-kofte	recipe	0	yield 750 g: pkiyma 450, hyumurta 100, havuc 60, bezelye 50, galetaunu 40, sogan 60 > 750
+izmir-kofte	recipe	0	yield 1500 g: kiyma 450, galetaunu 45, yumurta 50, patates 600, yesilbiber 80, salca 40, sivi 50, su 400 > 1500
+hasanpasa-koftesi	recipe	0	yield 1250 g: kiyma 450, galetaunu 45, yumurta 50, patates 500, sut 100, tereyagi 30, kasar 60, salca 20, su 150 > 1250
+mercimek-koftesi	recipe	0	yield 1130 g: kmercimek 200, bulgur 180, sogan 120, tazesogan 60, maydanoz 30, salca 30, bibersalcasi 20, sivi 60, su 600 > 1130
+cig-kofte-etli	recipe	0	yield 1050 g: bulgur 300, yagsizkiyma 200, sogan 100, bibersalcasi 70, salca 30, baharat 25, maydanoz 20, sivi 25, su 300 > 1050
+icli-kofte-kizartma	recipe	0	yield 1220 g: bulgur 300, irmik 50, yumurta 40, kiyma 350, sogan 250, ceviz 60, bibersalcasi 20, sivi 90, su 280 > 1220
+haslama-icli-kofte	recipe	0	yield 1220 g: bulgur 300, irmik 50, yumurta 40, kiyma 350, sogan 250, ceviz 60, bibersalcasi 20, sivi 25, su 330 > 1220
+adana-kebap	recipe	0	yield 500 g: pkuzukiyma 440, kapya 60, kuyrukyagi 15 > 500
+urfa-kebap	recipe	0	yield 500 g: pkuzukiyma 470, sogan 25, kuyrukyagi 12 > 500
+beyti-kebap	recipe	0	yield 460 g: pkuzukiyma 200, lavas 80, yogurt 100, domates 60, tereyagi 15, kasar 20 > 460
+iskender-kebap	recipe	0	yield 460 g: doner 150, pide 110, yogurt 100, domates 80, tereyagi 30 > 460
+ali-nazik	recipe	0	yield 450 g: kozpatlican 200, suzmeyogurt 120, pkusbasi 120, tereyagi 20, sarimsak 5 > 450
+patlicanli-kebap	recipe	0	yield 460 g: pkuzukiyma 180, kozpatlican 200, domates 60, yesilbiber 40 > 460
+domatesli-kebap	recipe	0	yield 450 g: pkuzukiyma 180, domates 150, pide 70, yogurt 60, tereyagi 15 > 450
+sis-kebap-dana	recipe	0	yield 495 g: pbiftek 450, sivi 12, kapya 40 > 495
+cop-sis	recipe	0	yield 460 g: pbiftek 330, pismiskuzu 120, kuyrukyagi 15 > 460
+cag-kebabi	recipe	0	yield 500 g: pismiskuzu 400, pismisdana 100 > 500
+et-doner	recipe	0	yield 500 g: pismisdana 350, pkuzukiyma 150 > 500
+pilav-ustu-et-doner	recipe	0	yield 345 g: pismisdana 85, pkuzukiyma 35, hpirinc 180, tereyagi 10, domates 40 > 345
+tantuni-durumsuz-et	recipe	0	yield 340 g: danakusbasi 300, sivi 30, domates 80, sogan 50, baharat 3 > 340
+kokorec-ekmeksiz	recipe	0	yield 440 g: piskembe 250, kuyrukyagi 60, pkuzukiyma 150 > 440
+testi-kebabi	recipe	0	yield 850 g: danakusbasi 600, sogan 150, domates 250, yesilbiber 100, sarimsak 15, tereyagi 35, salca 20 > 850
+kagit-kebabi	recipe	0	yield 660 g: kiyma 600, kapya 100, domates 100, sogan 60, maydanoz 20 > 660
+orman-kebabi	recipe	0	yield 1350 g: danakusbasi 500, patates 400, havuc 200, bezelye 120, sogan 100, salca 25, sivi 45, su 400 > 1350
+cokertme-kebabi	recipe	0	yield 415 g: pbiftek 150, fpatates 120, yogurt 100, tereyagi 12, domates 40 > 415
+kusbasili-guvec	recipe	0	yield 1200 g: danakusbasi 500, patlican 300, patates 200, domates 250, yesilbiber 120, sogan 100, sivi 50, su 150 > 1200
+et-sote	recipe	0	yield 700 g: danakusbasi 500, sogan 120, yesilbiber 120, domates 200, sivi 35, tereyagi 10 > 700
+tas-kebabi	recipe	0	yield 1150 g: danakusbasi 600, sogan 200, havuc 100, patates 200, salca 30, tereyagi 30, sivi 15, su 350 > 1150
+hunkar-begendi	recipe	0	yield 1450 g: danakusbasi 500, sogan 100, domates 150, salca 15, kozpatlican 600, sut 300, un 40, tereyagi 60, kasar 50 > 1450
+elbasan-tava	recipe	0	yield 1300 g: kuzukusbasi 600, yogurt 600, yumurta 100, un 40, tereyagi 40, su 200 > 1300
+kuzu-kapama	recipe	0	yield 1050 g: kuzukusbasi 700, marul 300, tazesogan 120, dereotu 20, tereyagi 20, su 250 > 1050
+etli-ekmek-konya	recipe	0	yield 900 g: un 350, su 210, maya 3, yagsizkiyma 250, domates 100, yesilbiber 80, sogan 80, kuyrukyagi 20 > 900
+kuzu-haslama	recipe	0	yield 1500 g: kuzukusbasi 600, patates 300, havuc 150, sogan 100, su 700 > 1500
+dana-rosto	recipe	0	yield 540 g: pismisdana 450, sivi 15, un 10, etsuyu 80 > 540
+arnavut-cigeri	recipe	0	yield 520 g: pciger 400, un 40, sivi 55, sogan 40 > 520
+ciger-sis	recipe	0	yield 455 g: pkuzuciger 420, kuyrukyagi 40 > 455
+bobrek-sote	recipe	0	yield 380 g: bobrek 500, sivi 25 > 380
+beyin-haslama-tava	recipe	0	yield 440 g: beyin 400, yumurta 40, un 25, sivi 30 > 440
+koc-yumurtasi	recipe	0	yield 320 g: bobrek 400, sivi 20 > 320
+mumbar-dolmasi	recipe	0	yield 900 g: piskembe 300, bulgur 150, kiyma 150, sogan 80, salca 20, sivi 25, su 300 > 900
+sirdan	recipe	0	yield 830 g: piskembe 400, pirinc 120, kiyma 80, sogan 60, salca 20, sivi 20, su 200 > 830
+kaburga-dolmasi	recipe	0	yield 1330 g: pismiskuzu 600, pirinc 250, badem 40, tereyagi 50, kuzum 25, su 400 > 1330
+kuzu-tandirli-pilav	recipe	0	yield 330 g: pismiskuzu 120, hpirinc 200, tereyagi 12 > 330
+etli-pilav	recipe	0	yield 310 g: hpirinc 200, danakusbasi 90, tereyagi 14, nohuthas 30 > 310
+tantuni-yarim-ekmek	recipe	0	yield 300 g: danakusbasi 130, sivi 15, ekmek 125, domates 40, sogan 20 > 300
+soslu-biftek	recipe	0	yield 255 g: pbiftek 150, mantar 80, krema 40, tereyagi 8 > 255
+rulo-kofte-kasarli	recipe	0	yield 540 g: pkiyma 400, kasar 60, havuc 50, galetaunu 35 > 540
+bosnak-koftesi-cevapi	recipe	0	yield 500 g: pkiyma 480, sogan 20 > 500
+soslu-kofte-domates-soslu	recipe	0	yield 700 g: pkiyma 350, galetaunu 35, sogan 40, domates 300, salca 20, sivi 20 > 700
+etli-nohutlu-pilav-ustu	recipe	0	yield 330 g: hpirinc 200, nohuthas 60, pkusbasi 60, tereyagi 14 > 330
+tavuk-sote	recipe	0	yield 720 g: tgogus 500, sogan 100, yesilbiber 120, domates 200, sivi 35 > 720
+tavuk-sis	recipe	0	yield 460 g: tavukpismis 200, ptavukbut 230, sivi 15, yogurt 20 > 460
+tavuk-kulbasti	recipe	0	yield 460 g: ptavukbut 450, sivi 12 > 460
+tavuk-kofte	recipe	0	yield 500 g: tavukpismis 350, galetaunu 40, sogan 50, yumurta 50, sivi 20 > 500
+hindi-kofte	recipe	0	yield 505 g: phindi 370, galetaunu 40, sogan 50, yumurta 45, sivi 15 > 505
+tavuk-sinitzel	recipe	0	yield 610 g: tgogus 500, galetaunu 80, yumurta 60, un 30, sivi 55 > 610
+kremali-mantarli-tavuk	recipe	0	yield 780 g: tgogus 500, mantar 250, krema 150, tereyagi 20, sogan 60 > 780
+kori-soslu-tavuk	recipe	0	yield 640 g: tgogus 500, krema 120, yogurt 60, sogan 60, sivi 20, baharat 6 > 640
+firinda-tavuk-patates	recipe	0	yield 1050 g: tavuk 600, patates 600, havuc 100, sivi 25, salca 20 > 1050
+tavuklu-guvec	recipe	0	yield 1050 g: tbut 500, patlican 200, patates 200, domates 200, yesilbiber 100, sivi 35, kasar 40 > 1050
+tavuk-yahni	recipe	0	yield 1350 g: tavuk 600, patates 300, havuc 150, sogan 100, salca 25, su 400 > 1350
+tavuklu-nohut	recipe	0	yield 850 g: tbut 300, nohuthas 300, sogan 80, salca 25, sivi 25, su 300 > 850
+tavuk-tandir	recipe	0	yield 455 g: ptavukbut 450, tereyagi 10 > 455
+tavuk-topkapi	recipe	0	yield 760 g: tavuk 600, hpirinc 250, kuzum 15, camfistigi 10, tereyagi 15 > 760
+cerkez-tavugu	recipe	0	yield 940 g: phaslamatavuk 400, ceviz 200, ekmek 100, tavuksuyu 250, sarimsak 8 > 940
+tavuk-doner-et	recipe	0	yield 440 g: ptavukbut 400, sivi 20, yogurt 25 > 440
+pilav-ustu-tavuk	recipe	0	yield 318 g: hpirinc 200, phaslamatavuk 80, tereyagi 10, sivi 4, nohuthas 25 > 318
+meksika-usulu-tavuk-fajita	recipe	0	yield 700 g: tgogus 500, kapya 150, sogan 120, misir 60, sivi 30 > 700
+cin-usulu-tavuk	recipe	0	yield 670 g: tgogus 500, kapya 100, havuc 80, sogan 80, sivi 30, seker 10, susam 10 > 670
+barbeku-soslu-kanat	recipe	0	yield 480 g: ptavukbut 100, tavuk 420, ketcap 50, bal 15, sivi 10 > 480
+tavuk-cigeri-sote	recipe	0	yield 440 g: ptavukciger 350, sogan 100, sivi 25 > 440
+pilic-kiev	recipe	0	yield 510 g: tgogus 400, tereyagi 60, galetaunu 60, yumurta 40, sivi 40 > 510
+tavuk-izgara-yagli-marine	recipe	0	yield 430 g: tavukpismis 400, sivi 15, yogurt 20 > 430
+hamsi-tava	recipe	0	yield 450 g: hamsi 500, misirunu 50, sivi 45 > 450
+izgara-hamsi	recipe	0	yield 395 g: hamsi 500, limonsuyu 20 > 395
+hamsili-pilav	recipe	0	yield 1300 g: hamsi 500, pirinc 300, sogan 120, kuzum 20, camfistigi 20, tereyagi 40, su 450 > 1300
+hamsi-kusu	recipe	0	yield 500 g: hamsi 400, misirunu 60, yumurta 50, sogan 60, sivi 50 > 500
+istavrit-tava	recipe	0	yield 460 g: balik 500, un 45, sivi 50 > 460
+mezgit-tava	recipe	0	yield 450 g: mezgit 500, un 45, sivi 50 > 450
+balik-bugulama	recipe	0	yield 900 g: balik 600, domates 250, sogan 100, zeytinyagi 40, limonsuyu 20, su 100 > 900
+balik-tava-genel	recipe	0	yield 460 g: balik 500, un 40, sivi 50 > 460
+balik-koftesi	recipe	0	yield 640 g: balik 400, hpatates 150, yumurta 50, galetaunu 40, sogan 60, sivi 45 > 640
+balik-guvec	recipe	0	yield 830 g: balik 500, domates 200, yesilbiber 100, mantar 100, zeytinyagi 35, sogan 80 > 830
+karides-guvec	recipe	0	yield 680 g: karides 400, domates 200, yesilbiber 80, mantar 80, tereyagi 30, kasar 60, sarimsak 8 > 680
+kalamar-tava	recipe	0	yield 420 g: kalamar 400, un 60, sivi 55 > 420
+midye-dolma	recipe	0	yield 900 g: pmidye 200, pirinc 200, sogan 150, zeytinyagi 60, camfistigi 15, kuzum 15, su 350 > 900
+midye-tava	recipe	0	yield 370 g: midye 300, un 80, sivi 60 > 370
+lakerda	recipe	0	yield 350 g: balik 300, tuz 10, somon 100, zeytinyagi 10 > 350
+ciroz	recipe	0	yield 260 g: hamsi 500, zeytinyagi 20 > 260
+ton-balikli-sandvic	recipe	0	yield 207 g: sandvic 90, ton 70, mayonez 12, marul 20, misir 15 > 207
+karides-salata	recipe	0	yield 262 g: pkarides 100, marul 80, domates 60, zeytinyagi 12, limonsuyu 10 > 262
+zeytinyagli-taze-fasulye	recipe	0	yield 1050 g: tfasulye 700, sogan 120, domates 250, zeytinyagi 60, seker 5, su 200 > 1050
+etli-taze-fasulye	recipe	0	yield 1250 g: tfasulye 700, danakusbasi 250, sogan 120, domates 200, salca 20, sivi 35, su 300 > 1250
+zeytinyagli-barbunya	recipe	0	yield 1200 g: barbunya 250, sogan 150, havuc 100, domates 200, salca 15, zeytinyagi 70, su 700 > 1200
+fasulye-pilaki	recipe	0	yield 1200 g: kfasulye 250, sogan 120, havuc 120, patates 120, zeytinyagi 70, su 700 > 1200
+zeytinyagli-enginar	recipe	0	yield 980 g: enginar 500, bezelye 100, havuc 120, patates 120, sogan 60, zeytinyagi 60, limonsuyu 20, su 200 > 980
+zeytinyagli-pirasa	recipe	0	yield 1100 g: pirasa 800, havuc 150, pirinc 40, zeytinyagi 60, limonsuyu 15, su 250 > 1100
+etli-pirasa	recipe	0	yield 1180 g: pirasa 800, havuc 120, kiyma 200, salca 20, sivi 25, su 250 > 1180
+zeytinyagli-kereviz	recipe	0	yield 1100 g: kereviz 700, havuc 120, patates 120, bezelye 60, zeytinyagi 60, limonsuyu 30, su 200 > 1100
+terbiyeli-kereviz	recipe	0	yield 1250 g: kereviz 700, danakusbasi 250, havuc 100, un 15, yumurtasarisi 18, sivi 30, su 350 > 1250
+zeytinyagli-yaprak-sarma	recipe	0	yield 1330 g: yaprak 250, pirinc 300, sogan 300, zeytinyagi 130, camfistigi 20, kuzum 20, limonsuyu 30, su 400 > 1330
+etli-yaprak-sarma	recipe	0	yield 1300 g: yaprak 250, kiyma 350, pirinc 180, sogan 150, salca 30, sivi 40, su 450 > 1300
+etli-lahana-sarmasi	recipe	0	yield 1750 g: lahana 900, kiyma 350, pirinc 180, sogan 150, salca 35, sivi 40, su 450 > 1750
+zeytinyagli-lahana-sarmasi	recipe	0	yield 1650 g: lahana 900, pirinc 280, sogan 300, zeytinyagi 120, kuzum 20, camfistigi 15, su 400 > 1650
+karalahana-sarmasi	recipe	0	yield 1450 g: karalahana 600, kiyma 350, pirinc 100, bulgur 60, sogan 150, tereyagi 30, salca 20, su 450 > 1450
+pazi-sarmasi	recipe	0	yield 1250 g: pazi 600, kiyma 300, pirinc 150, sogan 120, salca 25, sivi 35, su 300 > 1250
+etli-biber-dolmasi	recipe	0	yield 1650 g: yesilbiber 700, kiyma 350, pirinc 180, sogan 150, domates 120, salca 30, sivi 35, su 400 > 1650
+zeytinyagli-biber-dolmasi	recipe	0	yield 1650 g: yesilbiber 700, pirinc 280, sogan 300, zeytinyagi 120, kuzum 20, camfistigi 15, su 450 > 1650
+kabak-dolmasi	recipe	0	yield 1750 g: kabak 1000, kiyma 300, pirinc 150, sogan 120, salca 30, sivi 30, su 400 > 1750
+patlican-dolmasi	recipe	0	yield 1600 g: patlican 700, kiyma 300, pirinc 180, sogan 120, bibersalcasi 40, sivi 45, nareksisi 20, su 450 > 1600
+domates-dolmasi	recipe	0	yield 1450 g: domates 900, kiyma 250, pirinc 150, sogan 120, sivi 30, su 200 > 1450
+kabak-cicegi-dolmasi	recipe	0	yield 1080 g: kabak 300, pirinc 250, sogan 200, zeytinyagi 90, dereotu 20, su 350 > 1080
+sogan-dolmasi	recipe	0	yield 1350 g: sogan 700, kiyma 300, pirinc 130, salca 25, sivi 30, su 350 > 1350
+imam-bayildi	recipe	0	yield 1230 g: patlican 900, sogan 300, domates 250, zeytinyagi 130, sarimsak 15, su 100 > 1230
+karniyarik	recipe	0	yield 1350 g: patlican 900, kiyma 300, sogan 150, domates 200, yesilbiber 80, sivi 110, salca 20, su 150 > 1350
+patlican-musakka	recipe	0	yield 1450 g: patlican 900, kiyma 300, sogan 120, domates 250, yesilbiber 80, sivi 110, salca 20, su 200 > 1450
+patates-musakka	recipe	0	yield 1600 g: patates 900, kiyma 300, sogan 120, domates 200, salca 25, sivi 60, su 350 > 1600
+kabak-musakka	recipe	0	yield 1350 g: kabak 1000, kiyma 250, sogan 120, domates 200, salca 20, sivi 45, su 100 > 1350
+patlican-kizartmasi	recipe	0	yield 480 g: patlican 700, sivi 90 > 480
+kabak-kizartmasi	recipe	0	yield 540 g: kabak 700, un 40, sivi 80 > 540
+biber-kizartmasi	recipe	0	yield 380 g: yesilbiber 500, sivi 50 > 380
+karisik-kizartma	recipe	0	yield 1000 g: patlican 300, kabak 250, yesilbiber 200, patates 300, sivi 130, domates 150 > 1000
+karnabahar-kizartmasi	recipe	0	yield 720 g: karnabahar 600, un 60, yumurta 100, sivi 80 > 720
+mucver	recipe	0	yield 720 g: kabak 600, yumurta 100, un 100, beyazpeynir 60, dereotu 20, sivi 70 > 720
+patates-mucveri	recipe	0	yield 720 g: patates 600, yumurta 100, un 60, sogan 60, sivi 70 > 720
+havuc-mucveri	recipe	0	yield 620 g: havuc 500, yumurta 100, un 90, sivi 60 > 620
+turlu	recipe	0	yield 1350 g: patlican 250, kabak 250, tfasulye 200, patates 250, domates 250, yesilbiber 100, sogan 100, sivi 60, su 150 > 1350
+etli-turlu	recipe	0	yield 1350 g: danakusbasi 250, patlican 200, kabak 200, tfasulye 150, patates 250, domates 200, sogan 100, sivi 45, su 250 > 1350
+ispanak-yemegi	recipe	0	yield 1050 g: ispanak 1000, kiyma 150, sogan 120, pirinc 40, salca 20, sivi 40, su 150 > 1050
+zeytinyagli-ispanak	recipe	0	yield 950 g: ispanak 1000, sogan 120, pirinc 40, zeytinyagi 50, salca 15, su 150 > 950
+yogurtlu-ispanak	recipe	0	yield 820 g: ispanak 700, yogurt 250, sogan 80, tereyagi 30 > 820
+semizotu-yemegi	recipe	0	yield 1050 g: semizotu 1000, sogan 120, domates 150, pirinc 40, zeytinyagi 50, su 100 > 1050
+pirpirim-asi	recipe	0	yield 1350 g: semizotu 700, nohuthas 200, hmercimek 150, salca 25, zeytinyagi 45, sogan 100, su 300 > 1350
+bezelye-yemegi	recipe	0	yield 1350 g: bezelye 700, havuc 150, patates 200, sogan 100, salca 20, sivi 45, su 350 > 1350
+kiymali-bezelye	recipe	0	yield 1350 g: bezelye 700, kiyma 200, havuc 120, sogan 100, salca 25, sivi 30, su 350 > 1350
+bamya-yemegi	recipe	0	yield 1200 g: bamya 600, danakusbasi 150, sogan 100, domates 250, limonsuyu 25, sivi 45, su 250 > 1200
+kabak-yemegi	recipe	0	yield 1250 g: kabak 1000, sogan 120, domates 200, pirinc 30, zeytinyagi 50, dereotu 10, su 100 > 1250
+karnabahar-yemegi	recipe	0	yield 1350 g: karnabahar 900, kiyma 200, sogan 100, salca 25, sivi 35, su 350 > 1350
+kapuska	recipe	0	yield 1450 g: lahana 1000, kiyma 200, sogan 120, bulgur 40, salca 35, sivi 40, su 350 > 1450
+zeytinyagli-lahana	recipe	0	yield 1200 g: lahana 1000, sogan 100, havuc 100, zeytinyagi 55, su 250 > 1200
+karalahana-yemegi	recipe	0	yield 950 g: karalahana 700, sogan 120, pirinc 80, tereyagi 50, su 250 > 950
+patates-yemegi	recipe	0	yield 1550 g: patates 900, danakusbasi 200, sogan 120, salca 30, sivi 40, su 500 > 1550
+patates-puresi	recipe	0	yield 950 g: hpatates 800, sut 120, tereyagi 50 > 950
+firin-sebze	recipe	0	yield 560 g: kabak 200, patlican 200, kapya 200, mantar 100, havuc 100, zeytinyagi 35 > 560
+patates-graten	recipe	0	yield 1100 g: patates 800, krema 200, sut 150, kasar 100, tereyagi 15 > 1100
+karnabahar-graten	recipe	0	yield 1130 g: karnabahar 800, sut 350, un 35, tereyagi 35, kasar 80 > 1130
+elma-dilim-patates	recipe	0	yield 600 g: patates 800, sivi 45 > 600
+kumpir	recipe	0	yield 550 g: bpatates 350, tereyagi 25, kasar 40, misir 30, zeytin 20, sosis 30, kornison 20, mayonez 20, ketcap 15 > 550
+sade-kumpir-kasarli	recipe	0	yield 425 g: bpatates 350, tereyagi 25, kasar 50 > 425
+ot-kavurmasi-ege-otlari	recipe	0	yield 620 g: pazi 800, sogan 120, zeytinyagi 50 > 620
+ebegumeci-yemegi	recipe	0	yield 950 g: ebegumeci 700, sogan 120, bulgur 40, zeytinyagi 45, su 250 > 950
+isirgan-yemegi	recipe	0	yield 950 g: isirgan 700, sogan 100, misirunu 40, tereyagi 35, su 250 > 950
+sevketibostan	recipe	0	yield 1050 g: enginar 500, kuzukusbasi 300, sogan 80, limonsuyu 30, zeytinyagi 20, su 300 > 1050
+bakla-zeytinyagli-taze	recipe	0	yield 1050 g: icbakla 700, sogan 120, zeytinyagi 60, dereotu 15, su 250 > 1050
+borulce-zeytinyagli	recipe	0	yield 680 g: tfasulye 600, sogan 60, zeytinyagi 45, sarimsak 8, limonsuyu 20 > 680
+deniz-borulcesi	recipe	0	yield 440 g: tfasulye 400, zeytinyagi 40, sarimsak 8, limonsuyu 25 > 440
+mantar-dolmasi-kasarli	recipe	0	yield 480 g: mantar 500, kasar 120, tereyagi 25 > 480
+soslu-biber	recipe	0	yield 700 g: yesilbiber 500, domates 400, sivi 50, sarimsak 10 > 700
+domatesli-biber-kavurma	recipe	0	yield 620 g: yesilbiber 400, domates 300, sogan 100, sivi 40 > 620
+ratatuy	recipe	0	yield 820 g: patlican 300, kabak 300, domates 400, zeytinyagi 45 > 820
+sebzeli-guvec-kasarli	recipe	0	yield 1050 g: patlican 250, kabak 250, patates 200, domates 200, mantar 100, sivi 45, kasar 60 > 1050
+saksuka	recipe	0	yield 1100 g: patlican 500, kabak 200, yesilbiber 150, patates 200, domates 350, sivi 120, sarimsak 10 > 1100
+kuru-fasulye	recipe	0	yield 1300 g: kfasulye 300, sogan 120, salca 35, sivi 40, tereyagi 15, su 1000 > 1300
+etli-kuru-fasulye	recipe	0	yield 1450 g: kfasulye 300, danakusbasi 200, sogan 120, salca 35, sivi 35, tereyagi 15, su 1000 > 1450
+nohut-yemegi	recipe	0	yield 1300 g: nohut 300, sogan 120, salca 35, sivi 40, su 1000 > 1300
+etli-nohut	recipe	0	yield 1450 g: nohut 300, danakusbasi 200, sogan 120, salca 35, sivi 40, su 1000 > 1450
+yesil-mercimek-yemegi	recipe	0	yield 1400 g: ymercimek 250, sogan 120, kiyma 100, salca 30, sivi 35, havuc 80, su 1000 > 1400
+kuru-borulce-yemegi	recipe	0	yield 1200 g: borulce 250, sogan 120, salca 25, zeytinyagi 45, su 900 > 1200
+bakla-ezmesi-fava	recipe	0	yield 950 g: bakla 250, sogan 100, zeytinyagi 60, su 700, limonsuyu 15 > 950
+mercimekli-bulgur	recipe	0	yield 1300 g: bulgur 250, ymercimek 150, sogan 200, zeytinyagi 60, su 850 > 1300
+mas-fasulyesi-piyazi	recipe	0	yield 520 g: hmercimek 300, sogan 60, domates 100, maydanoz 20, zeytinyagi 30, nareksisi 15 > 520
+kinoali-nohut-kasesi	recipe	0	yield 365 g: kinoa 120, nohuthas 100, avokado 50, domates 60, ispanak 30, zeytinyagi 8 > 365
+fasulye-meksika-usulu-chili	recipe	0	yield 950 g: kfasulyehas 400, kiyma 250, domates 300, sogan 100, salca 25, sivi 15 > 950
+loglaz-corbasi	recipe	0	yield 1400 g: borulce 200, bulgur 50, sogan 80, tereyagi 25, su 1200 > 1400
+pirinc-pilavi	recipe	0	yield 1000 g: pirinc 370, makarna 30, su 620, tereyagi 30, sivi 15 > 1000
+bulgur-pilavi	recipe	0	yield 1300 g: bulgur 400, su 800, sogan 100, domates 150, yesilbiber 60, salca 20, sivi 45 > 1300
+nohutlu-pilav	recipe	0	yield 1100 g: pirinc 350, nohuthas 200, su 580, tereyagi 35, sivi 10 > 1100
+ic-pilav	recipe	0	yield 1080 g: pirinc 350, tereyagi 50, kuzum 25, camfistigi 25, pciger 80, sogan 80, su 580 > 1080
+domatesli-pilav	recipe	0	yield 1000 g: pirinc 350, domates 300, tereyagi 40, su 450 > 1000
+sebzeli-pilav	recipe	0	yield 1080 g: pirinc 350, bezelye 80, havuc 80, misir 50, sivi 35, su 580 > 1080
+mantarli-pilav	recipe	0	yield 1150 g: pirinc 350, mantar 250, tereyagi 45, kasar 30, su 650 > 1150
+patlicanli-pilav	recipe	0	yield 1150 g: pirinc 300, patlican 400, sogan 100, zeytinyagi 90, su 500 > 1150
+ozbek-pilavi	recipe	0	yield 1400 g: pirinc 350, danakusbasi 300, havuc 200, sogan 100, sivi 60, su 650 > 1400
+perde-pilavi	recipe	0	yield 1300 g: pirinc 300, phaslamatavuk 250, un 150, yumurta 50, yogurt 50, badem 40, tereyagi 80, kuzum 20, su 500 > 1300
+firik-pilavi	recipe	0	yield 1150 g: bugday 350, su 800, tereyagi 45, sogan 60 > 1150
+keskek	recipe	0	yield 1400 g: bugday 300, danakusbasi 250, tereyagi 50, su 1100 > 1400
+kisir	recipe	0	yield 1130 g: bulgur 300, su 380, salca 40, bibersalcasi 20, zeytinyagi 60, tazesogan 80, maydanoz 40, domates 120, marul 60, nareksisi 25, limonsuyu 30 > 1130
+yagli-makarna	recipe	0	yield 1035 g: hmakarna 1000, sivi 20, tereyagi 20 > 1035
+soslu-makarna	recipe	0	yield 1130 g: hmakarna 900, domates 250, salca 30, sivi 35 > 1130
+kiymali-makarna	recipe	0	yield 1300 g: hmakarna 900, kiyma 200, sogan 80, domates 200, salca 30, sivi 15 > 1300
+peynirli-makarna	recipe	0	yield 1040 g: hmakarna 900, beyazpeynir 120, tereyagi 30 > 1040
+yogurtlu-makarna	recipe	0	yield 1270 g: hmakarna 900, yogurt 350, tereyagi 25, sarimsak 5 > 1270
+kremali-makarna	recipe	0	yield 1330 g: hmakarna 900, krema 180, mantar 150, tgogus 200, kasar 40, tereyagi 15 > 1330
+pesto-soslu-makarna	recipe	0	yield 1030 g: hmakarna 900, zeytinyagi 45, kasar 40, camfistigi 20, maydanoz 30 > 1030
+ton-balikli-makarna	recipe	0	yield 1160 g: hmakarna 900, ton 160, misir 80, zeytinyagi 25 > 1160
+firin-makarna	recipe	0	yield 1550 g: hmakarna 900, sut 500, un 45, tereyagi 50, yumurta 100, kasar 120 > 1550
+penne-arrabbiata	recipe	0	yield 1150 g: hmakarna 900, domates 300, zeytinyagi 40, sarimsak 10 > 1150
+karbonara	recipe	0	yield 1250 g: hmakarna 900, hindigogus 120, yumurta 100, kasar 80, krema 80 > 1250
+manti	recipe	0	yield 1400 g: un 300, su 130, yumurta 50, kiyma 180, sogan 60, su 350, yogurt 350, tereyagi 40, salca 15 > 1400
+manti-yogurtsuz-haslanmis	recipe	0	yield 1000 g: un 300, su 130, yumurta 50, kiyma 180, sogan 60, su 330 > 1000
+firin-manti	recipe	0	yield 960 g: un 300, su 130, yumurta 50, kiyma 200, sogan 60, tereyagi 50, ceviz 40, su 200 > 960
+hingel-patatesli-manti	recipe	0	yield 1230 g: un 300, su 130, yumurta 50, hpatates 300, sogan 60, tereyagi 50, yogurt 150, su 250 > 1230
+tereyagli-eriste	recipe	0	yield 655 g: heriste 600, tereyagi 35, ceviz 25 > 655
+sebzeli-noodle	recipe	0	yield 830 g: heriste 500, tgogus 150, havuc 80, kapya 80, lahana 80, sivi 35 > 830
+siron	recipe	0	yield 840 g: yufka 300, yogurt 350, tereyagi 70, su 150 > 840
+etli-bulgur-pilavi	recipe	0	yield 1400 g: bulgur 350, danakusbasi 250, sogan 100, salca 25, sivi 40, su 800 > 1400
+kuskus-pilavi-tereyagli	recipe	0	yield 830 g: makarna 300, su 480, tereyagi 35, bezelye 60 > 830
+sehriye-pilavi	recipe	0	yield 880 g: makarna 350, su 550, tereyagi 35, sivi 10 > 880
+patatesli-gnocchi	recipe	0	yield 900 g: hpatates 600, un 200, yumurta 50, tereyagi 25, su 60 > 900
+su-boregi	recipe	0	yield 1700 g: un 500, yumurta 250, su 150, beyazpeynir 350, tereyagi 150, sivi 50, maydanoz 20, su 350 > 1700
+peynirli-borek	recipe	0	yield 1100 g: yufka 500, beyazpeynir 300, sut 200, yumurta 100, sivi 110, maydanoz 20 > 1100
+kiymali-borek	recipe	0	yield 1200 g: yufka 500, kiyma 350, sogan 200, sut 180, yumurta 100, sivi 100 > 1200
+ispanakli-borek	recipe	0	yield 1300 g: yufka 500, ispanak 500, sogan 120, beyazpeynir 100, sut 180, yumurta 100, sivi 110 > 1300
+patatesli-borek	recipe	0	yield 1300 g: yufka 500, hpatates 500, sogan 120, sut 180, yumurta 100, sivi 110 > 1300
+gul-boregi	recipe	0	yield 1030 g: yufka 500, beyazpeynir 250, sut 180, yumurta 100, sivi 110 > 1030
+cig-borek	recipe	0	yield 1180 g: un 400, su 220, kiyma 300, sogan 200, su 60, sivi 130 > 1180
+puf-boregi	recipe	0	yield 880 g: un 400, su 200, yogurt 50, beyazpeynir 200, sivi 130 > 880
+pacanga-boregi	recipe	0	yield 530 g: yufka 200, pastirma 100, kasar 150, domates 60, sivi 60 > 530
+laz-boregi	recipe	0	yield 2050 g: yufka 400, sut 900, un 40, nisasta 40, yumurtasarisi 40, seker 450, tereyagi 200, su 300 > 2050
+kurt-boregi-sade	recipe	0	yield 880 g: un 500, su 280, tereyagi 150, sivi 50, pudra 40 > 880
+avci-boregi	recipe	0	yield 600 g: yufka 250, kiyma 250, sogan 100, sivi 90 > 600
+peynirli-milfoy-boregi	recipe	0	yield 560 g: milfoy 400, beyazpeynir 180, yumurta 30 > 560
+gozleme-peynirli	recipe	0	yield 640 g: un 300, su 170, beyazpeynir 200, maydanoz 20, tereyagi 40 > 640
+ispanakli-gozleme	recipe	0	yield 720 g: un 300, su 170, ispanak 300, sogan 60, beyazpeynir 80, tereyagi 45 > 720
+patatesli-gozleme	recipe	0	yield 770 g: un 300, su 170, hpatates 300, sogan 60, tereyagi 45 > 770
+kiymali-gozleme	recipe	0	yield 680 g: un 300, su 170, kiyma 200, sogan 120, tereyagi 30 > 680
+kasarli-gozleme	recipe	0	yield 620 g: un 300, su 170, kasar 200, tereyagi 35 > 620
+pogaca-sade	recipe	0	yield 850 g: un 500, sut 150, yogurt 80, margarin 100, sivi 60, yumurta 50, maya 10, seker 15 > 850
+peynirli-pogaca	recipe	0	yield 1000 g: un 500, sut 150, yogurt 80, margarin 100, sivi 60, yumurta 50, maya 10, beyazpeynir 200 > 1000
+zeytinli-pogaca	recipe	0	yield 970 g: un 500, sut 150, yogurt 80, margarin 100, sivi 60, yumurta 50, maya 10, zeytin 150 > 970
+patatesli-pogaca	recipe	0	yield 1070 g: un 500, sut 150, yogurt 80, margarin 100, sivi 60, yumurta 50, maya 10, hpatates 250 > 1070
+acma	recipe	0	yield 830 g: un 500, sut 200, margarin 130, sivi 40, seker 40, maya 10, yumurta 30 > 830
+catal-tuzlu	recipe	0	yield 780 g: un 500, margarin 200, yogurt 80, yumurta 50, susam 25 > 780
+boyoz	recipe	0	yield 830 g: un 500, su 260, sivi 160, tahin 30 > 830
+kumru	recipe	0	yield 285 g: sandvic 120, sucuk 35, sosis 30, salam 20, kasar 30, domates 40, ketcap 8, mayonez 8 > 285
+kiymali-pide	recipe	0	yield 900 g: un 350, su 210, maya 4, kiyma 250, sogan 100, domates 80, yesilbiber 50, tereyagi 20 > 900
+kasarli-pide	recipe	0	yield 760 g: un 350, su 210, maya 4, kasar 250, tereyagi 25, yumurta 40 > 760
+sucuklu-kasarli-pide	recipe	0	yield 800 g: un 350, su 210, maya 4, kasar 180, sucuk 100, yumurta 50, tereyagi 20 > 800
+yumurtali-pide	recipe	0	yield 720 g: un 350, su 210, maya 4, yumurta 150, kasar 80, tereyagi 25 > 720
+lahmacun	recipe	0	yield 830 g: un 300, su 180, maya 3, kiyma 220, domates 120, kapya 80, sogan 60, maydanoz 25, salca 15 > 830
+findik-lahmacun-mini	recipe	0	yield 830 g: un 300, su 180, maya 3, kiyma 220, domates 120, kapya 80, sogan 60, maydanoz 25, salca 15 > 830
+peynirli-lahmacun	recipe	0	yield 800 g: un 300, su 180, maya 3, kiyma 180, domates 100, sogan 60, kasar 120, salca 15 > 800
+kiymali-ekmek	recipe	0	yield 230 g: ekmek 125, kiyma 90, sogan 30, sivi 4 > 230
+katmer-gaziantep	recipe	0	yield 440 g: un 150, su 80, tereyagi 60, kaymak 80, fistik 60, seker 50 > 440
+tahinli-katmer	recipe	0	yield 1050 g: un 500, su 270, maya 8, tahin 180, seker 180, sivi 40 > 1050
+kete	recipe	0	yield 1130 g: un 700, sut 250, yogurt 80, tereyagi 180, sivi 40, maya 8 > 1130
+kombe-tuzlu	recipe	0	yield 1000 g: un 500, su 200, yogurt 80, sivi 90, kiyma 150, sogan 100 > 1000
+corek	recipe	0	yield 880 g: un 500, sut 180, seker 110, tereyagi 100, yumurta 100, maya 12 > 880
+hashasli-corek	recipe	0	yield 930 g: un 500, su 260, haldun 150, sivi 100, maya 8, seker 40 > 930
+dereotlu-pogaca	recipe	0	yield 950 g: un 500, yogurt 150, margarin 120, sivi 50, yumurta 50, beyazpeynir 150, dereotu 25 > 950
+tuzlu-kurabiye	recipe	0	yield 790 g: un 500, margarin 230, yogurt 80, yumurta 50, susam 40, corekotu 5 > 790
+uzumlu-ekmek	recipe	0	yield 920 g: un 500, sut 250, seker 70, kuzum 150, tereyagi 60, maya 10 > 920
+kabak-boregi	recipe	0	yield 1050 g: yufka 400, kabak 600, beyazpeynir 100, yumurta 100, sivi 90 > 1050
+pirasali-borek	recipe	0	yield 1000 g: yufka 400, pirasa 500, yumurta 100, sivi 90, sut 120 > 1000
+hamsili-ekmek	recipe	0	yield 850 g: misirunu 300, hamsi 250, sogan 80, tazesogan 60, sivi 60, su 220 > 850
+sosisli-milfoy	recipe	0	yield 415 g: milfoy 250, sosis 180 > 415
+peynirli-simit	recipe	0	yield 155 g: simit 110, beyazpeynir 45 > 155
+ev-ekmegi	recipe	0	yield 750 g: tamun 250, un 250, su 330, maya 6, sivi 10 > 750
+pizza-ev-yapimi	recipe	0	yield 930 g: un 350, su 210, maya 4, salca 40, kasar 200, sucuk 60, mantar 80, yesilbiber 60, zeytinyagi 20 > 930
+sebzeli-pizza	recipe	0	yield 970 g: un 350, su 210, maya 4, salca 40, kasar 180, mantar 100, yesilbiber 80, zeytin 40, misir 50, zeytinyagi 20 > 970
+ton-balikli-pizza	recipe	0	yield 930 g: un 350, su 210, maya 4, salca 40, kasar 170, ton 130, sogan 50, misir 50, zeytinyagi 20 > 930
+coban-salata	recipe	0	yield 740 g: domates 300, salatalik 250, sogan 60, yesilbiber 60, maydanoz 20, zeytinyagi 30, limonsuyu 20 > 740
+yagsiz-salata	recipe	0	yield 700 g: domates 250, salatalik 200, marul 150, havuc 60, maydanoz 20, limonsuyu 20 > 700
+mevsim-salata	recipe	0	yield 705 g: marul 250, domates 150, salatalik 120, havuc 80, klahana 60, zeytinyagi 25, limonsuyu 20 > 705
+gavurdagi-salatasi	recipe	0	yield 760 g: domates 350, salatalik 150, sogan 60, yesilbiber 60, ceviz 60, maydanoz 30, nareksisi 25, zeytinyagi 35 > 760
+ezme-acili	recipe	0	yield 600 g: domates 350, kapya 120, sogan 70, bibersalcasi 30, maydanoz 25, zeytinyagi 25, nareksisi 20 > 600
+sezar-salata	recipe	0	yield 295 g: marul 120, tavukpismis 100, ekmek 25, kasar 15, mayonez 25, zeytinyagi 5, limonsuyu 5 > 295
+ton-balikli-salata	recipe	0	yield 372 g: ton 80, marul 100, domates 80, salatalik 60, misir 30, zeytinyagi 12, limonsuyu 10 > 372
+izgara-tavuklu-salata-yagsiz	recipe	0	yield 395 g: tavukpismis 120, marul 100, domates 80, salatalik 80, zeytinyagi 5, limonsuyu 10 > 395
+akdeniz-salatasi	recipe	0	yield 460 g: domates 150, salatalik 120, marul 80, beyazpeynir 60, zeytin 30, zeytinyagi 20 > 460
+hellimli-salata	recipe	0	yield 268 g: marul 100, domates 80, kasar 60, ceviz 10, zeytinyagi 10, nareksisi 8 > 268
+roka-salatasi	recipe	0	yield 275 g: roka 120, domates 100, kasar 25, zeytinyagi 18, limonsuyu 12 > 275
+semizotu-salatasi-yogurtlu	recipe	0	yield 515 g: semizotu 300, suzmeyogurt 200, sarimsak 5, zeytinyagi 15 > 515
+piyaz	recipe	0	yield 735 g: kfasulyehas 400, sogan 80, domates 120, maydanoz 25, hyumurta 50, zeytinyagi 40, sirke 20 > 735
+antalya-piyazi	recipe	0	yield 840 g: kfasulyehas 400, tahin 70, sogan 60, domates 100, hyumurta 100, sarimsak 5, zeytinyagi 25, sirke 30, su 50 > 840
+nohut-salatasi	recipe	0	yield 655 g: nohuthas 350, domates 120, sogan 50, yesilbiber 60, maydanoz 25, zeytinyagi 30, limonsuyu 20 > 655
+yesil-mercimek-salatasi	recipe	0	yield 640 g: hmercimek 350, tazesogan 50, domates 100, havuc 60, maydanoz 25, zeytinyagi 30, limonsuyu 25 > 640
+kinoa-salatasi	recipe	0	yield 585 g: kinoa 300, domates 100, salatalik 100, maydanoz 40, zeytinyagi 25, limonsuyu 20 > 585
+patates-salatasi	recipe	0	yield 755 g: hpatates 600, tazesogan 60, maydanoz 25, zeytinyagi 45, limonsuyu 25 > 755
+rus-salatasi	recipe	0	yield 640 g: hpatates 250, bezelye 100, havuc 100, kornison 60, mayonez 130 > 640
+makarna-salatasi	recipe	0	yield 760 g: hmakarna 400, mayonez 70, yogurt 100, misir 80, kornison 60, bezelye 50 > 760
+yogurtlu-havuc-salatasi	recipe	0	yield 530 g: havuc 350, suzmeyogurt 200, zeytinyagi 25, sarimsak 5 > 530
+rende-havuc-salatasi	recipe	0	yield 332 g: havuc 300, zeytinyagi 12, limonsuyu 20 > 332
+kirmizi-lahana-salatasi	recipe	0	yield 390 g: klahana 350, zeytinyagi 20, limonsuyu 25 > 390
+pancar-salatasi	recipe	0	yield 515 g: pancar 350, suzmeyogurt 150, sarimsak 5, zeytinyagi 10 > 515
+brokoli-salatasi	recipe	0	yield 430 g: brokoli 400, zeytinyagi 25, limonsuyu 20, sarimsak 4 > 430
+kereviz-salatasi-yogurtlu	recipe	0	yield 555 g: kereviz 300, suzmeyogurt 200, mayonez 30, ceviz 30 > 555
+kozlenmis-patlican-salatasi	recipe	0	yield 610 g: kozpatlican 400, kapya 80, domates 80, zeytinyagi 35, sarimsak 6, limonsuyu 15 > 610
+yogurtlu-patlican	recipe	0	yield 580 g: kozpatlican 350, suzmeyogurt 200, zeytinyagi 25, sarimsak 6 > 580
+mutebbel	recipe	0	yield 585 g: kozpatlican 400, tahin 60, yogurt 80, limonsuyu 20, sarimsak 6, zeytinyagi 20 > 585
+cacik	recipe	0	yield 815 g: yogurt 400, salatalik 250, su 150, zeytinyagi 10, sarimsak 5, kurunane 2 > 815
+haydari	recipe	0	yield 420 g: suzmeyogurt 350, beyazpeynir 50, zeytinyagi 15, sarimsak 5, kurunane 2 > 420
+atom-acili-yogurt-meze	recipe	0	yield 395 g: suzmeyogurt 350, tereyagi 25, acibiber 20, sarimsak 5 > 395
+muhammara	recipe	0	yield 565 g: ceviz 120, kapya 250, bibersalcasi 50, galetaunu 50, zeytinyagi 50, nareksisi 25, su 30 > 565
+tarator	recipe	0	yield 350 g: ceviz 100, ekmek 80, zeytinyagi 50, sarimsak 8, limonsuyu 25, su 90 > 350
+kopoglu	recipe	0	yield 750 g: patlican 500, sivi 80, yogurt 250, domates 120, sarimsak 6 > 750
+yogurtlu-kizartma	recipe	0	yield 800 g: patlican 300, yesilbiber 150, kabak 200, sivi 90, yogurt 300, sarimsak 5 > 800
+zeytin-salatasi	recipe	0	yield 380 g: yesilzeytin 200, domates 80, tazesogan 40, nareksisi 20, zeytinyagi 25, ceviz 20 > 380
+zahter-salatasi	recipe	0	yield 290 g: roka 100, domates 100, sogan 40, nareksisi 20, zeytinyagi 30 > 290
+batirik	recipe	0	yield 930 g: bulgur 200, yerfistigi 80, tahin 50, domates 150, salca 30, sogan 60, maydanoz 30, su 350 > 930
+sumakli-sogan-salatasi	recipe	0	yield 224 g: sogan 200, maydanoz 20, zeytinyagi 5 > 224
+ispanak-koku-mezesi	recipe	0	yield 380 g: ispanak 400, zeytinyagi 30, limonsuyu 25, sarimsak 5 > 380
+kapya-biber-mezesi-yogurtlu	recipe	0	yield 470 g: kapya 300, suzmeyogurt 200, zeytinyagi 15, sarimsak 5 > 470
+girit-ezmesi	recipe	0	yield 390 g: beyazpeynir 200, tulum 80, fistik 40, ceviz 30, zeytinyagi 40, sarimsak 5 > 390
+tabule	recipe	0	yield 620 g: bulgur 60, su 90, maydanoz 150, domates 200, tazesogan 50, zeytinyagi 45, limonsuyu 40 > 620
+avokado-salatasi	recipe	0	yield 390 g: avokado 150, domates 120, marul 80, sogan 20, zeytinyagi 10, limonsuyu 15 > 390
+meyve-salatasi	recipe	0	yield 675 g: elma 150, muz 120, portakal 150, cilek 100, kivi 80, uzum 80 > 675
+turp-salatasi	recipe	0	yield 330 g: turp 300, zeytinyagi 12, limonsuyu 20 > 330
+domates-salatasi	recipe	0	yield 450 g: domates 250, salatalik 200 > 450
+salsa-sos	recipe	0	yield 375 g: domates 300, sogan 50, acibiber 15, limonsuyu 15 > 375
+tzatziki	recipe	0	yield 450 g: suzmeyogurt 300, salatalik 150, zeytinyagi 15, sarimsak 5 > 450
+et-doner-durum	recipe	0	yield 250 g: lavas 85, pismisdana 70, pkuzukiyma 30, domates 35, sogan 15, marul 20 > 250
+tavuk-doner-durum	recipe	0	yield 262 g: lavas 85, ptavukbut 100, sivi 6, mayonez 12, fpatates 25, kornison 12, marul 20, ketcap 6 > 262
+tombik-doner	recipe	0	yield 238 g: pide 95, pismisdana 70, pkuzukiyma 30, domates 30, marul 15 > 238
+adana-durum	recipe	0	yield 257 g: lavas 85, pkuzukiyma 115, kuyrukyagi 4, domates 30, sogan 20, maydanoz 5 > 257
+ciger-durum	recipe	0	yield 240 g: lavas 85, pkuzuciger 100, kuyrukyagi 8, sogan 25, domates 25 > 240
+tantuni-durum	recipe	0	yield 215 g: lavas 70, danakusbasi 110, sivi 14, domates 35, sogan 20, maydanoz 5 > 215
+tavuk-tantuni	recipe	0	yield 215 g: lavas 70, tgogus 110, sivi 14, domates 35, sogan 20, maydanoz 5 > 215
+cig-kofte-durum	recipe	0	yield 245 g: lavas 85, bulgur 40, su 45, bibersalcasi 12, sivi 6, nareksisi 12, marul 30, domates 20 > 245
+islak-hamburger	recipe	0	yield 118 g: hamburger 50, pkiyma 38, domates 25, sivi 5, salca 4 > 118
+ev-yapimi-burger	recipe	0	yield 278 g: hamburger 75, pkiyma 120, kasar 20, domates 25, marul 12, sogan 12, mayonez 15 > 278
+sosisli-sandvic	recipe	0	yield 158 g: sandvic 70, sosis 50, ketcap 12, mayonez 12, kornison 15 > 158
+sandvic-kasar-salam	recipe	0	yield 185 g: sandvic 90, kasar 25, salam 25, domates 25, marul 12, mayonez 8 > 185
+hindi-fumeli-sandvic	recipe	0	yield 164 g: ekmek 60, hindigogus 45, beyazpeynir 20, domates 25, marul 15 > 164
+tavuklu-sandvic	recipe	0	yield 224 g: sandvic 90, tavukpismis 80, mayonez 15, domates 25, marul 15 > 224
+balik-durum	recipe	0	yield 258 g: lavas 85, plevrek 100, sivi 10, sogan 15, domates 30, marul 20 > 258
+falafel-durum	recipe	0	yield 262 g: lavas 85, nohuthas 90, sivi 16, humus 25, domates 30, marul 20 > 262
+pilav-ustu-sokak-pilavi	recipe	0	yield 360 g: hpirinc 250, nohuthas 40, phaslamatavuk 50, tereyagi 14, sivi 6 > 360
+patso	recipe	0	yield 244 g: ekmek 125, fpatates 90, ketcap 15, mayonez 15 > 244
+doner-tabak-et-pilav-ve-patatesli	recipe	0	yield 345 g: pismisdana 85, pkuzukiyma 35, hpirinc 120, fpatates 60, domates 40, tereyagi 6 > 345
+durum-kofte-mangal	recipe	0	yield 234 g: lavas 85, pkiyma 100, domates 30, sogan 20 > 234
+cheddarli-patates-kizartmasi	recipe	0	yield 190 g: fpatates 150, kasar 25, mayonez 15 > 190
+tavuk-kova-kanat-but-karisik	recipe	0	yield 520 g: tavuk 500, un 70, yumurta 40, sivi 45 > 520
+fistikli-baklava	recipe	0	yield 1180 g: yufka 300, fistik 220, tereyagi 200, seker 380, su 160 > 1180
+soguk-baklava	recipe	0	yield 1500 g: yufka 300, findik 180, tereyagi 150, sut 600, seker 300, sutcik 50, krema 50 > 1500
+sobiyet	recipe	0	yield 1130 g: yufka 250, fistik 130, tereyagi 170, kaymak 150, seker 350, su 160 > 1130
+bulbul-yuvasi	recipe	0	yield 1110 g: yufka 300, fistik 160, tereyagi 180, seker 370, su 170 > 1110
+fistik-sarma	recipe	0	yield 1060 g: yufka 130, fistik 400, tereyagi 130, seker 330, su 130 > 1060
+burma-kadayif	recipe	0	yield 1220 g: kadayif 350, fistik 220, tereyagi 180, seker 370, su 180 > 1220
+tel-kadayif-cevizli	recipe	0	yield 1450 g: kadayif 450, ceviz 180, tereyagi 150, seker 450, su 320 > 1450
+ekmek-kadayifi-kaymakli	recipe	0	yield 1300 g: ekmek 300, seker 450, su 550, kaymak 150 > 1300
+kunefe	recipe	0	yield 800 g: kadayif 200, kasar 200, tereyagi 100, seker 220, su 130, fistik 20 > 800
+revani	recipe	0	yield 1700 g: irmik 180, un 120, seker 550, yumurta 200, yogurt 200, sivi 100, su 480 > 1700
+sambali	recipe	0	yield 1350 g: irmik 400, yogurt 300, seker 500, su 280, yerfistigi 30 > 1350
+sekerpare	recipe	0	yield 1550 g: un 400, irmik 80, tereyagi 180, pudra 100, yumurta 100, seker 450, su 400, findik 20 > 1550
+tulumba-tatlisi	recipe	0	yield 1330 g: un 300, su 400, yumurta 150, irmik 40, tereyagi 40, sivi 130, seker 450, su 250 > 1330
+lokma-tatlisi	recipe	0	yield 1200 g: un 400, su 400, maya 8, sivi 140, seker 420, su 220 > 1200
+halka-tatlisi	recipe	0	yield 1230 g: un 300, su 380, yumurta 150, sivi 150, seker 430, su 220 > 1230
+vezir-parmagi	recipe	0	yield 1330 g: un 300, su 380, yumurta 150, tereyagi 80, sivi 110, seker 440, su 240 > 1330
+kemalpasa-tatlisi	recipe	0	yield 1350 g: irmik 100, un 100, lor 150, yumurta 100, seker 500, su 650 > 1350
+balli-irmik-helvasi	recipe	0	yield 1050 g: irmik 250, tereyagi 125, seker 250, sut 550, camfistigi 40 > 1050
+un-helvasi	recipe	0	yield 880 g: un 250, tereyagi 150, seker 250, su 350 > 880
+hosmerim	recipe	0	yield 900 g: lor 500, irmik 120, seker 220, yumurtasarisi 40, sut 100 > 900
+sutlac	recipe	0	yield 1230 g: sut 1000, pirinc 80, seker 140, nisasta 25, su 200 > 1230
+muhallebi	recipe	0	yield 1120 g: sut 1000, un 40, nisasta 40, seker 150, tereyagi 15 > 1120
+keskul	recipe	0	yield 1130 g: sut 1000, badem 80, pirincunu 40, nisasta 20, seker 150 > 1130
+tavuk-gogsu-tatlisi	recipe	0	yield 1150 g: sut 1000, phaslamatavuk 60, pirincunu 70, nisasta 30, seker 180, tereyagi 20 > 1150
+gullac	recipe	0	yield 1500 g: nisasta 150, sut 1200, seker 280, ceviz 80, nar 40 > 1500
+asure	recipe	0	yield 2050 g: bugday 200, nohut 60, kfasulye 60, seker 300, kkayisi 80, kincir 70, kuzum 60, ceviz 50, su 1700 > 2050
+zerde	recipe	0	yield 1200 g: pirinc 80, seker 200, nisasta 25, su 1100, camfistigi 15, kuzum 15 > 1200
+incir-uyutmasi	recipe	0	yield 1130 g: sut 1000, kincir 250 > 1130
+trilece	recipe	0	yield 1450 g: un 150, yumurta 250, seker 200, sut 600, krema 200, kondanse 100, glikoz 60 > 1450
+profiterol	recipe	0	yield 1350 g: un 130, su 180, tereyagi 90, yumurta 200, sut 500, seker 130, nisasta 40, bitter 150, krema 80 > 1350
+magnolia	recipe	0	yield 1100 g: sut 600, seker 100, nisasta 40, krema 150, biskuvi 120, muz 150 > 1100
+mozaik-pasta	recipe	0	yield 800 g: biskuvi 400, tereyagi 125, sut 100, seker 100, kakao 40, yumurta 50 > 800
+yas-pasta-cikolatali	recipe	0	yield 1400 g: un 180, yumurta 200, seker 250, sut 350, krema 250, bitter 200, kakao 30, nisasta 30, sivi 50 > 1400
+meyveli-yas-pasta	recipe	0	yield 1480 g: un 180, yumurta 200, seker 230, sut 400, krema 300, cilek 250, nisasta 35 > 1480
+kek	recipe	0	yield 970 g: un 300, seker 250, yumurta 200, sivi 130, sut 200, kabartma 10 > 970
+uzumlu-kek	recipe	0	yield 1040 g: un 300, seker 220, yumurta 200, sivi 130, sut 180, kuzum 80, ceviz 60 > 1040
+islak-kek	recipe	0	yield 1200 g: un 250, seker 330, yumurta 200, sivi 170, sut 350, kakao 40 > 1200
+muffin-cikolatali	recipe	0	yield 960 g: un 300, seker 220, yumurta 150, sivi 130, sut 180, bitter 100 > 960
+yaban-mersinli-muffin	recipe	0	yield 950 g: un 300, seker 200, yumurta 120, sivi 120, sut 180, visne 150 > 950
+sufle	recipe	0	yield 590 g: bitter 200, tereyagi 100, yumurta 200, seker 90, un 60 > 590
+un-kurabiyesi	recipe	0	yield 720 g: un 400, tereyagi 230, pudra 130 > 720
+elmali-kurabiye	recipe	0	yield 1050 g: un 400, margarin 180, pudra 70, yogurt 60, yumurta 50, elma 400, seker 60, ceviz 50 > 1050
+acibadem-kurabiyesi	recipe	0	yield 670 g: badem 300, seker 350, yumurtaaki 120 > 670
+cevizli-kurabiye	recipe	0	yield 740 g: un 350, tereyagi 200, pudra 110, ceviz 100, yumurta 50 > 740
+kakaolu-kurabiye-browni	recipe	0	yield 920 g: un 350, tereyagi 150, seker 280, kakao 40, yumurta 100, su 100 > 920
+susamli-kurabiye	recipe	0	yield 660 g: un 400, margarin 170, yogurt 60, susam 80, yumurta 40 > 660
+truf-cikolatali-top	recipe	0	yield 310 g: bitter 200, krema 100, kakao 15 > 310
+hurma-toplari	recipe	0	yield 415 g: hurma 250, ceviz 100, yulaf 60, kakao 15 > 415
+kabak-tatlisi	recipe	0	yield 950 g: balkabagi 1000, seker 350, ceviz 60, su 50 > 950
+ayva-tatlisi	recipe	0	yield 1200 g: ayva 900, seker 350, kaymak 80, su 250 > 1200
+incir-tatlisi	recipe	0	yield 880 g: kincir 400, ceviz 80, seker 150, su 350 > 880
+kestane-sekeri	recipe	0	yield 480 g: kestane 300, seker 220, su 40 > 480
+kestaneli-pasta	recipe	0	yield 880 g: kestane 400, sut 200, seker 150, krema 150, bitter 50 > 880
+komposto	recipe	0	yield 1350 g: kayisi 400, seker 130, su 900 > 1350
+dondurmali-irmik-helvasi	recipe	0	yield 700 g: irmik 120, tereyagi 60, seker 120, sut 260, dondurma 200 > 700
+oreolu-cheesecake-evde	recipe	0	yield 1290 g: labne 500, mascarpone 200, seker 160, yumurta 150, biskuvi 200, tereyagi 80, krema 100 > 1290
+waffle-cikolatali-meyveli	recipe	0	yield 400 g: un 90, yumurta 40, sut 100, tereyagi 20, nutella 60, muz 60, cilek 60, findik 10 > 400
+cikolatali-krep	recipe	0	yield 370 g: un 80, yumurta 50, sut 160, nutella 50, muz 60 > 370
+cikolatali-kruvasan	recipe	0	yield 80 g: milfoy 60, nutella 20 > 80
+churros	recipe	0	yield 620 g: un 250, su 320, tereyagi 50, sivi 90, seker 60 > 620
+kerebic	recipe	0	yield 950 g: irmik 400, tereyagi 200, fistik 200, seker 130, su 80 > 950
+paluze-pelte	recipe	0	yield 1050 g: nisasta 90, uzum 500, seker 80, su 500 > 1050
+nevzine	recipe	0	yield 1230 g: un 400, tereyagi 130, tahin 90, ceviz 130, pekmez 180, seker 200, su 200, yumurta 50 > 1230
+sutlu-nuriye	recipe	0	yield 1200 g: yufka 300, findik 180, tereyagi 150, seker 300, sut 350, su 100 > 1200
+cennet-camuru	recipe	0	yield 720 g: irmik 150, tereyagi 80, seker 180, kaymak 100, fistik 60, sut 200 > 720
+haytali-bici-bici	recipe	0	yield 1050 g: nisasta 60, sut 500, dondurma 150, seker 100, su 300 > 1050
+krem-brule	recipe	0	yield 650 g: krema 400, yumurtasarisi 100, seker 100, sut 100 > 650
+panna-cotta	recipe	0	yield 730 g: krema 400, sut 250, seker 90 > 730
+limonlu-tart	recipe	0	yield 980 g: un 250, tereyagi 200, seker 230, yumurta 200, limonsuyu 120, krema 80 > 980
+lalanga-serbetli	recipe	0	yield 680 g: un 300, su 200, sivi 80, seker 120, su 60 > 680
+asure-sekersiz	recipe	0	yield 1950 g: bugday 200, nohut 60, kfasulye 60, kkayisi 120, kincir 100, kuzum 80, ceviz 50, su 1500 > 1950
+fistik-ezmeli-muzlu-tost	recipe	0	yield 118 g: ekmek 50, fistikezmesi 20, muz 50 > 118
+nutellali-ekmek	recipe	0	yield 50 g: ekmek 30, nutella 20 > 50
+recelli-ekmek	recipe	0	yield 50 g: ekmek 30, tereyagi 5, seker 9, kayisi 8 > 50
+peynirli-ekmek	recipe	0	yield 60 g: ekmek 30, beyazpeynir 30 > 60
+salcali-ekmek	recipe	0	yield 48 g: ekmek 30, salca 12, zeytinyagi 6 > 48
+fit-protein-puding	recipe	0	yield 315 g: sut 200, badem 15, yulaf 20, suzmeyogurt 80, kakao 5 > 315
+yogurtlu-granola-kasesi	recipe	0	yield 340 g: yogurt 200, granola 40, muz 50, cilek 50 > 340
+meyveli-yogurt-ev-sekersiz	recipe	0	yield 330 g: yogurt 200, elma 80, muz 50 > 330
+karisik-kuru-meyve	recipe	0	yield 220 g: kkayisi 60, kincir 60, kuzum 50, hurma 50 > 220
+kokteyl-cerez	recipe	0	yield 200 g: yerfistigi 100, cips 100 > 200
+elma-cipsi	recipe	0	yield 88 g: elma 600 > 88
+sekerli-cay	recipe	0	yield 105 g: su 100, seker 5 > 105
+sutlu-cay	recipe	0	yield 220 g: su 180, sut 40 > 220
+turk-kahvesi-sekerli	recipe	0	yield 71 g: su 65, seker 7 > 71
+menengic-kahvesi	recipe	0	yield 195 g: sut 180, fistik 12, seker 8 > 195
+dibek-kahvesi	recipe	0	yield 64 g: sut 60, seker 4, kakao 1 > 64
+3-u-1-arada-kahve	recipe	0	yield 196 g: su 180, seker 9, sutozu 5, kahve 2 > 196
+flat-white	recipe	0	yield 170 g: sut 130, espresso 40 > 170
+karamel-macchiato	recipe	0	yield 340 g: sut 250, espresso 60, glikoz 30 > 340
+white-chocolate-mocha	recipe	0	yield 350 g: sut 230, espresso 60, sutcik 30, seker 10, krema 20 > 350
+pumpkin-spice-latte	recipe	0	yield 345 g: sut 230, espresso 60, glikoz 35, krema 20 > 345
+chai-tea-latte	recipe	0	yield 335 g: sut 180, su 130, seker 25 > 335
+matcha-latte	recipe	0	yield 262 g: sut 250, seker 12 > 262
+yulaf-sutlu-latte	recipe	0	yield 295 g: yulaf 12, su 220, sivi 3, espresso 60 > 295
+affogato	recipe	0	yield 130 g: dondurma 100, espresso 30 > 130
+milkshake	recipe	0	yield 360 g: sut 200, dondurma 150, seker 10 > 360
+muzlu-sut-ev-sekersiz	recipe	0	yield 300 g: sut 200, muz 100 > 300
+atom-muz-bal-sut	recipe	0	yield 335 g: sut 200, muz 100, bal 20, findik 15 > 335
+yesil-smoothie	recipe	0	yield 340 g: ispanak 50, elma 120, salatalik 80, limonsuyu 10, su 80 > 340
+muzlu-protein-shake-sutlu	recipe	0	yield 420 g: sut 250, muz 100, yumurtaaki 60, yerfistigi 10 > 420
+sicak-sut-balli	recipe	0	yield 210 g: sut 200, bal 10 > 210
+kizilcik-serbeti	recipe	0	yield 860 g: visne 100, seker 80, su 700 > 860
+ev-limonatasi-az-sekerli	recipe	0	yield 820 g: limonsuyu 80, seker 40, su 700 > 820
+ayran-ev-sulu	recipe	0	yield 800 g: yogurt 400, su 400 > 800
+taze-meyve-suyu-karisik	recipe	0	yield 500 g: elma 250, portakal 250 > 500
+mojito-alkolsuz	recipe	0	yield 300 g: su 250, seker 28, limonsuyu 25 > 300
+kokteyl-alkollu-ortalama	recipe	1	yield 199 g: rakiham 35, seker 14, portakal 20, su 130 > 199
+raki-sulu	recipe	1	yield 180 g: rakiham 90, su 90 > 180
+sarimsakli-yogurt	recipe	0	yield 205 g: yogurt 200, sarimsak 5 > 205
+besamel-sos	recipe	0	yield 540 g: sut 500, un 40, tereyagi 45 > 540
+domates-sosu-ev-yagli	recipe	0	yield 400 g: domates 500, sivi 30, sarimsak 8 > 400
+tereyagli-salca-sosu	recipe	0	yield 95 g: tereyagi 50, salca 20, su 30 > 95
+zeytinyagli-limon-sos	recipe	0	yield 100 g: zeytinyagi 60, limonsuyu 40 > 100
+tahin-sos	recipe	0	yield 145 g: tahin 60, limonsuyu 25, su 60 > 145
+yogurtlu-mayonezli-sos	recipe	0	yield 124 g: mayonez 60, yogurt 60, sarimsak 4 > 124
+cemen	recipe	0	yield 200 g: bibersalcasi 60, sarimsak 20, baharat 40, su 80 > 200
+ketcap-mayonez-karisimi	recipe	0	yield 100 g: ketcap 50, mayonez 50 > 100
+ev-yapimi-findik-kremasi-fit	recipe	0	yield 330 g: findik 200, kakao 25, bal 50, sut 60 > 330
+cikolata-ganaj	recipe	0	yield 395 g: bitter 200, krema 200 > 395
+kavrulmus-kiyma	recipe	0	yield 440 g: kiyma 500, sogan 100, sivi 10 > 440
+haslanmis-asurelik-bugday	recipe	0	yield 270 g: bugday 100, su 180 > 270
+sarimsak-tursusu	recipe	0	yield 118 g: sarimsak 85, sirke 15, su 20 > 118
+fasulye-tursusu	recipe	0	yield 108 g: tfasulye 90, sirke 10, su 10 > 108
+yesil-domates-tursusu	recipe	0	yield 106 g: domates 92, sirke 10, su 5 > 106
+patlican-tursusu	recipe	0	yield 106 g: patlican 85, sarimsak 5, havuc 8, sirke 10 > 106
+acur-tursusu	recipe	0	yield 104 g: salatalik 92, sirke 8, su 5 > 104
+karnabahar-tursusu	recipe	0	yield 104 g: karnabahar 90, sirke 10, su 5 > 104
+bamya-tursusu	recipe	0	yield 104 g: bamya 90, sirke 10, su 5 > 104
+turp-tursusu	recipe	0	yield 104 g: turp 90, sirke 10, su 5 > 104
+erik-tursusu	recipe	0	yield 104 g: kayisi 88, sirke 12, su 5 > 104
+sogan-tursusu	recipe	0	yield 104 g: sogan 88, sirke 12, su 5 > 104
+tursu-kavurmasi	recipe	0	yield 580 g: tfasulye 500, sogan 120, sivi 40 > 580
+abugannus	recipe	0	yield 680 g: kozpatlican 400, domates 150, kapya 80, sarimsak 8, nareksisi 20, zeytinyagi 40 > 680
+bostana-salatasi	recipe	0	yield 700 g: domates 400, yesilbiber 80, sogan 60, maydanoz 30, bibersalcasi 20, nareksisi 40, su 80 > 700
+cokelekli-salata-surk	recipe	0	yield 390 g: lor 150, domates 150, sogan 50, zeytinyagi 30, bibersalcasi 15 > 390
+ege-ot-salatasi-lorlu	recipe	0	yield 322 g: roka 80, semizotu 80, marul 80, lor 50, zeytinyagi 20, limonsuyu 15 > 322
+tavuklu-mayonezli-salata	recipe	0	yield 398 g: phaslamatavuk 200, mayonez 60, yogurt 50, kornison 50, misir 40 > 398
+yumurta-salatasi	recipe	0	yield 278 g: hyumurta 200, tazesogan 40, maydanoz 15, zeytinyagi 15, limonsuyu 10 > 278
+murtuga	recipe	0	yield 325 g: un 120, tereyagi 80, yumurta 150 > 325
+kavut	recipe	0	yield 350 g: tamun 120, tereyagi 60, su 200 > 350
+papara	recipe	0	yield 570 g: ekmek 200, yogurt 200, tereyagi 35, su 150 > 570
+kahvaltilik-patates-kavurma	recipe	0	yield 590 g: hpatates 500, sivi 35, sogan 60, yesilbiber 40 > 590
+eritilmis-kasar-sahanda	recipe	0	yield 105 g: kasar 100, tereyagi 10 > 105
+simit-tost	recipe	0	yield 166 g: simit 110, kasar 40, sucuk 20 > 166
+kusleme	recipe	0	yield 500 g: pismiskuzu 60, pbonfile 440 > 500
+simit-kebabi	recipe	0	yield 480 g: pkuzukiyma 380, bulgur 40, fistik 20, sogan 40 > 480
+sogan-kebabi	recipe	0	yield 580 g: pkuzukiyma 300, sogan 350, nareksisi 25, salca 10 > 580
+yenidunya-kebabi	recipe	0	yield 540 g: pkuzukiyma 300, kayisi 300 > 540
+sebzeli-kofte-firin	recipe	0	yield 540 g: pkiyma 330, kabak 80, havuc 60, galetaunu 45, yumurta 50 > 540
+tirit	recipe	0	yield 830 g: pkusbasi 200, pide 200, etsuyu 250, yogurt 150, tereyagi 35 > 830
+patlican-silkme	recipe	0	yield 1180 g: patlican 700, kuzukusbasi 300, sogan 120, domates 250, sivi 60, su 100 > 1180
+eksili-et-nohutlu	recipe	0	yield 950 g: danakusbasi 400, nohuthas 200, sogan 150, salca 25, limonsuyu 30, sivi 30, su 300 > 950
+etli-borani	recipe	0	yield 950 g: danakusbasi 200, nohuthas 200, pazi 300, yogurt 300, sivi 35 > 950
+ankara-tava	recipe	0	yield 1150 g: kuzukusbasi 350, makarna 200, domates 150, tereyagi 35, su 600 > 1150
+patates-koftesi	recipe	0	yield 830 g: hpatates 600, yumurta 100, galetaunu 50, kasar 60, sivi 60 > 830
+fellah-koftesi	recipe	0	yield 900 g: bulgur 200, irmik 80, un 50, su 330, bibersalcasi 40, domates 200, sivi 50, sarimsak 10 > 900
+zeytinyagli-bakla-enginar	recipe	0	yield 880 g: enginar 400, icbakla 250, sogan 80, zeytinyagi 55, limonsuyu 20, su 150 > 880
+ciris-otu-yemegi	recipe	0	yield 850 g: pirasa 500, bulgur 60, sogan 80, tereyagi 35, su 250 > 850
+mantar-guvec-kasarli	recipe	0	yield 700 g: mantar 500, domates 150, yesilbiber 80, tereyagi 30, kasar 80 > 700
+sote-sebze-cin-usulu	recipe	0	yield 580 g: brokoli 200, havuc 150, kapya 150, kabak 150, sivi 25, susam 6 > 580
+kiymali-meyhane-pilavi	recipe	0	yield 1330 g: bulgur 350, kiyma 100, domates 200, bibersalcasi 25, sivi 45, su 800 > 1330
+pirinc-lapasi	recipe	0	yield 730 g: pirinc 100, su 700 > 730
+acem-pilavi	recipe	0	yield 1130 g: pirinc 320, kuzukusbasi 200, badem 30, kuzum 25, tereyagi 55, su 600 > 1130
+hatay-tepsi-oruk	recipe	0	yield 1150 g: bulgur 300, kiyma 400, sogan 200, ceviz 60, sivi 70, su 250 > 1150
+biberli-ekmek-hatay	recipe	0	yield 820 g: un 350, su 210, bibersalcasi 120, lor 120, sogan 80, susam 15, zeytinyagi 60 > 820
+kaytaz-boregi	recipe	0	yield 540 g: milfoy 300, kiyma 200, sogan 100, nareksisi 15 > 540
+sembusek	recipe	0	yield 760 g: un 300, su 180, kiyma 220, sogan 120, domates 60, sivi 25 > 760
+kulunce	recipe	0	yield 800 g: un 500, tereyagi 150, sut 180, seker 60, susam 30 > 800
+afyon-bukmesi	recipe	0	yield 1100 g: un 500, su 270, hmercimek 300, sogan 100, sivi 100 > 1100
+patatesli-ekmek	recipe	0	yield 860 g: un 500, hpatates 200, su 250, maya 6 > 860
+ay-coregi	recipe	0	yield 800 g: un 400, seker 150, ceviz 80, tereyagi 100, sut 150, kakao 15 > 800
+berliner-poncik	recipe	0	yield 850 g: un 400, sut 180, yumurta 80, seker 120, sivi 110, tereyagi 40, nisasta 20 > 850
+pizza-rulo-hazir	recipe	0	yield 750 g: un 350, su 180, salca 35, kasar 150, sosis 80, sivi 40 > 750
+sogan-corbasi	recipe	0	yield 1400 g: sogan 600, tereyagi 35, un 15, etsuyu 900, ekmek 60, kasar 60 > 1400
+un-corbasi	recipe	0	yield 1100 g: un 70, tereyagi 35, su 1000, sut 100 > 1100
+bors-corbasi	recipe	0	yield 1650 g: pancar 300, lahana 200, danakusbasi 150, havuc 80, sogan 80, salca 20, sivi 20, su 1000 > 1650
+yesil-sebze-corbasi-diyet	recipe	0	yield 1400 g: kabak 300, brokoli 200, ispanak 150, sogan 80, zeytinyagi 10, su 800 > 1400
+gerdan-tatlisi	recipe	0	yield 600 g: pismiskuzu 150, seker 300, ceviz 60, su 250 > 600
+mafis-tatlisi	recipe	0	yield 880 g: un 300, yumurta 150, yogurt 60, sivi 90, seker 300, su 150 > 880
+visneli-ekmek-kadayifi	recipe	0	yield 1080 g: ekmek 250, visne 400, seker 350, su 250 > 1080
+cikolatali-cilek	recipe	0	yield 398 g: cilek 300, bitter 100 > 398
+badem-ezmesi-tatli	recipe	0	yield 600 g: badem 300, seker 280, su 40 > 600
+fistik-ezmesi-antep-tatli	recipe	0	yield 600 g: fistik 300, seker 280, su 40 > 600
+yogurt-tatlisi	recipe	0	yield 1280 g: un 180, irmik 80, yogurt 250, yumurta 150, seker 400, sivi 60, su 350 > 1280
+portakal-tatlisi	recipe	0	yield 850 g: portakal 600, seker 250, su 200 > 850
+fit-cheesecake-labneli-sekersiz	recipe	0	yield 800 g: labne 200, suzmeyogurt 400, yumurta 100, muz 150, yulaf 80 > 800
+fit-kek-yulafli-muzlu-sekersiz	recipe	0	yield 640 g: yulaf 180, muz 250, yumurta 150, sut 120, ceviz 40, kakao 15 > 640
+tavuk-dolma-ic-pilavli	recipe	0	yield 820 g: tavuk 600, hpirinc 300, kuzum 15, camfistigi 15, tereyagi 20 > 820
+tavuk-begendi	recipe	0	yield 1180 g: tgogus 450, kozpatlican 500, sut 250, un 35, tereyagi 45, kasar 40, domates 120, sivi 15 > 1180
+tavuklu-bulgur-kasesi	recipe	0	yield 328 g: hbulgur 200, tavukpismis 120, zeytinyagi 8 > 328
+lokma-tavuk-popcorn-tavuk	recipe	0	yield 500 g: tgogus 400, un 70, yumurta 50, sivi 65 > 500
+subye	recipe	0	yield 950 g: cekirdek 80, seker 120, su 800 > 950
+reyhan-serbeti	recipe	0	yield 1000 g: seker 100, su 900, limonsuyu 20 > 1000
+proteinli-kahve-sutlu-whey-ile	recipe	0	yield 287 g: sut 200, kahve 2, whey 25, su 60 > 287
+et-doner-ekmek-yarim	recipe	0	yield 295 g: ekmek 125, pismisdana 70, pkuzukiyma 30, domates 35, sogan 15, marul 20 > 295
+et-doner-ekmek-ceyrek	recipe	0	yield 157 g: ekmek 65, pismisdana 38, pkuzukiyma 16, domates 19, sogan 8, marul 11 > 157
+tavuk-doner-ekmek-yarim	recipe	0	yield 291 g: ekmek 125, ptavukbut 100, sivi 6, mayonez 10, domates 30, marul 20 > 291
+tavuk-doner-ekmek-ceyrek	recipe	0	yield 156 g: ekmek 65, ptavukbut 55, sivi 3, mayonez 6, domates 16, marul 11 > 156
+kofte-ekmek-yarim	recipe	0	yield 292 g: ekmek 125, pkiyma 90, galetaunu 7, sogan 20, domates 35, marul 15 > 292
+kofte-ekmek-ceyrek	recipe	0	yield 157 g: ekmek 65, pkiyma 50, galetaunu 4, sogan 11, domates 19, marul 8 > 157
+sucuk-ekmek-yarim	recipe	0	yield 225 g: ekmek 125, sucuk 70, domates 30 > 225
+sucuk-ekmek-ceyrek	recipe	0	yield 119 g: ekmek 65, sucuk 38, domates 16 > 119
+kokorec-yarim	recipe	0	yield 259 g: ekmek 125, piskembe 65, kuyrukyagi 14, pkuzukiyma 35, domates 20 > 259
+kokorec-ceyrek	recipe	0	yield 139 g: ekmek 65, piskembe 36, kuyrukyagi 8, pkuzukiyma 19, domates 11 > 139
+balik-ekmek-yarim	recipe	0	yield 305 g: ekmek 125, plevrek 100, sivi 10, sogan 25, marul 20, domates 25 > 305
+balik-ekmek-ceyrek	recipe	0	yield 165 g: ekmek 65, plevrek 55, sivi 6, sogan 14, marul 11, domates 14 > 165
+tavuk-ekmek-yarim	recipe	0	yield 279 g: ekmek 125, tavukpismis 90, sivi 6, domates 30, marul 20, mayonez 8 > 279
+tavuk-ekmek-ceyrek	recipe	0	yield 149 g: ekmek 65, tavukpismis 50, sivi 3, domates 16, marul 11, mayonez 4 > 149
+kavurma-ekmek-yarim	recipe	0	yield 235 g: ekmek 125, kavurma 80, domates 30 > 235
+kavurma-ekmek-ceyrek	recipe	0	yield 125 g: ekmek 65, kavurma 44, domates 16 > 125
+peynir-ekmek-yarim	recipe	0	yield 235 g: ekmek 125, beyazpeynir 70, domates 40 > 235
+peynir-ekmek-ceyrek	recipe	0	yield 125 g: ekmek 65, beyazpeynir 38, domates 22 > 125
+tavuklu-salata	recipe	0	yield 392 g: tavukpismis 110, marul 100, domates 80, salatalik 60, misir 20, zeytinyagi 14, limonsuyu 10 > 392
+yogurtlu-kebap	recipe	0	yield 428 g: pkuzukiyma 150, pide 80, yogurt 120, domates 70, tereyagi 12 > 428
+balli-ekmek	recipe	0	yield 49 g: ekmek 30, tereyagi 5, bal 14 > 49
+tereyagli-ekmek	recipe	0	yield 38 g: ekmek 30, tereyagi 8 > 38
+salcali-makarna	recipe	0	yield 975 g: hmakarna 900, salca 45, sivi 35 > 975
+light-ayran	recipe	0	yield 400 g: yagsizyogurt 200, su 200 > 400
+double-espresso	recipe	0	yield 100 g: espresso 100 > 100
+ulker-cikolatali-gofret	off	0	OFF 8690504135913 Ülker Çikolatalı Gofret
+ulker-albeni	off	0	OFF 8690504034506 Ülker Albeni
+ulker-halley	off	0	OFF 8690504034032 Ülker Halley
+ulker-biskrem	off	0	OFF 8690504114154 Ülker Biskrem
+ulker-dido	off	0	OFF 8690504028536 Ülker Dido Sütlü Çikolatalı Gofret
+ulker-metro	off	0	OFF 8690504039884 Ülker Metro Klasik
+ulker-cokonat	off	0	OFF 8690504027508 Ülker Çokonat
+ulker-laviva	off	0	OFF 8690504065395 Laviva Ülker Laviva Filled Chocolate with Biscuits 35 g
+ulker-caramio	off	0	OFF 8690766149949 Ülker Caramio Karamel
+ulker-cokoprens	off	0	OFF 8690504007807 Ülker Çokoprens
+ulker-coco-star	off	0	OFF 8690504050056 Ülker Coco Star Hindistan Cevizli Bar
+ulker-cizi	off	0	OFF 8690504009207 Ülker Çizi
+ulker-cubuk-kraker	off	0	OFF 8690504017301 Ülker Çubuk Kraker
+ulker-krispi	off	0	OFF 8690504108429 Krispi Ülker Krispi Ridged Spicy Cracker 48 g
+ulker-tac-kraker	off	0	OFF 8690504009603 Taç Kraker Ülker Taç Crackers 76 g
+ulker-altinbasak	off	0	OFF 8690504011606 ÜLKER Altinbasak
+ulker-altinbasak-tahil-cipsi	off	0	OFF 8690504011361 ÜLKER altınbaşak Tahıl Cipsi
+ulker-rulokat	off	0	OFF 8690766086473 Ülker Rulokat
+ulker-9-kat-tat	off	0	OFF 8690504019503 9 Kat Tat Ülker 9 Kat Tat Hazelnut Wafer 39 g
+ulker-hanimeller	off	0	OFF 8690504012139 Ülker Hanımeller
+ulker-probis	off	0	OFF 8690504007203 Ülker PROBIS Proteinli Bisküvi
+ulker-rondo	off	0	OFF 8690504012740 Ülker Rondo
+ulker-haylayf	off	0	OFF 8690504008101 ülker haylayf
+ulker-saklikoy	off	0	OFF 8690504082668 Ülker Saklıköy Sütlü Kremalı Bisküvi
+ulker-ikram	off	0	OFF 8690504010104 Ülker İkram
+ulker-potibor	off	0	OFF 8690504017264 Ülker ülker Pötibör Bisküvi
+ulker-bebe-biskuvisi	off	0	OFF 8690504016885 Ülker Ülker bebe sutlu biskuvit
+ulker-kekstra	off	0	OFF 8690766082307 Ülker Kekstra
+ulker-dankek	off	0	OFF 8690504067863 Dankek Ülker Dankek Marble Baton Cake 200 g
+ulker-olala-sufle	off	0	OFF 8690504081333 Ülker Olala Souffle Raspberry
+ulker-bitter-cikolata-60	off	0	OFF 8690504142973 Ülker Bitter Çikolata %60
+ulker-sutlu-cikolata	off	0	OFF 8690504142959 Ülker ülker
+ulker-napoliten	off	0	OFF 8690504023135 Ülker Ülker Napoliten Milk Chocolate 33 g
+ulker-cokokrem	off	0	OFF 8690504121541 Ülker Çokokrem
+ulker-teremyag	off	0	OFF 8691375673085 Ülker Ulker Teremyag Margarin / Unsalted Margarine - 250 GR
+cola-turka	off	0	OFF 8690504513100 Ülker Cola turka
+go-ahead-protein-bar	off	0	OFF 8683508112073 Ülker GO ahead Protein Bar
+eti-browni-intense	off	0	OFF 8690526076379 50 g Browni Intense Çikolatalı Kek&quot;
+eti-browni-gold	off	0	OFF 8690526053738 Eti Eti Browni Gold
+eti-popkek	off	0	OFF 8690526083711 Eti Pop Kek Çikolatalı
+eti-popkek-muzlu	off	0	OFF 8690526083728 Eti Eti Popkek Banana Cake 60 g
+eti-topkek	off	0	OFF 8690526056128 Eti Eti Topkek Fruit Cake 40 g
+eti-karam	off	0	OFF 8690526028040 Eti Karam Bitter Çikolata
+eti-karam-gurme-gofret	off	0	OFF 8690526095417 Eti Eti Karam Gourmet Dark-Chocolate Wafer 50 g
+eti-canga	off	0	OFF 8690526047256 ETI Canga Peanut Chocolate Bar
+eti-wanted	off	0	OFF 8690526018713  Wanted
+eti-cin	off	0	OFF 8690526063140 Eti Cin
+eti-puf	off	0	OFF 86920124 Eti Puf Kakao
+eti-tutku	off	0	OFF 8690526083254 ETİ Tutku bisküvi
+eti-burcak	off	0	OFF 8690526061108 Eti Burcak
+eti-burcak-sutlu-cikolatali	off	0	OFF 8690526063508 Eti Eti Burçak Milk Chocolate Biscuits 114 g
+eti-hosbes	off	0	OFF 8690526085340 ETİ Hoşbeş
+eti-crax	off	0	OFF 8690533034010 Eti Crax Sade Çubuk Kraker
+eti-crax-baharatli	off	0	OFF 8690533014234 Eti Crax Baharatlı
+eti-gong	off	0	OFF 8690526084671 ETİ Eti Gong
+eti-benimo	off	0	OFF 8690526643298 Eti Eti Benimo Bite-Size Chocolate Biscuits 80 g
+eti-negro	off	0	OFF 8690526793184 Eti Nero
+eti-cicibebe	off	0	OFF 8690526001135 Eti Eti Cici Bebe
+eti-sut-burger	off	0	OFF 86924962 Eti Süt Burger
+eti-form-kepekli-biskuvi	off	0	OFF 86926249 Eti Limon Lifli Kepekli Bisküvi
+eti-whola-digestive	off	0	OFF 8690526082004 Eti Whola Digestive Biscuits Classic
+eti-lifalif-yulaf-ezmesi	off	0	OFF 8690526039503 Eti Eti Lifalif Fine-Ground Oat Flakes 350 g
+eti-lifalif-granola	off	0	OFF 8690526024608 Eti Lifalif Granola
+eti-lifalif-yulaf-bar	off	0	OFF 8690526307756 Eti Lifalif Kuru Meyveli Yulaflı Bar
+eti-findikli-kare-cikolata	off	0	OFF 8690526047515 Eti Eti Hazelnut Milk Chocolate Square 60 g
+eti-cikolatali-gofret	off	0	OFF 8690526016573 Eti Chocolate Gofret
+eti-dare	off	0	OFF 8690526751450 ETI Десерт Dare С Черен Шоколад
+torku-banada	off	0	OFF 8690120161648 Torku Banada
+torku-no-1	off	0	OFF 8690120060170 Torku no:1
+torku-favorimo	off	0	OFF 8690120047935 Torku Favorimo
+torku-tam-yulafli-biskuvi	off	0	OFF 8690120060590 Torku Tam yulafli bisküvi
+torku-sutlu-cikolata	off	0	OFF 8690120150543 Torku Bol Sütlü Çikolata
+torku-helva	off	0	OFF 8690120059914 Torku Torku Helva
+torku-tost-peyniri	off	0	OFF 8680181125246 Torku Torku tost peyniri 600
+torku-suzme-peynir	off	0	OFF 8680181055956 torku Torku süzme peynir 850
+torku-sucuk	off	0	OFF 8680181084857 Torku Fermented Beef Sucuk
+torku-tam-yagli-sut	off	0	OFF 8680181000017 Torku Tam Yağlı Doğal Süt
+pinar-sut	off	0	OFF 8690565100530 Pinar Pinar Süt 1 lt
+pinar-protein-sut	off	0	OFF 8690565023594 Pınar Protein coffee milk
+pinar-protein-sut-cilekli	off	0	OFF 8690565019412 Pınar Protein Çilek
+pinar-beyaz-krem-peynir	off	0	OFF 8690565006702 Pınar Pınar Fresh Cream Cheese
+pinar-suzme-peynir	off	0	OFF 8690565011928 Pınar Süzme Peynir
+pinar-ayran	off	0	OFF 8690565330289 Pinar Ayran
+pinar-kido-muzlu-sut	off	0	OFF 8690565022085 Pınar Kido muzlu süt
+pinar-klasik-dana-sucuk	off	0	OFF 8690527021149 Pınar Klasik Dana Sucuk
+pinar-hindi-sosis	off	0	OFF 8690527030882 Pınar Hindi Sosis
+pinar-hindi-gogus-fume	off	0	OFF 8690527200285 Pınar Hindi Göğüs Füme
+sutas-yogurt	off	0	OFF 8690767160127 Sütaş Sütaş Plain Yogurt 1000 g
+sutas-suzme-yogurt	off	0	OFF 8690767673887 Sütaş Süzme Yoğurt
+sutas-ayran	off	0	OFF 8690767714450 Sütaş Ayran
+sutas-kasar	off	0	OFF 8690767716546 Sütaş Sütaş kaşar 600
+sutas-beyaz-peynir	off	0	OFF 8690767670923 sütaş Sütaş beyaz peynir 500
+sutas-suzme-peynir	off	0	OFF 8681324003056 Sütaş Sütaş süzme 900
+sutas-labne	off	0	OFF 86938044 Sütaş Sütaş Labne
+sutas-tereyagi	off	0	OFF 8681324003827 Sütaş Sütaş tereyağı 225 yayık
+sutas-ucgen-peynir	off	0	OFF 8690767675430 Sütaş Üçgen Peynir
+sutas-cikolatali-sut	off	0	OFF 8681324004312 Sütaş Sütaş milk 180 chocolate
+sutas-kaf-kefir	off	0	OFF 8681324004510 Sütaş KAF KEFIR
+icim-kefir	off	0	OFF 8692971429564 İçim Sade Kefir
+icim-fit-protein-sut	off	0	OFF 8692971435619 İçim Fit protein
+icim-protein-sut-kahveli	off	0	OFF 8692971435664 Icim Coffee Protein Milk
+icim-kasar	off	0	OFF 8692971433264 İçim İçim kaşar 600
+icim-beyaz-peynir	off	0	OFF 8692971435190 İçim İçim white cheese 900g
+sek-protein-sut	off	0	OFF 8692095344569 Sek Protein 27g
+sek-quark-meyveli	off	0	OFF 8692095344330 Sek QUARK çilek
+sek-protein-quark	off	0	OFF 16920958 SEK Protein Quark
+eker-kefir	off	0	OFF 8691316521208 Eker Kefir
+danone-danette	off	0	OFF 8696368907024 Danette Danette Chocolate Pudding 4 x 100 g
+danone-danino	off	0	OFF 8696368200842 Danino Danone Danino Forest Fruit Fresh Cheese Dessert 6 x 40 g
+danone-triple-zero-protein	off	0	OFF 8696368906263 Danone Danone Triple Zero Proteinli Kakaolu Süt
+activia-yaban-mersinli	off	0	OFF 8696368011882 Activia Yaban Mersinli Probiyotik Yoğurt
+altinkilic-kefir	off	0	OFF 8692886622517 Altınkılıç Kefir
+bahcivan-mozzarella	off	0	OFF 8690843095473 Bahcivan Mozzarella
+muratbey-tel-peynir	off	0	OFF 8695543008143 MURATBEY Tel cheese
+muratbey-taze-kasar	off	0	OFF 8695543000017 MURATBEY Muratbey Tam Yağlı Taze Kaşar Peyniri 500 G
+karper-ucgen-peynir	off	0	OFF 8690601800929 karper üçgen peynir
+tahsildaroglu-ezine	off	0	OFF 8691225153521 Tahsildaroğlu Keçi Sütü Ağırlıklı Ezine Peyniri
+nutella	off	0	OFF 8000500082379 Ferrero, Nutella, Ferrero Technical Services Srl Nutella
+sarelle	off	0	OFF 8683417000102 sarelle Hazelnut spread
+sarelle-gofret	off	0	OFF 8683417001338 SARELLE Sarelle Gofret
+tadelle	off	0	OFF 8683417000140 Tadelle Hazelnut Bar Covered With Milk Chocolate
+nestle-damak	off	0	OFF 8690632706214 Nestlé Damak
+kitkat-chunky	off	0	OFF 8690632059150 Nestlé Kit kat chunky
+nesquik-kahvaltilik-gevrek	off	0	OFF 8690632048680 Nestlé Nesquik Nesquik Kakaolu Buğday ve Mısır Gevreği
+nesquik-gofret	off	0	OFF 8690632049168 Nestlé Nestle Nesquik gofret
+nesquik-kakaolu-sut	off	0	OFF 8690632049601 Nestlé Nesquik cacao milk
+nesfit	off	0	OFF 8690632020297 Nestlé Nesfit Nesfit Karışık Meyveli Tam Tahıl ve Pirinç Gevreği
+kellogg-s-coco-pops	off	0	OFF 8682530220107 Kellogg's Cocopops
+nescafe-3-u-1-arada-hazirlanmis	off	0	OFF 8690632018829 Nescafe 3’ü 1 Arada
+nescafe-xpress	off	0	OFF 8690632762869 Nescafe Nescafe xpress original
+starbucks-caffe-latte-kutu	off	0	OFF 5711953100345 Starbucks Café Latte
+starbucks-frappuccino-sise	off	0	OFF 5711953072017 Starbucks Frappuccino
+milka-cilekli	off	0	OFF 7622300498429 Milka Strawberry Chocolate
+milka-bonibon	off	0	OFF 8690515008329 Milka Bonibon
+milka-oreo	off	0	OFF 7622210578266 Milka milka oreo choco
+oreo	off	0	OFF 7622202312434  Oreo Original
+snickers	off	0	OFF 5900951311505 MARS POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SNICKERS mini
+mars	off	0	OFF 5900951311321 Mars mars
+twix	off	0	OFF 5900951313073 Twix Twix Extra
+bounty	off	0	OFF 40111216 Mars Bounty Coconut Milk Chocolate Bar 57 g
+m-m-s	off	0	OFF 5000159471688 M&M's ® Chocolate Treat Bag
+toblerone	off	0	OFF 7622201753979 Тоблерон Toblerone Sütlü Çikolata 100 G
+kinder-pingui	off	0	OFF 4008400290126 Ferrero, Kinder Kinder Pingui
+kinder-sut-dilimi	off	0	OFF 40084725 Kinder Молочный ломтик
+kinder-chocolate	off	0	OFF 80177616 Kinder FILLED MILK CHOCOLATE WITH A MILKY FILLING
+solen-biscolata-mood	off	0	OFF 8699141057060 Biscolata Biscolata mood
+biscolata-stix	off	0	OFF 8691707140193 Şölen Biscolata stix choclate and bisquit
+biscolata-starz	off	0	OFF 8699141055035 Biscolata, starz Starz
+solen-luppo	off	0	OFF 8699141059125 şölen LuPpo
+solen-ozmo	off	0	OFF 8691707057149 sölen Ozmo
+solen-papita	off	0	OFF 8691707062419 Solen Papita
+kahve-dunyasi-gofrik	off	0	OFF 8699270013418 KAHVE DUNYASI Gofrik
+kahve-dunyasi-tambol-bademli	off	0	OFF 8699270017621 Kahve Dünyası Tambol bademli
+haribo-altin-ayicik	off	0	OFF 8691216020627 Haribo Haribo Altin Ayicik / Goldbaren - 80 Gr
+olips	off	0	OFF 8690515599704 Olips Olips Nane Aromalı Şeker
+mentos	off	0	OFF 87345223 Mentos,Perfetti van Melle,Perfetti Mentos You Çilek & Muz
+falim-sakiz	off	0	OFF 8690524055635  Falim Mixed Fruit Aromated Sugar Free Chewing Gum
+lay-s-klasik	off	0	OFF 8690624100976 Lay's Klasik
+lay-s-firindan	off	0	OFF 8690624105773 Lay's Fırından Yoğurt ve Mevsim Yeşillikli Patetes Cipsi
+lay-s-yogurt-ve-mevsim-yesillikleri	off	0	OFF 8690624105711 Lay's Yoğurt ve Mevsim Yeşillikli
+ruffles-sade	off	0	OFF 8690624105742 Ruffles Sade Patates Cipsi
+ruffles-peynir-sogan	off	0	OFF 8690624105735 Ruffles Peynir Ve Soğan Aromalı
+doritos-taco	off	0	OFF 8690624203981 Doritos Taco Baharatlı Mısır Cipsi
+doritos-turca	off	0	OFF 8690624204001 Doritos Doritos Turca
+cheetos	off	0	OFF 8690624304695 Cheetos Yer Fıstıklı
+patos-rolls	off	0	OFF 8681506021106 Patos Hot Chilli & Lime Flavour Rolls
+cerezza-kokteyl	off	0	OFF 8690624303506 ÇEREZZA Çerezza Kokteyl
+cerezza-popcorn	off	0	OFF 8690624303490 cerezza Çerezza popcorn
+tadim-ay-cekirdegi	off	0	OFF 8690787251010 Tadım Kavrulmuş Siyah Ay Çekirdeği
+tadim-fistikli-bar	off	0	OFF 8690787541012 Tadım Tadımca Yer Fıstıklı Bar
+zuber-protein-bar	off	0	OFF 8681630146010 Züber Hi Protein Bar
+zuber-meyve-bar-chia-hindistan-cevizi	off	0	OFF 8681630105017 Züber Chia & Hindistan Cevizli Meyve Bar
+zuber-noutos-nohut-cipsi	off	0	OFF 8681630410197 Züber Noutos Yoğurt ve Mevsim Yeşillikleri Çeşnili Fırınlanmış Nohut Cipsi
+zuber-nutzilla	off	0	OFF 8681630361017 Züber Nutzilla Kakaolu Fındık Kreması
+fellas-protein-bar	off	0	OFF 8681185086311 Fellas Almond and Cocoa High Protein Bar
+fellas-findikli-bar	off	0	OFF 8684207695683 Fellas Fındıklı Kakaolu Kuruyemiş Bar
+protein-ocean-protein-bar	off	0	OFF 8682696002609 Protein Ocean High Protein Bar Salted Caramel
+protein-ocean-whey	off	0	OFF 8682696550155 Proteinocean, Proteinocn Whey Protein Biscuit
+hardline-whey-3matrix	off	0	OFF 8697448351874 Hardline Nutrition Whey 3Matrix
+bigjoy-whey	off	0	OFF 8681571352105 Bigjoy Whey Protein
+bigjoy-proteinli-makarna-kuru	off	0	OFF 8681429066079 BigJoy Yüksek Proteinli Makarna
+uno-tost-ekmegi	off	0	OFF 8690698511661 Uno Tost Ekmeği
+uno-premium-protein-ekmek	off	0	OFF 8690698511678 uno premium
+uno-tam-bugday-ekmegi	off	0	OFF 8690698509149 Uno Tam buğday ekmeği
+uno-lavas	off	0	OFF 8690698515577 UNO Lavaş
+lipton-ice-tea-seftali	off	0	OFF 8690574114726 Lipton ICE TEA ŞEFTALİ AROMALI İÇECEK
+lipton-ice-tea-limon	off	0	OFF 8690574114443 Lipton Ice Tea Lemon
+fuse-tea-seftali	off	0	OFF 5000112666076 Fuse Tea fuseTea Şeftali
+didi-soguk-cay	off	0	OFF 8690105014594 çaykur didi Şeftali Aromalı Soğuk Çay
+uludag-gazoz	off	0	OFF 8690723163506 Uludag Uludag Gazoz
+uludag-limonata	off	0	OFF 1500144801659 Uludağ ULUDAĞ LİMONATA 1L
+uludag-sekersiz-limonata	off	0	OFF 1500144801765 Uludağ Şekersiz Limonata
+coca-cola	off	0	OFF 5449000054227 Coca-Cola Coca-Cola Original Taste
+pepsi	off	0	OFF 8690574114795 Pepsi Pepsi 1litre
+fanta	off	0	OFF 5000112664560 Coca Cola Fanta 330 mk
+sprite	off	0	OFF 5000112664676 Coca Cola Sprite
+yedigun	off	0	OFF 8690574800315 Pepsico Yedigün
+schweppes-mandalina	off	0	OFF 5449000089380 Schweppes Schweppes Mandarin 1 L
+red-bull	off	0	OFF 90448478 Red Bull Red Bull Energy Drink
+red-bull-sekersiz	off	0	OFF 90493867 Red Bull Red Bull Sugarfree
+monster-energy	off	0	OFF 5061013944373 Monster Monster Energy
+monster-ultra-sekersiz	off	0	OFF 5061013944465 Monster white monster
+cappy-karisik-meyve	off	0	OFF 5449000033109 Cappy Karisik meyve suyu
+cappy-visne	off	0	OFF 5000112669602 Cappy cappy vişne
+cappy-pulpy-portakal	off	0	OFF 5000112664522 Cappy Cappy Pulpy Portakal
+dimes-seftali-nektari	off	0	OFF 86900201 Dimes Classic Peach Nectar
+dimes-100-meyve-suyu	off	0	OFF 8690558023907 DİMES Fruit Juice 100%
+capri-sun	off	0	OFF 4000177408100 Capri-Sun Mystic Dragon
+beypazari-maden-suyu-limonlu	off	0	OFF 8691381000547 Beypazari Limonlu Maden suyu
+kizilay-maden-suyu	off	0	OFF 8692813005574 KIZILAY DOĞAL MADEN SUYU
+doganay-salgam	off	0	OFF 8693354000578 DOĞANAY Şalgam acılı
+dardanel-ton-baligi	off	0	OFF 8690559019824 Dardanel Ton Ton Balığı
+dardanel-kinoali-ton	off	0	OFF 8690559022381 Dardanel Kinoa Ton
+superfresh-donuk-patates	off	0	OFF 8690612417901 SuperFresh French Fries
+superfresh-falafel	off	0	OFF 8690612417260 Superfresh Falafel
+superfresh-ince-pizza	off	0	OFF 8690612518233 Superfresh Foods Pizza King Thin Crust Mix
+algida-cornetto-klasik	off	0	OFF 8690637820052 ALGİDA algida cornetto classico kaymaklı
+algida-cornetto-oreo	off	0	OFF 8683130038161 Algida algida cornetto oreo
+algida-magnum-bademli	off	0	OFF 8683130003824 Unilever Heartbrand Magnum Almond
+magnum-double-cikolata	off	0	OFF 8683130003787 Magnum Magnum Double Chocolat
+magnum-beyaz	off	0	OFF 8683130003817 Magnum White MAGNUM GCC WHITE NF 100ml
+algida-nogger-sandwich	off	0	OFF 8690637852053 Algida NOGGER SANDWICH
+algida-twister	off	0	OFF 8690637943447 Algida Twister Forest
+carte-d-or	off	0	OFF 8683130044889 Algida Carte D’or
+golf-roko	off	0	OFF 8698313585431 Golf roko çikolatalı dondurma
+banvit-nugget	off	0	OFF 8690451712496 Banvit Banvit Chicken Nuggets 700 g
+banvit-pilic-yaprak-doner	off	0	OFF 8690451704477 Banvit Banvit piliç yaprak döner
+lezita-ac-ye-pilic-fileto	off	0	OFF 8696425020086 Lezita Lezita Aç ye Piliç Fileto
+namet-hindi-fume	off	0	OFF 8697471724379 Namet Namet 7/24 Smoked Turkey 60 g
+namet-kangal-sucuk	off	0	OFF 8697471727219 Namet Namet Kangal Sucuk 240 g
+polonez-hindi-fume	off	0	OFF 8693407002788 Polonez Hındi füme eti
+knorr-ezogelin-hazirlanmis	off	0	OFF 8690637865275 Knorr Ezogelin Soup
+knorr-mantar-corbasi-hazirlanmis	off	0	OFF 8690637661136 Knorr Knorr Champignon soup
+knorr-tavuk-bulyon	off	0	OFF 8690701002353 Knorr Knorr Tavuk Bulyon
+calve-mayonez	off	0	OFF 8690637905179 Calvé Calve Mayones
+calve-ketcap	off	0	OFF 8690637508622 calve Ketçap
+tat-ketcap	off	0	OFF 8690635151424 tat Tat kechup
+pinar-ketcap	off	0	OFF 8690565040638 Pinar Ketçap
+tat-domates-salcasi	off	0	OFF 8690635030163 tat Tat Tomato Paste 830 g
+koska-tahin-helvasi	off	0	OFF 8690710143610 Koska Tahin helva
+koska-tahin	off	0	OFF 8690710030323 KOSKA Tahin Sesampaste
+yayla-barbunya-pilaki	off	0	OFF 8693374255477 Yayla Barbunya Pilaki
+yayla-mercimekli-bulgur-pilavi	off	0	OFF 8693374254401 Yayla Yeşil Mercimekli Bulgur Pilavı
+yayla-basmati-pilavi	off	0	OFF 8693374257761 Yayla Basmati Pilavı
+yayla-nohut-patlagi	off	0	OFF 8693374282886 YAYLA Chickpea Cakes
+dr-oetker-puding-hazirlanmis	off	0	OFF 8690629431730 Dr. Oetker Puding
+dubai-magnum	off	0	OFF 8683130110850 algida dubai magnum dondurma
+alpro-yulaf	off	0	OFF 5411188115366 alpro ALPRO creamy oat
+alpro-badem-sekersiz	off	0	OFF 5411188112709 alpro Geröstete Mandel Ohne Zucker
+kafkas-kestane-sekeri	off	0	OFF 8691028012018 Kafkas Bursa Kestane Sekerlemesi
+kinder-country	off	0	OFF 80177180 ferrero Kinder country fergulf
+mr-no-peynirli-salamli-sandvic	off	0	OFF 8690559024026 Mr.No Peynir Salam Baton Sandviç
