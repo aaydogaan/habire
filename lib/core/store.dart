@@ -417,7 +417,7 @@ class Store extends ChangeNotifier {
     change(() {
       entries.addAll(added);
       _days = null;
-      if (startedAt.isEmpty || dayKey(day).compareTo(startedAt) < 0) startedAt = dayKey(day);
+      if (startedAt.isEmpty) startedAt = dayKey(day); // bir kez belirlenir, sonradan geri kaymaz
       _mark(day);
       for (final p in items) {
         if (remember) lastUse[p.food.id] = (p.qty, p.unit);

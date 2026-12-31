@@ -165,6 +165,12 @@ void main() {
     expect(s.walks().length, 1); // başlangıçtan öncesi sayılmaz
   });
 
+  test('eski güne yemek yazmak başlangıcı geri kaydırmaz', () {
+    final s = Store(clock: () => now, foods: small())..startedAt = '2026-12-31';
+    s.add([Portion.standard(small().first)], meal: Meal.ogle, day: DateTime(2026, 12, 30));
+    expect(s.startDay, DateTime(2026, 12, 31));
+  });
+
   test('kilo kilidi: tartı günü, tartıldıktan sonra ve kaçırılan gün', () {
     Store at(DateTime d, Map<String, double> w) => Store(clock: () => d, foods: small())..startedAt = '2026-12-10'..weighDays = [3]..weights = w;
     expect(at(DateTime(2026, 12, 30), {'2026-12-23': 82}).canWeigh, true); // çarşamba

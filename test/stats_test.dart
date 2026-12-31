@@ -91,10 +91,10 @@ void main() {
     expect(dayState(t, DateTime(2026, 12, 21)), DayState.payinda); // o günkü pay 2150, %5 tolerans
   });
 
-  test('başlangıçtan önceye yazılan gün başlangıcı geri çeker', () {
+  test('başlangıçtan önceye yazılan gün başlangıcı geri çekmez', () {
     final s = make();
     s.add([const Portion(food, 1900, gramUnit)], meal: Meal.ogle, day: DateTime(2026, 12, 18));
-    expect(s.startedAt, '2026-12-18');
+    expect(s.startedAt, '2026-12-21');
   });
 
   test('kaçan tartı hatırlatılır', () {
