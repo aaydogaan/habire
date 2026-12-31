@@ -45,12 +45,18 @@ class _ComposerState extends State<Composer> {
   final focus = FocusNode();
   late Meal meal = widget.meal ?? Meal.at(store.now().hour);
   late final DateTime day = widget.day ?? store.now();
-  late final usuals = store.suggestions(meal);
+  late List<Portion> usuals = store.suggestions(meal);
+  int group = 0; // 0: sık yenenler
+  final scroll = ScrollController();
+  final top = GlobalKey();
+
+  static const groups = <(String, Set<String>)>[('Sık yediğin', {}), ('Kahvaltılık', {'kahvalti'}), ('Çorba', {'corba'}), ('Et ve tavuk', {'et', 'tavuk'}), ('Balık', {'balik'}),
+    ('Pilav, bakliyat', {'pilav', 'bakliyat'}), ('Sebze', {'sebze'}), ('Salata', {'salata'}), ('Ekmek, hamur işi', {'hamur'}), ('Meyve', {'meyve'}),
+    ('Süt, yoğurt', {'sut'}), ('Kuruyemiş', {'kuruyemis'}), ('Tatlı', {'tatli'}), ('İçecek', {'icecek'}), ('Dışarıdan', {'fastfood'}), ('Atıştırmalık', {'atistirmalik', 'marka'})];
 
   final tray = <(int, Portion)>[]; // kimlik, porsiyon
   int seq = 0;
   int? open;
-  bool choosingMeal = false;
   Verdict? verdict;
   String? aiLine;
 
@@ -94,6 +100,7 @@ class _ComposerState extends State<Composer> {
     input.dispose();
     manual.dispose();
     focus.dispose();
+    scroll.dispose();
     super.dispose();
   }
 
@@ -142,6 +149,29 @@ class _ComposerState extends State<Composer> {
   void _put(Portion p) {
     HapticFeedback.lightImpact();
     tray.add((seq++, p));
+  }
+
+  /// Listeden dokunarak ekler; aynısı varsa miktarı artırır. Üste eklenen satır, parmağın altındaki listeyi kaydırmaz.
+  void _bump(Portion p, int way) {
+    HapticFeedback.lightImpact();
+    double h() => (top.currentContext?.findRenderObject() as RenderBox?)?.size.height ?? 0;
+    final before = h(), i = tray.lastIndexWhere((e) => e.$2.food.id == p.food.id);
+    setState(() {
+      open = null;
+      if (i < 0) {
+        if (way > 0) tray.add((seq++, p.copy()));
+        return;
+      }
+      // Birim panelde değiştirilmiş olabilir; adım yine alışılmış miktar kadardır.
+      final now = tray[i].$2, step = p.to(now.unit).qty, q = now.qty + way * step;
+      q <= .01 ? tray.removeAt(i) : tray[i] = (tray[i].$1, now.copy(qty: q));
+    });
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final d = h() - before;
+      if (d == 0 || !scroll.hasClients) return;
+      final at = scroll.position;
+      at.jumpTo((at.pixels + d).clamp(0, at.maxScrollExtent));
+    });
   }
 
   void _setText(String t) {
@@ -346,6 +376,8 @@ class _ComposerState extends State<Composer> {
           child: verdict != null ? _verdict(context) : Column(children: [
             _top(),
             Expanded(child: _list()),
+            if (MediaQuery.viewInsetsOf(context).bottom == 0 || items.isEmpty)
+              Padding(padding: EdgeInsets.only(bottom: items.isEmpty ? 10 + (MediaQuery.viewInsetsOf(context).bottom > 0 ? 0 : MediaQuery.paddingOf(context).bottom) : 8), child: _dock()),
             _bottom(context),
           ]),
         ),
@@ -355,42 +387,35 @@ class _ComposerState extends State<Composer> {
         padding: const EdgeInsets.fromLTRB(22, 14, 22, 0),
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           Row(children: [
-            Press(
-              onTap: () => setState(() => choosingMeal = !choosingMeal),
-              label: 'Öğün: ${meal.label}, değiştir',
-              child: ExcludeSemantics(
-                child: SizedBox(height: 44, child: Row(children: [
-                  Text(meal.label, style: ts(16, w: 750, color: c.accent)),
-                  Icon(choosingMeal ? Icons.expand_less_rounded : Icons.expand_more_rounded, color: c.accent, size: 20),
-                  if (dayKey(day) != dayKey(store.now())) Text('  ${dayName(day)}', style: ts(15, color: c.mute)),
-                ])),
-              ),
-            ),
-            const Spacer(),
-            ListenableBuilder(listenable: voice, builder: (_, __) => IconBtn(voice.listening ? CupertinoIcons.stop_fill : CupertinoIcons.mic, voice.listening ? 'Dinlemeyi bitir' : 'Söyleyerek ekle',
-                size: 44, bg: voice.listening ? c.solid : null, fg: voice.listening ? c.onSolid : null, onTap: _speak)),
-            const SizedBox(width: 8),
-            IconBtn(CupertinoIcons.barcode_viewfinder, 'Barkod okut', onTap: _scan, size: 44),
-            const SizedBox(width: 8),
-            IconBtn(CupertinoIcons.camera, 'Fotoğrafla ekle', onTap: _photo, size: 44),
-            const SizedBox(width: 8),
-            IconBtn(Icons.close_rounded, 'Kapat', onTap: () => Navigator.pop(context), size: 44),
-          ]),
-          AnimatedSize(
-            duration: const Duration(milliseconds: 200),
-            alignment: Alignment.topLeft,
-            child: !choosingMeal ? const SizedBox(width: double.infinity) : Padding(
-              padding: const EdgeInsets.only(top: 8),
-              child: Wrap(spacing: 6, runSpacing: 6, children: [
-                for (final m in Meal.values)
-                  Tag(m.label, on: m == meal, onTap: () => setState(() {
+            for (final m in Meal.values)
+              Expanded(
+                child: Press(
+                  onTap: () => setState(() {
                     meal = m;
                     mood = store.mood(day, m);
-                    choosingMeal = false;
-                  })),
-              ]),
-            ),
-          ),
+                    usuals = store.suggestions(m);
+                  }),
+                  selected: m == meal,
+                  label: '${m.label} öğününe',
+                  child: ExcludeSemantics(
+                    child: SizedBox(
+                      height: 44,
+                      child: Center(
+                        child: AnimatedContainer(
+                          duration: const Duration(milliseconds: 180),
+                          height: 38, margin: const EdgeInsets.only(right: 4), padding: const EdgeInsets.symmetric(horizontal: 6), alignment: Alignment.center,
+                          decoration: ShapeDecoration(color: m == meal ? c.solid : c.card, shape: const StadiumBorder()),
+                          child: FittedBox(fit: BoxFit.scaleDown, child: Text(m.label, maxLines: 1, style: ts(15, w: 700, color: m == meal ? c.onSolid : c.mute))),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            const SizedBox(width: 6),
+            IconBtn(Icons.close_rounded, 'Kapat', onTap: () => Navigator.pop(context), size: 44),
+          ]),
+          if (dayKey(day) != dayKey(store.now())) Padding(padding: const EdgeInsets.only(top: 4), child: Text('${dayName(day)} için yazıyorsun', style: ts(14.5, w: 650, color: c.accent))),
           const SizedBox(height: 6),
           Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
             Expanded(
@@ -430,7 +455,9 @@ class _ComposerState extends State<Composer> {
     // Son parça tam anlaşıldıysa öneriler alternatif olarak kısa kalır.
     final options = last == null || last.query.length < 2 ? const <Food>[]
         : _local(last).where((f) => !last.portions.any((p) => p.food.id == f.id)).take(last.unknown ? 7 : 4).toList();
+    final browsing = input.text.isEmpty;
     return ListView(
+      controller: scroll,
       keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
       padding: const EdgeInsets.fromLTRB(22, 8, 22, 20),
       children: [
@@ -452,6 +479,7 @@ class _ComposerState extends State<Composer> {
         if (notice != null)
           Padding(padding: const EdgeInsets.symmetric(vertical: 10),
               child: Text(notice!, style: ts(15, w: 650, color: c.dark ? const Color(0xFFFFB3AE) : const Color(0xFFB3261E)))),
+        Column(key: top, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         for (final (id, p) in tray)
           Dismissible(
             key: ValueKey(id),
@@ -467,6 +495,8 @@ class _ComposerState extends State<Composer> {
               onDelete: () => setState(() => tray.removeWhere((e) => e.$1 == id)),
             ),
           ),
+          if (browsing && tray.isNotEmpty) ..._beside(),
+        ]),
         for (final (i, p) in parsed.indexed)
           FoodRow(
             portion: p, open: false,
@@ -499,9 +529,9 @@ class _ComposerState extends State<Composer> {
           _head(searching ? 'Paketli ürünlerde aranıyor' : 'Paketli ürünler'),
           for (final f in online) _option(last.apply(f), () => _pick(f)),
         ],
-        if (input.text.isEmpty && tray.isEmpty) ..._empty(),
         if (!widget.ask && items.isNotEmpty && last?.unknown != true)
           MoodPicker(key: ValueKey(meal), value: mood, onChanged: (x) => setState(() => mood = x)),
+        if (browsing) ..._empty(),
       ],
     );
   }
@@ -511,24 +541,51 @@ class _ComposerState extends State<Composer> {
 
   Widget _head(String t) => Padding(padding: const EdgeInsets.only(top: 18, bottom: 4), child: Text(t, style: ts(14, w: 650, color: c.mute)));
 
-  Widget _option(Portion p, VoidCallback f) => Press(
-        onTap: f,
-        label: '${p.food.name}, ${amountText(p)}, ${n0(p.kcal)} kalori, ekle',
-        child: ExcludeSemantics(
-          child: Padding(
-            padding: const EdgeInsets.symmetric(vertical: 8),
-            child: Row(children: [
-              Expanded(
-                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(p.food.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: ts(16.5, w: 650, h: 1.3)),
-                  Text('${amountText(p)}, ${n0(p.kcal)} kcal', style: ts(14, color: c.mute)),
-                ]),
-              ),
-              Icon(Icons.add_rounded, color: c.accent, size: 25),
-            ]),
+  Widget _option(Portion p, VoidCallback f, {bool count = false}) {
+    final have = count ? tray.where((e) => e.$2.food.id == p.food.id).lastOrNull?.$2 : null;
+    return Press(
+      onTap: f,
+      selected: have != null,
+      label: '${p.food.name}, ${amountText(have ?? p)}, ${n0((have ?? p).kcal)} kalori, ${have == null ? 'ekle' : 'artır'}',
+      child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: 7),
+        child: Row(children: [
+          Expanded(
+            child: ExcludeSemantics(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(p.food.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: ts(16.5, w: have == null ? 650 : 800, h: 1.3)),
+                Text('${amountText(have ?? p)}, ${n0((have ?? p).kcal)} kcal', style: ts(14, w: have == null ? 500 : 700, color: have == null ? c.mute : c.accent)),
+              ]),
+            ),
           ),
-        ),
-      );
+          if (have != null) ...[
+            Press(onTap: () => _bump(p, -1), label: '${p.food.name}, azalt',
+                child: SizedBox(width: 44, height: 44, child: Center(child: Container(width: 36, height: 36, decoration: BoxDecoration(color: c.sunk, shape: BoxShape.circle), child: Icon(Icons.remove_rounded, size: 20, color: c.ink))))),
+            const SizedBox(width: 2),
+          ],
+          ExcludeSemantics(child: AnimatedContainer(
+            duration: const Duration(milliseconds: 180), width: 36, height: 36,
+            decoration: BoxDecoration(color: have == null ? c.sunk : c.solid, shape: BoxShape.circle),
+            child: Icon(Icons.add_rounded, color: have == null ? c.accent : c.onSolid, size: 21),
+          )),
+        ]),
+      ),
+    );
+  }
+
+  /// Seçtiklerinin yanında genelde yedikleri.
+  List<Widget> _beside() {
+    final l = store.pairs({for (final (_, p) in tray) p.food.id});
+    return [
+      if (l.isNotEmpty) ...[
+        _head('Yanında genelde'),
+        SizedBox(height: 44, child: ListView(scrollDirection: Axis.horizontal, children: [
+          for (final p in l) Padding(padding: const EdgeInsets.only(right: 6), child: Tag('+ ${p.food.name}', onTap: () => setState(() => _put(p)))),
+        ])),
+        const SizedBox(height: 6),
+      ],
+    ];
+  }
 
   Widget _unknown(Segment s) => Padding(
         padding: const EdgeInsets.only(top: 10),
@@ -554,41 +611,99 @@ class _ComposerState extends State<Composer> {
             child: Text(store.left > 0 ? 'Bugün ${n0(store.left)} kcal yerin var.' : 'Bugünün bütçesi doldu, ama açsan yine konuşalım.',
                 style: ts(16, w: 600))),
         if (l.isNotEmpty) _head('Kalana sığanlar'),
-        for (final p in l) _option(p, () => setState(() => _put(p))),
+        for (final p in l) _option(p, () => _bump(p, 1), count: true),
       ];
     }
-    final r = store.repeatable(meal, day);
+    final r = tray.isEmpty ? store.recentMeals(meal, day) : const <(DateTime, List<Entry>)>[];
+    final list = group == 0 ? usuals : store.browse(groups[group].$2);
     return [
-      if (r != null)
-        Padding(
-          padding: const EdgeInsets.only(top: 12),
-          child: Press(
-            onTap: () {
-              for (final e in r.$2) {
-                _put(e.portion.copy());
-              }
-              _save();
-            },
-            child: Container(
-              padding: const EdgeInsets.fromLTRB(18, 14, 14, 14),
-              decoration: BoxDecoration(color: c.bg, borderRadius: BorderRadius.circular(24)),
-              child: Row(children: [
-                Expanded(
-                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text('${daysBetween(r.$1, day) == 1 ? 'Dünkü' : DateFormat2.day(r.$1)} ${meal.label.toLowerCase()}', style: ts(16, w: 750)),
-                    Text(r.$2.map((e) => e.food.name).join(', '), maxLines: 2, overflow: TextOverflow.ellipsis, style: ts(14, color: c.mute)),
-                  ]),
-                ),
-                const SizedBox(width: 10),
-                Text('Aynısını ekle', style: ts(15, w: 750, color: c.accent)),
-              ]),
-            ),
-          ),
+      if (r.isNotEmpty) ...[
+        _head('Aynısını ekle'),
+        SizedBox(
+          height: 116 * MediaQuery.textScalerOf(context).scale(1),
+          child: ListView(scrollDirection: Axis.horizontal, clipBehavior: Clip.none, children: [
+            for (final (d, l) in r) _again(d, l),
+          ]),
         ),
-      _head(store.entries.isEmpty ? 'Tek dokunuşla ekle' : 'Bu öğünde genelde'),
-      for (final p in usuals) _option(p, () => setState(() => _put(p))),
+      ],
+      const SizedBox(height: 14),
+      SizedBox(
+        height: 44,
+        child: ListView(scrollDirection: Axis.horizontal, clipBehavior: Clip.none, children: [
+          for (final (i, (n, _)) in groups.indexed)
+            Padding(padding: const EdgeInsets.only(right: 6), child: Tag(i == 0 && store.entries.isEmpty ? 'Tek dokunuşla' : n, on: group == i, onTap: () {
+              focus.unfocus();
+              setState(() => group = i);
+            })),
+        ]),
+      ),
+      const SizedBox(height: 6),
+      for (final p in list) _option(p, () => _bump(p, 1), count: true),
     ];
   }
+
+  /// Daha önce yenmiş bir sofra; tek dokunuşla hepsi yazılır, geri alınabilir.
+  Widget _again(DateTime d, List<Entry> l) {
+    final n = daysBetween(d, day), when = n == 1 ? 'Dün' : (n < 7 ? DateFormat2.day(d) : '$n gün önce');
+    return Padding(
+      padding: const EdgeInsets.only(right: 10),
+      child: Press(
+        onTap: () {
+          for (final e in l) {
+            _put(e.portion.copy());
+          }
+          _save();
+        },
+        label: '$when: ${l.map((e) => e.food.name).join(', ')}, aynısını ekle',
+        child: ExcludeSemantics(
+          child: Container(
+            width: 226,
+            padding: const EdgeInsets.fromLTRB(16, 13, 16, 13),
+            decoration: BoxDecoration(color: c.bg, borderRadius: BorderRadius.circular(24)),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Row(children: [
+                Expanded(child: Text(when, maxLines: 1, overflow: TextOverflow.ellipsis, style: ts(14.5, w: 700, color: c.accent))),
+                Text('${n0(l.fold<double>(0, (a, e) => a + e.kcal))} kcal', style: ts(14.5, w: 800)),
+              ]),
+              const SizedBox(height: 5),
+              Expanded(child: Text(l.map((e) => e.food.name).join(', '), maxLines: 3, overflow: TextOverflow.ellipsis, style: ts(14.5, w: 600, h: 1.35))),
+            ]),
+          ),
+        ),
+      ),
+    );
+  }
+
+  /// Yazmak dışındaki yollar, başparmağın altında.
+  Widget _dock() => Padding(
+        padding: const EdgeInsets.fromLTRB(22, 8, 22, 0),
+        child: Row(children: [
+          for (final (i, (icon, name, label, f)) in [
+            (voice.listening ? CupertinoIcons.stop_fill : CupertinoIcons.mic, voice.listening ? 'Bitir' : 'Söyle', voice.listening ? 'Dinlemeyi bitir' : 'Söyleyerek ekle', _speak),
+            (CupertinoIcons.camera, 'Fotoğraf', 'Fotoğrafla ekle', _photo),
+            (CupertinoIcons.barcode_viewfinder, 'Barkod', 'Barkod okut', _scan),
+          ].indexed) ...[
+            if (i > 0) const SizedBox(width: 8),
+            Expanded(
+              child: Press(
+                onTap: f, label: label,
+                child: ExcludeSemantics(
+                  child: AnimatedContainer(
+                    duration: const Duration(milliseconds: 180),
+                    height: 48, padding: const EdgeInsets.symmetric(horizontal: 8),
+                    decoration: ShapeDecoration(color: i == 0 && voice.listening ? c.solid : c.sunk, shape: const StadiumBorder()),
+                    child: FittedBox(fit: BoxFit.scaleDown, child: Row(children: [
+                      Icon(icon, size: 21, color: i == 0 && voice.listening ? c.onSolid : c.ink),
+                      const SizedBox(width: 7),
+                      Text(name, style: ts(15, w: 700, color: i == 0 && voice.listening ? c.onSolid : c.ink)),
+                    ])),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ]),
+      );
 
   Widget _bottom(BuildContext context) {
     final has = items.isNotEmpty;
@@ -603,7 +718,10 @@ class _ComposerState extends State<Composer> {
       const SizedBox(width: 10),
       Expanded(
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
-          Text('${n0(total)} kcal', maxLines: 1, style: ts(20, w: 800, h: 1.15)),
+          FittedBox(fit: BoxFit.scaleDown, child: Row(crossAxisAlignment: CrossAxisAlignment.baseline, textBaseline: TextBaseline.alphabetic, children: [
+            Text('${n0(total)} kcal', maxLines: 1, style: ts(20, w: 800, h: 1.15)),
+            Text('   ${n0(items.fold(0.0, (a, p) => a + p.protein))} g protein', maxLines: 1, style: ts(15, w: 700, h: 1.15, color: c.accent)),
+          ])),
           Text(after >= 0 ? '${n0(store.leftOn(day).round() - total.round())} kcal kalır' : '${n0(total.round() - store.leftOn(day).round())} kcal geçer', maxLines: 1, overflow: TextOverflow.ellipsis, style: ts(14, w: 600, h: 1.25, color: c.mute)),
         ]),
       ),

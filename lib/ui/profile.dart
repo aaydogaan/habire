@@ -3,9 +3,14 @@ import 'package:flutter/cupertino.dart' show CupertinoIcons;
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart' hide TextDirection;
 import '../core/calorie.dart';
+import '../core/habits.dart';
+import '../core/patterns.dart';
 import '../core/stats.dart';
 import '../core/store.dart';
+import '../core/walk.dart';
+import 'composer.dart';
 import 'me.dart';
+import 'routine.dart';
 import 'tab_bar.dart';
 import 'theme.dart';
 
@@ -37,9 +42,16 @@ class _ProfilePageState extends State<ProfilePage> {
       ]),
       const SizedBox(height: 14),
       _Journey(),
+      const SizedBox(height: 12),
+      _Body(),
       const SizedBox(height: 30),
       _Calendar(onDay: widget.onDay),
-      const SizedBox(height: 32),
+      const SizedBox(height: 30),
+      ..._self(context),
+      Row(children: [
+        Expanded(child: Text('Kalori karnen', style: ts(21, w: 800))),
+      ]),
+      const SizedBox(height: 10),
       Row(children: [
         for (final (l, v) in const [('7 gün', 7), ('30 gün', 30), ('Tümü', null)])
           Padding(padding: const EdgeInsets.only(right: 8), child: Tag(l, bg: c.card, on: range == v, onTap: () => setState(() {
@@ -47,9 +59,9 @@ class _ProfilePageState extends State<ProfilePage> {
             allSlips = false;
           }))),
       ]),
-      const SizedBox(height: 18),
+      const SizedBox(height: 14),
       if (s.complete == 0)
-        _Card(child: Text(s.days == 0 ? 'İstatistikler ilk günün bitince başlar. Yarın burada ilk sonucun olur.'
+        _Card(child: Text(s.days == 0 ? 'İlk günün bitince başlar. Yarın burada ilk sonucun olur.'
             : 'Bu aralıkta tam yazılmış gün yok. Bir günün bütün öğünlerini yazınca hesap başlar.', style: ts(16, color: c.mute)))
       else ...[
         _Summary(s),
@@ -60,6 +72,159 @@ class _ProfilePageState extends State<ProfilePage> {
         const SizedBox(height: 12),
         _Slips(s, all: allSlips, onAll: () => setState(() => allSlips = true), onDay: widget.onDay),
       ],
+    ]);
+  }
+
+  /// Kişiye özel bölümler. Verisi yetmeyenler tek kartta, ne zaman açılacağıyla durur.
+  List<Widget> _self(BuildContext context) {
+    final found = findingsFor(store), then = thenAndNow(store), fav = favorites(store), full = completeDays(store).length;
+    final wait = <(String, String, double)>[
+      if (full < patternDays) ('Örüntülerin', '$patternDays tam günden $full tanesi yazıldı', full / patternDays),
+      if (store.dayNumber < 15) ('İlk haftan ve şimdi', '15. günde açılır, bugün ${store.dayNumber}. gün', store.dayNumber / 15),
+      if (fav.isEmpty) ('En çok yediklerin', 'Aynı yemeği ikinci kez yazınca başlar', 0),
+    ];
+    const gap = SizedBox(height: 12);
+    return [
+      if (found.isNotEmpty) ...[_Card(
+        title: 'Sende fark ettiklerim',
+        note: 'Birlikte görülen şeyler. Biri ötekinin sebebi demek değil.',
+        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          for (final (i, f) in found.indexed)
+            Container(
+              padding: EdgeInsets.only(top: i == 0 ? 0 : 14, bottom: i == found.length - 1 ? 0 : 14),
+              decoration: BoxDecoration(border: i == 0 ? null : Border(top: BorderSide(color: c.line))),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(f.title, style: ts(17, w: 750, h: 1.3)),
+                const SizedBox(height: 2),
+                Text(f.body, style: ts(15, color: c.mute)),
+              ]),
+            ),
+        ]),
+      ), gap],
+      if (then.isNotEmpty) ...[_Then(then), gap],
+      if (fav.isNotEmpty) ...[_Card(
+        title: 'En çok yediklerin',
+        note: 'Dokununca bugüne eklemek için açılır',
+        child: Column(children: [
+          for (final (i, x) in fav.indexed)
+            Press(
+              onTap: () => openComposer(context, start: store.usual(x.food)),
+              label: '${x.food.name}, ${x.times} kez',
+              child: ExcludeSemantics(
+                child: Container(
+                  padding: const EdgeInsets.symmetric(vertical: 11),
+                  decoration: BoxDecoration(border: i == 0 ? null : Border(top: BorderSide(color: c.line))),
+                  child: Row(children: [
+                    Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      Text(x.food.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: ts(16, w: 700)),
+                      Text('kalorinin %${(x.share * 100).round()} kadarı', style: ts(14, color: c.mute)),
+                    ])),
+                    Text('${x.times} kez', style: ts(16, w: 800)),
+                  ]),
+                ),
+              ),
+            ),
+        ]),
+      ), gap],
+      if (wait.isNotEmpty) ...[_Card(
+        title: 'Yazdıkça açılacaklar',
+        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          for (final (i, (t, n, f)) in wait.indexed)
+            Padding(
+              padding: EdgeInsets.only(bottom: i == wait.length - 1 ? 0 : 16),
+              child: Row(children: [
+                RingMark(f, size: 34, child: const SizedBox()),
+                const SizedBox(width: 14),
+                Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(t, style: ts(16, w: 700, h: 1.3)),
+                  Text(n, style: ts(14.5, color: c.mute)),
+                ])),
+              ]),
+            ),
+        ]),
+      ), gap],
+      const SizedBox(height: 18),
+    ];
+  }
+}
+
+/// İlk hafta ile son yedi gün yan yana. Yön iyi ya da kötü diye boyanmaz.
+class _Then extends StatelessWidget {
+  final List<Then> l;
+  const _Then(this.l);
+  static String _v(Then t, double v) => switch (t.unit) { 'dk' => sleepText(v.round()), 'ml' => '${n1(v / 1000)} L', '' => n0(v), _ => '${n0(v)} ${t.unit}' };
+  @override
+  Widget build(BuildContext context) => _Card(
+        title: 'İlk haftan ve şimdi',
+        child: Column(children: [
+          Row(children: [
+            const Spacer(flex: 4),
+            Expanded(flex: 3, child: Text('İlk hafta', textAlign: TextAlign.right, style: ts(14, w: 650, color: c.mute))),
+            Expanded(flex: 3, child: Text('Son 7 gün', textAlign: TextAlign.right, style: ts(14, w: 650, color: c.mute))),
+          ]),
+          const SizedBox(height: 4),
+          for (final (i, t) in l.indexed)
+            Container(
+              padding: const EdgeInsets.symmetric(vertical: 11),
+              decoration: BoxDecoration(border: i == 0 ? null : Border(top: BorderSide(color: c.line))),
+              child: Row(children: [
+                Expanded(flex: 4, child: Text(t.label, style: ts(15.5, w: 650))),
+                Expanded(flex: 3, child: Text(_v(t, t.first), textAlign: TextAlign.right, style: ts(15.5, w: 600, color: c.mute))),
+                Expanded(flex: 3, child: Text(_v(t, t.last), textAlign: TextAlign.right, style: ts(15.5, w: 800))),
+              ]),
+            ),
+        ]),
+      );
+}
+
+/// Vücudun rakamları. Dokununca ne anlama geldiği açıklanır.
+class _Body extends StatelessWidget {
+  _Body();
+  @override
+  Widget build(BuildContext context) {
+    final p = store.profile, m = p.height / 100, kg = store.weight, base = bmr(p, kg, store.now());
+    final l = [
+      ('Günlük yakım', n0(store.burn), 'kcal', 'Dinlenirken harcadığın ${n0(base)} kcal ile gün içindeki hareketin toplamı. Günde yaklaşık 10 bin adıma göre hesaplanır; yürüyüşün bunun içinde.'
+          '${store.adjustment == 0 ? '' : ' Gerçek gidişine göre ${signed(store.adjustment).replaceAll(',0', '')} kcal düzeltildi.'}'),
+      ('Yeme payın', n0(store.target), 'kcal', 'Yakımından ${n0(store.burn - store.target)} kcal açık bırakılarak bulunur. Açığı Ayarlar\'dan değiştirebilirsin. Dinlenirken harcadığının altına inmez.'),
+      ('Protein', n0(store.proteinGoal), 'g', 'Hedef kilonun her kilosu için 1,6 gram. Kilo verirken kası korumaya ve tok kalmaya yardım eder.'),
+      ('Boy kilo oranı', n1(kg / (m * m)), 'VKİ', 'Kilonun boyunun karesine oranı. 18,5 ile 25 arası genel referanstır; ${n0(p.height)} cm için ${n0(18.5 * m * m)}–${n0(25 * m * m)} kilo. Hedefin olan ${n1(p.goalWeight)} kiloda ${n1(p.goalWeight / (m * m))} olur. Kas oranını görmez, tek başına bir şey söylemez.'),
+    ];
+    Widget tile((String, String, String, String) x) => Expanded(
+          child: Press(
+            onTap: () => sheet(context, Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              Text(x.$1, style: ts(24, w: 800)),
+              const SizedBox(height: 4),
+              Text('${x.$2} ${x.$3}', style: ts(20, w: 750, color: c.accent)),
+              const SizedBox(height: 12),
+              Text(x.$4, style: ts(16.5, h: 1.5)),
+              const SizedBox(height: 20),
+              Btn('Tamam', onTap: () => Navigator.pop(context)),
+            ])),
+            label: '${x.$1}, ${x.$2} ${x.$3}, açıklaması',
+            child: ExcludeSemantics(
+              child: Container(
+                padding: const EdgeInsets.fromLTRB(18, 14, 12, 14),
+                decoration: BoxDecoration(color: c.card, borderRadius: BorderRadius.circular(24)),
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  FittedBox(fit: BoxFit.scaleDown, child: Text(x.$1, maxLines: 1, style: ts(14.5, w: 650, color: c.mute))),
+                  const SizedBox(height: 2),
+                  FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Text.rich(TextSpan(children: [
+                      TextSpan(text: x.$2, style: ts(25, w: 800, h: 1.2)),
+                      TextSpan(text: ' ${x.$3}', style: ts(14.5, w: 650, color: c.mute)),
+                    ])),
+                  ),
+                ]),
+              ),
+            ),
+          ),
+        );
+    return Column(children: [
+      Row(children: [tile(l[0]), const SizedBox(width: 12), tile(l[1])]),
+      const SizedBox(height: 12),
+      Row(children: [tile(l[2]), const SizedBox(width: 12), tile(l[3])]),
     ]);
   }
 }
@@ -88,9 +253,13 @@ class _Journey extends StatelessWidget {
   _Journey();
   @override
   Widget build(BuildContext context) {
-    final p = store.profile, total = p.startWeight - p.goalWeight, done = p.startWeight - store.weight;
-    final f = total <= 0 ? 1.0 : (done / total).clamp(0.0, 1.0);
+    final p = store.profile, done = p.startWeight - store.weight;
     const fg = Colors.white, soft = periSoft;
+    final walked = store.walks();
+    Widget cell(String v, String l) => Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          FittedBox(fit: BoxFit.scaleDown, child: Text(v, maxLines: 1, style: ts(21, w: 800, h: 1.2, color: fg))),
+          Text(l, maxLines: 1, style: ts(14, w: 600, color: soft)),
+        ]));
     return Container(
       padding: const EdgeInsets.fromLTRB(22, 20, 22, 20),
       decoration: BoxDecoration(color: c.dark ? const Color(0xFF101C58) : navy, borderRadius: BorderRadius.circular(32)),
@@ -105,33 +274,28 @@ class _Journey extends StatelessWidget {
                 child: Text('Başlangıç\n${DateFormat('d MMMM y', 'tr').format(store.startDay)}', textAlign: TextAlign.right, style: ts(14.5, w: 600, color: soft))),
           ),
         ]),
-        const SizedBox(height: 22),
+        const SizedBox(height: 18),
         Text(done.abs() < .05 ? 'Hedefe ${n1(max(0, store.weight - p.goalWeight))} kilo var'
             : '${n1(done.abs())} kilo ${done > 0 ? 'verdin' : 'aldın'}, ${n1(max(0, store.weight - p.goalWeight))} kilo kaldı', style: ts(17, w: 700, color: fg)),
-        const SizedBox(height: 12),
-        Semantics(
-          label: 'Yolun yüzde ${(f * 100).round()} kadarı tamam',
-          child: Container(
-            height: 10, alignment: Alignment.centerLeft,
-            decoration: ShapeDecoration(color: peri.withValues(alpha: .34), shape: const StadiumBorder()),
-            child: FractionallySizedBox(widthFactor: max(.03, f), child: const DecoratedBox(
-                decoration: ShapeDecoration(color: soft, shape: StadiumBorder()), child: SizedBox.expand())),
-          ),
-        ),
-        const SizedBox(height: 8),
+        const SizedBox(height: 14),
+        Container(height: 1, color: peri.withValues(alpha: .35)),
+        const SizedBox(height: 14),
         Row(children: [
-          Text(n1(p.startWeight), style: ts(14, w: 650, color: soft)),
-          const Spacer(),
-          Text('%${n1(f * 100)}', style: ts(14, w: 750, color: fg)),
-          const Spacer(),
-          Text('${n1(p.goalWeight)} kg', style: ts(14, w: 650, color: soft)),
+          cell(n0({for (final e in store.entries) dayKey(e.at)}.length), 'gün yazdın'), const SizedBox(width: 8),
+          cell(n0({for (final e in store.entries) '${dayKey(e.at)}${e.meal.name}'}.length), 'öğün'), const SizedBox(width: 8),
+          walked.isEmpty ? cell(liters(store.water.values.fold(0, (a, b) => a + b)), 'su içtin') : cell('${n0(walked.fold(0.0, (a, x) => a + x.km))} km', 'yürüdün'),
         ]),
       ]),
     );
   }
 }
 
-/// Ay takvimi. Durum hem renkle hem şekille ayrılır: payında daire, fire kare, eksik halka.
+enum Lens { kalori('Kalori'), adim('Adım'), su('Su'), uyku('Uyku');
+  final String label;
+  const Lens(this.label);
+}
+
+/// Ay takvimi, dört mercekle. Kaloride durum hem renkle hem şekille ayrılır: payında daire, fire kare, eksik halka.
 class _Calendar extends StatefulWidget {
   final ValueChanged<DateTime> onDay;
   const _Calendar({required this.onDay});
@@ -141,6 +305,16 @@ class _Calendar extends StatefulWidget {
 
 class _CalendarState extends State<_Calendar> {
   late DateTime month = DateTime(store.now().year, store.now().month);
+  late DateTime sel = dayOf(store.now());
+  Lens lens = Lens.kalori;
+
+  /// Ölçünün hedefe oranı; kayıt yoksa null.
+  double? _level(DateTime d) => switch (lens) {
+        Lens.kalori => null,
+        Lens.adim => switch (store.stepsOn(d)) { final n? => n / stepGoal, null => null },
+        Lens.su => store.waterOn(d) == 0 ? null : store.waterOn(d) / store.waterGoal,
+        Lens.uyku => switch (store.sleepBy[dayKey(d)]) { final n? => (n - 240) / 240, null => null }, // 4 saat açık, 8 saat dolu
+      };
 
   @override
   Widget build(BuildContext context) {
@@ -157,6 +331,10 @@ class _CalendarState extends State<_Calendar> {
         IconBtn(Icons.chevron_right_rounded, 'Sonraki ay', size: 44, bg: c.card, onTap: canNext ? () => setState(() => month = DateTime(month.year, month.month + 1)) : null),
       ]),
       const SizedBox(height: 10),
+      Row(children: [
+        for (final x in Lens.values) Expanded(child: Padding(padding: EdgeInsets.only(right: x == Lens.values.last ? 0 : 6), child: Tag(x.label, pad: 0, min: 0, bg: c.card, on: lens == x, onTap: () => setState(() => lens = x)))),
+      ]),
+      const SizedBox(height: 14),
       Row(children: [for (final d in const ['Pt', 'Sa', 'Ça', 'Pe', 'Cu', 'Ct', 'Pz'])
         Expanded(child: Text(d, textAlign: TextAlign.center, style: ts(13.5, w: 650, color: c.mute)))]),
       const SizedBox(height: 4),
@@ -165,16 +343,45 @@ class _CalendarState extends State<_Calendar> {
           for (var k = 0; k < 7; k++)
             Expanded(child: () {
               final n = r * 7 + k - lead + 1;
-              return n < 1 || n > count ? const SizedBox(height: 48) : _cell(DateTime(month.year, month.month, n), now, start);
+              return n < 1 || n > count ? const SizedBox(height: 50) : _cell(DateTime(month.year, month.month, n), now, start);
             }()),
         ]),
       const SizedBox(height: 10),
-      Wrap(spacing: 16, runSpacing: 6, children: [
-        _key(DayState.payinda, 'Payında'), _key(DayState.fire, 'Fire'), _key(DayState.eksik, 'Eksik yazılmış'), _key(DayState.bos, 'Kayıt yok'),
-      ]),
-      const SizedBox(height: 8),
-      Text('Payını %5\'ten fazla aştığın gün fire sayılır. Alt çizgi tartıldığın gün.', style: ts(14, color: c.mute)),
+      if (lens == Lens.kalori) ...[
+        Wrap(spacing: 16, runSpacing: 6, children: [
+          _key(DayState.payinda, 'Payında'), _key(DayState.fire, 'Fire'), _key(DayState.eksik, 'Eksik yazılmış'), _key(DayState.bos, 'Kayıt yok'),
+        ]),
+        const SizedBox(height: 8),
+        Text('Payını %5\'ten fazla aştığın gün fire sayılır. Alt çizgi tartıldığın gün.', style: ts(14, color: c.mute)),
+      ] else
+        Text(switch (lens) { Lens.adim => 'Renk koyulaştıkça 10 bin adıma yaklaşmışsın.', Lens.su => 'Renk koyulaştıkça su hedefine yaklaşmışsın.', _ => 'Renk koyulaştıkça uykun 8 saate yaklaşmış.' }, style: ts(14, color: c.mute)),
+      const SizedBox(height: 14),
+      _day(context),
     ]);
+  }
+
+  /// Seçili günün özeti.
+  Widget _day(BuildContext context) {
+    final d = sel, k = dayKey(d), e = store.eatenOn(d), w = store.walkOn(d), z = store.sleepBy[k], kg = store.weights[k];
+    final note = [store.dayNotes[k], store.weighNotes[k]].whereType<String>().join(' ');
+    final l = [
+      ('Yediğin', e == null ? 'kayıt yok' : '${n0(e)} / ${n0(store.allowance(d))} kcal', e != null),
+      if (e != null) ('Protein', '${n0(store.proteinOn(d))} g', true),
+      if (w != null) ('Adım', '${n0(w.steps)}, ${n0(w.kcal)} kcal', true),
+      if (store.waterOn(d) > 0) ('Su', liters(store.waterOn(d)), true),
+      if (z != null) ('Uyku', sleepText(z), true),
+      if (store.habits.isNotEmpty) ('Düzen', '${store.habitCount(d)} / ${store.habits.length}', true),
+      if (kg != null) ('Tartı', '${n1(kg)} kg', true),
+    ];
+    return _Card(
+      title: DateFormat('d MMMM, EEEE', 'tr').format(d),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        for (final (i, x) in l.indexed) InfoRow(x.$1, x.$2, strong: x.$3, last: i == l.length - 1),
+        if (note.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 6), child: Text(note, style: ts(15.5, color: c.mute))),
+        const SizedBox(height: 14),
+        Btn('Güne git', primary: false, height: 48, onTap: () => widget.onDay(d)),
+      ]),
+    );
   }
 
   static BoxDecoration _mark(DayState s, double size) => switch (s) {
@@ -195,21 +402,26 @@ class _CalendarState extends State<_Calendar> {
     final active = !d.isAfter(now) && !d.isBefore(start);
     final s = active ? dayState(store, d) : null;
     final weighed = store.weights.containsKey(dayKey(d)), kcal = store.eatenOn(d);
+    final lv = active ? _level(d) : null, on = active && d == sel;
+    final deco = s == null ? null : lens == Lens.kalori ? _mark(s, 38)
+        : BoxDecoration(shape: BoxShape.circle, color: lv == null ? c.sunk : Color.lerp(c.dark ? const Color(0xFF26327A) : const Color(0xFFDDE1FD), c.dark ? periSoft : navy, lv.clamp(0, 1)));
     final fg = switch (s) {
-      null => c.mute.withValues(alpha: .6), DayState.payinda => navy, DayState.fire => Colors.white, DayState.bos => c.mute, _ => c.ink,
+      null => c.mute.withValues(alpha: .6), _ when lens != Lens.kalori => (lv ?? 0) > .55 ? (c.dark ? navy : Colors.white) : c.ink, DayState.payinda => navy, DayState.fire => Colors.white, DayState.bos => c.mute, _ => c.ink,
     };
     return Press(
-      onTap: active ? () => widget.onDay(d) : null,
+      onTap: active ? () => setState(() => sel = d) : null,
+      selected: on,
       label: '${DateFormat('d MMMM', 'tr').format(d)}${s == null ? '' : ', ${switch (s) {
         DayState.payinda => 'payında', DayState.fire => 'fire', DayState.eksik => 'eksik yazılmış', DayState.bos => 'kayıt yok', _ => 'sürüyor'}}'}'
           '${kcal == null ? '' : ', ${n0(kcal)} kalori'}${weighed ? ', tartıldın' : ''}',
       child: ExcludeSemantics(
         child: SizedBox(
-          height: 48,
+          height: 50,
           child: Stack(alignment: Alignment.center, children: [
-            Container(width: 40, height: 40, alignment: Alignment.center, decoration: s == null ? null : _mark(s, 40),
+            if (on) Container(width: 46, height: 46, decoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: c.accent, width: 2.4))),
+            Container(width: 38, height: 38, alignment: Alignment.center, decoration: deco,
                 child: Text('${d.day}', style: ts(15, w: s == null ? 600 : 750, h: 1, color: fg))),
-            if (weighed) Positioned(bottom: 0, child: Container(width: 16, height: 3.5, decoration: ShapeDecoration(color: c.ink, shape: const StadiumBorder()))),
+            if (weighed && lens == Lens.kalori) Positioned(bottom: 0, child: Container(width: 16, height: 3.5, decoration: ShapeDecoration(color: c.ink, shape: const StadiumBorder()))),
           ]),
         ),
       ),
@@ -269,7 +481,7 @@ class _Energy extends StatelessWidget {
           child: Row(children: [
             SizedBox(width: 88, child: Text(l, style: ts(15, w: 650))),
             Expanded(child: LayoutBuilder(builder: (_, b) => Row(children: [
-              Container(width: max(4, (b.maxWidth - 74) * (v ?? 0).abs() / cap), height: 20,
+              Container(width: max(4, (b.maxWidth - 88) * (v ?? 0).abs() / cap), height: 20,
                   decoration: BoxDecoration(color: v == null ? c.sunk : col, borderRadius: const BorderRadius.horizontal(right: Radius.circular(4)))),
               const SizedBox(width: 8),
               Text(v == null ? 'yok' : '${signed(v)} kg', style: ts(15.5, w: 800, color: v == null ? c.mute : c.ink)),

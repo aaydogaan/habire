@@ -18,6 +18,9 @@ Kilo hedefi için kişisel iPhone uygulaması (Flutter). Kayıt telefonda durur,
 5. `flutter run --release`. TestFlight için `flutter build ipa`.
 6. Uygulamada "Kaydım var" ile giriş yap. Gemini anahtarını Ayarlar'a yapıştır, "Hatırlat"ı aç.
 
+## Mac'te güncelleme
+Proje klasöründe `git pull`, sonra `flutter pub get` ve `flutter run --release`. Telefondaki kayıt silinmez.
+
 ## Android'de deneme
     flutter emulators --launch habire_test
     flutter run --release
@@ -40,6 +43,7 @@ Anahtar koda yazılmaz. Uygulamada Profil > dişli > Gemini ekranına yapıştı
 - `tool/brand`: logodan simge üretimi (`make.py`), vektör H ve yazı logosu (`vector.py`, çıktısı `lib/ui/logo_paths.dart`)
 - `lib/core/journey.dart`: ilerleme ve hedef tahmini, `report.dart`: haftalık rapor, `pdf.dart`: raporun PDF'i,
   `habits.dart`: su ve alışkanlıklar, `facts.dart`: "Kayıtlarına sor" için özet
+- `lib/core/walk.dart`: adımdan yol ve kalori, `patterns.dart`: profildeki örüntüler, `lib/ui/road.dart`: Gidişat'taki yol, `steps_page.dart`: adımlar
 - `lib/ui/body_photos.dart`: gelişim fotoğrafları, `routine.dart`: günlük düzen, `voice.dart`: sesle ekleme, `chat.dart`: kayda soru
 - `lib/core/stats.dart`: profil istatistikleri, `lib/core/reminders.dart`: tartı bildirimleri
 

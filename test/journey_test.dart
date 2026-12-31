@@ -5,11 +5,13 @@ import 'package:habire/core/facts.dart';
 import 'package:habire/core/food.dart';
 import 'package:habire/core/habits.dart';
 import 'package:habire/core/journey.dart';
+import 'package:habire/core/patterns.dart';
 import 'package:habire/core/pdf.dart';
 import 'package:habire/core/reminders.dart';
 import 'package:habire/core/report.dart';
 import 'package:habire/core/steps.dart';
 import 'package:habire/core/store.dart';
+import 'package:habire/core/walk.dart';
 import 'package:habire/ui/report_page.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'core_test.dart' show small;
@@ -122,10 +124,9 @@ void main() {
     final s = full(), d = DateTime(2026, 12, 30);
     Habit h(String id) => s.habits.firstWhere((x) => x.id == id);
     expect((s.habitDone(h('kayit'), d), s.habitDone(h('meyve'), d), s.habitDone(h('uyku'), d)), (true, false, false));
-    s.toggleHabit(h('uyku'), d);
-    expect(s.habitDone(h('uyku'), d), true);
-    s.toggleHabit(h('uyku'), d);
-    expect(s.habitLog.containsKey('2026-12-30'), false);
+    s.checkHabit(h('uyku'), d);
+    s.checkHabit(h('uyku'), d);
+    expect(s.habitLog['2026-12-30'], ['uyku']);
     expect(s.autoDone(h('su'), DateTime(2026, 12, 29)), true); // 2.250 ml
     expect(s.autoDone(h('yuruyus'), DateTime(2026, 12, 26)), true); // cumartesi 13.000
     expect(s.habitWeek(h('egzersiz'), DateTime(2026, 12, 31)), 1);
@@ -153,6 +154,59 @@ void main() {
     final u = Store(clock: () => now, foods: small());
     expect(u.import(jsonEncode(old)), true);
     expect((u.habits.length, u.waterGoal, u.askOk), (6, 2000, false));
+  });
+
+  test('yürüyüş kalorisi: 10 bin adım, 83 kilo, 170 cm', () {
+    final s = Store(clock: () => now, foods: small())..startedAt = '2026-12-30'..stepsBy = {'2026-12-31': 10000, '2026-12-01': 4000};
+    final w = s.walkOn(now)!;
+    expect(w.km, closeTo(7.06, .01));
+    expect(w.minutes, closeTo(88.2, .1));
+    expect(w.kcal, closeTo(427, 1));
+    expect(s.walks().length, 1); // başlangıçtan öncesi sayılmaz
+  });
+
+  test('kilo kilidi: tartı günü, tartıldıktan sonra ve kaçırılan gün', () {
+    Store at(DateTime d, Map<String, double> w) => Store(clock: () => d, foods: small())..startedAt = '2026-12-10'..weighDays = [3]..weights = w;
+    expect(at(DateTime(2026, 12, 30), {'2026-12-23': 82}).canWeigh, true); // çarşamba
+    expect(at(DateTime(2026, 12, 30), {'2026-12-30': 82}).canWeigh, false);
+    expect(at(DateTime(2027, 1, 1), {'2026-12-30': 82}).canWeigh, false);
+    expect(at(DateTime(2027, 1, 1), {'2026-12-23': 82}).canWeigh, true); // kaçırdı, telafi
+    expect(at(DateTime(2027, 1, 1), {'2026-12-30': 82}).nextWeigh, DateTime(2027, 1, 6));
+  });
+
+  test('ara duraklar: geçilen tarih ve kalan süre', () {
+    final j = Journey(full());
+    expect(j.reached(92.2), DateTime(2026, 12, 10));
+    expect(j.reached(85), null);
+    expect(j.forecastTo(88).to, lessThan(j.forecast.to));
+  });
+
+  test('örüntü: yeterli veri ve belirgin fark yoksa susar', () {
+    final s = full();
+    expect(findingsFor(Store(clock: () => now, foods: small())), isEmpty);
+    // Her gün aynı kalori: hafta sonu ya da uyku üstüne cümle kurulmaz.
+    expect(findingsFor(s).map((x) => x.title), ['Açlık dışında en sık: sıkıldım']);
+    s.change(() {
+      for (var i = 1; i <= 42; i++) {
+        final d = addDays(DateTime(2026, 12, 31), -i);
+        if (d.weekday >= 6) s.entries.add(Entry('hs$i', d.add(const Duration(hours: 20)), Meal.ara, Portion(small()[1], 300, gramUnit)));
+      }
+    });
+    expect(findingsFor(s).first.title, 'Hafta sonu ağır basıyor');
+  });
+
+  test('ilk hafta ve şimdi, sık yenenler, eski sofralar, yanındakiler', () {
+    final s = full();
+    expect(thenAndNow(s).firstWhere((x) => x.label == 'Adım').last, greaterThan(9000));
+    expect(thenAndNow(s..startedAt = '2026-12-25'), isEmpty);
+    expect(favorites(s).single.times, greaterThan(80));
+    expect(s.recentMeals(Meal.ogle, now).length, 1); // hepsi aynı sofra
+    final a = small()[0], b = small()[1];
+    for (var i = 1; i <= 3; i++) {
+      s.add([Portion.standard(a), Portion.standard(b)], meal: Meal.kahvalti, day: addDays(now, -i));
+    }
+    expect(s.pairs({a.id}).first.food.id, b.id);
+    expect(s.browse({b.cat}).first.food.cat, b.cat);
   });
 
   test('soru özeti kayıttan çıkar; ad ve fotoğraf içermez', () {

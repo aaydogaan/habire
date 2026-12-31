@@ -27,7 +27,7 @@ const defaultHabits = [
 const stepGoal = 10000;
 
 extension HabitStore on Store {
-  /// Kaydın kendisi mi tamamladı (elle kaldırılamaz).
+  /// Kaydın kendisi mi tamamladı.
   bool autoDone(Habit h, DateTime d) => switch (h.auto) {
         HabitAuto.yok => false,
         HabitAuto.su => waterOn(d) >= waterGoal,
@@ -37,11 +37,10 @@ extension HabitStore on Store {
       };
   bool habitDone(Habit h, DateTime d) => autoDone(h, d) || (habitLog[dayKey(d)]?.contains(h.id) ?? false);
 
-  void toggleHabit(Habit h, DateTime d) => change(() {
-        final l = habitLog[dayKey(d)] ??= [];
-        l.contains(h.id) ? l.remove(h.id) : l.add(h.id);
-        if (l.isEmpty) habitLog.remove(dayKey(d));
-      });
+  /// Tik kalıcıdır: işaretlenen alışkanlık o gün için geri alınmaz.
+  void checkHabit(Habit h, DateTime d) {
+    if (!habitDone(h, d)) change(() => (habitLog[dayKey(d)] ??= []).add(h.id));
+  }
 
   int habitCount(DateTime d) => habits.where((h) => habitDone(h, d)).length;
 

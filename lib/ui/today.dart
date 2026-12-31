@@ -6,8 +6,11 @@ import 'package:flutter/services.dart';
 import 'package:intl/intl.dart' hide TextDirection;
 import '../core/calorie.dart';
 import '../core/insight.dart';
+import '../core/habits.dart';
 import '../core/report.dart';
+import '../core/steps.dart';
 import '../core/store.dart';
+import '../core/walk.dart';
 import 'composer.dart';
 import 'liquid_h.dart';
 import 'me.dart';
@@ -15,6 +18,7 @@ import 'meal_sheet.dart';
 import 'photos.dart';
 import 'report_page.dart';
 import 'routine.dart';
+import 'steps_page.dart';
 import 'tab_bar.dart';
 import 'theme.dart';
 
@@ -35,7 +39,7 @@ class _TodayPageState extends State<TodayPage> {
         builder: (context, _, __) => LayoutBuilder(builder: (context, box) {
           final pad = MediaQuery.paddingOf(context);
           final text = MediaQuery.textScalerOf(context).scale(1);
-          final fixed = pad.top + pad.bottom + 10 + 44 + 14 + 98 * text + 80 * text + 96 + navSpace(context) - pad.bottom;
+          final fixed = pad.top + pad.bottom + 10 + 44 + 14 + 98 * text + 60 * text + 66 * text + 96 + navSpace(context) - pad.bottom;
           final height = (box.maxHeight - fixed).clamp(262.0, 440.0);
           return Stack(children: [
             Positioned(top: 0, left: 0, right: 0, height: 300, child: _Sky(hour: store.now().hour)),
@@ -48,7 +52,8 @@ class _TodayPageState extends State<TodayPage> {
                   const SizedBox(height: 14),
                   SizedBox(height: 98 * text, child: _numbers()),
                   SizedBox(height: height, child: MealRibbon(day: day)),
-                  SizedBox(height: 80 * text, child: _Advice(day: day, onWeigh: widget.onWeigh)),
+                  SizedBox(height: 60 * text, child: _Advice(day: day, onWeigh: widget.onWeigh)),
+                  SizedBox(height: 66 * text, child: Padding(padding: const EdgeInsets.fromLTRB(20, 4, 20, 6), child: _DayRow(day: day))),
                   SizedBox(height: 96, child: DayDial(day: day, onChanged: (d) => widget.day.value = d)),
                 ]),
               ),
@@ -159,7 +164,7 @@ class _Advice extends StatelessWidget {
         : report ? (title: 'Haftanın raporu hazır', body: 'Dokun, geçen haftana birlikte bakalım.', meal: null)
         : tip;
     return Padding(
-      padding: const EdgeInsets.fromLTRB(24, 6, 20, 0),
+      padding: const EdgeInsets.fromLTRB(24, 6, 24, 0),
       child: Row(children: [
         Expanded(
           child: Press(
@@ -171,16 +176,53 @@ class _Advice extends StatelessWidget {
                 layoutBuilder: (cur, prev) => Stack(alignment: Alignment.centerLeft, children: [...prev, if (cur != null) cur]),
                 child: Column(key: ValueKey(i.title + i.body), crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
                   Text(i.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: ts(19, w: 800, h: 1.25)),
-                  Text(i.body, maxLines: 2, overflow: TextOverflow.ellipsis, style: ts(14.5, w: 550, h: 1.3, color: c.mute)),
+                  Text(i.body, maxLines: 1, overflow: TextOverflow.ellipsis, style: ts(14.5, w: 550, h: 1.3, color: c.mute)),
                 ]),
               ),
             ),
           ),
         ),
-        const SizedBox(width: 12),
-        RoutineRing(day: day),
       ]),
     );
+  }
+}
+
+/// Adımlar ve günlük düzen, ana ekranda tek dokunuşta.
+class _DayRow extends StatelessWidget {
+  final DateTime day;
+  const _DayRow({required this.day});
+  @override
+  Widget build(BuildContext context) {
+    final w = store.walkOn(day), today = dayKey(day) == dayKey(store.now());
+    final (a, b) = w != null ? ('${n0(w.steps)} adım', '${n0(w.kcal)} kcal yaktın')
+        : !stepsSupported ? ('Adımların', 'iPhone\'da görünür')
+        : store.stepsBy.isEmpty ? ('Adımlarını bağla', 'Sağlık\'tan okurum') : ('Adım yok', today ? 'Yürüdükçe dolar' : 'Bu gün boş');
+    return Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      Expanded(
+        flex: 8,
+        child: Press(
+          onTap: () => go(context, StepsPage(day: day)),
+          label: 'Adımlar. $a, $b',
+          child: ExcludeSemantics(
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 12),
+              decoration: BoxDecoration(color: c.card, borderRadius: BorderRadius.circular(22)),
+              child: Row(children: [
+                RingMark((w?.steps ?? 0) / stepGoal, child: Icon(Icons.directions_walk_rounded, size: 21, color: c.ink)),
+                const SizedBox(width: 10),
+                Expanded(child: FittedBox(fit: BoxFit.scaleDown, alignment: Alignment.centerLeft, child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(a, style: ts(16.5, w: 800, h: 1.2)),
+                  Text(b, style: ts(14, w: 600, h: 1.25, color: c.mute)),
+                ]))),
+                Icon(Icons.chevron_right_rounded, size: 20, color: c.mute),
+              ]),
+            ),
+          ),
+        ),
+      ),
+      const SizedBox(width: 8),
+      Expanded(flex: 5, child: RoutineRing(day: day)),
+    ]);
   }
 }
 
@@ -465,9 +507,11 @@ class DayDial extends StatefulWidget {
 }
 
 class _DayDialState extends State<DayDial> with SingleTickerProviderStateMixin {
-  static const past = 90, angle = .2, radius = 372.0;
+  static const angle = .2, radius = 372.0;
+  /// Şerit başladığın günde biter; öncesine gidilmez.
+  int get past => max(0, daysBetween(store.startDay, store.now()));
   late final a = AnimationController.unbounded(vsync: this, value: _index(widget.day));
-  double _index(DateTime d) => -daysBetween(d, store.now()).toDouble();
+  double _index(DateTime d) => -daysBetween(d, store.now()).clamp(0, past).toDouble();
   int shown = 0;
 
   @override

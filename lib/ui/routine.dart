@@ -6,7 +6,9 @@ import 'package:intl/intl.dart' hide TextDirection;
 import '../core/calorie.dart';
 import '../core/habits.dart';
 import '../core/steps.dart';
+import '../core/walk.dart';
 import 'quantity.dart';
+import 'steps_page.dart';
 import 'theme.dart';
 
 String liters(int ml) => '${NumberFormat('0.##', 'tr').format(ml / 1000)} L';
@@ -23,18 +25,31 @@ class RoutineRing extends StatelessWidget {
       onTap: () => go(context, RoutinePage(day: day)),
       label: 'Günlük düzen, $all alışkanlıktan $n tanesi tamam',
       child: ExcludeSemantics(
-        child: Column(mainAxisSize: MainAxisSize.min, children: [
-          CustomPaint(
-            size: const Size.square(46),
-            painter: _Ring(all == 0 ? 0 : n / all, c),
-            child: SizedBox.square(dimension: 46, child: Center(child: Text('$n/$all', style: ts(13.5, w: 800, h: 1)))),
-          ),
-          const SizedBox(height: 3),
-          Text('Düzen', style: ts(12.5, w: 700, h: 1.1, color: c.mute)),
-        ]),
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 12),
+          decoration: BoxDecoration(color: c.card, borderRadius: BorderRadius.circular(22)),
+          child: Row(children: [
+            RingMark(all == 0 ? 0 : n / all, child: Text('$n', style: ts(15, w: 800, h: 1))),
+            const SizedBox(width: 9),
+            Expanded(child: FittedBox(fit: BoxFit.scaleDown, alignment: Alignment.centerLeft, child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text('Düzen', style: ts(16, w: 800, h: 1.2)),
+              Text('$n / $all', style: ts(14, w: 600, h: 1.25, color: c.mute)),
+            ]))),
+          ]),
+        ),
       ),
     );
   }
+}
+
+/// İçinde simge ya da sayı duran küçük ilerleme halkası.
+class RingMark extends StatelessWidget {
+  final double value, size;
+  final Widget child;
+  const RingMark(this.value, {super.key, this.size = 40, required this.child});
+  @override
+  Widget build(BuildContext context) => CustomPaint(
+      painter: _Ring(value.clamp(0, 1), c), child: SizedBox.square(dimension: size, child: Center(child: child)));
 }
 
 class _Ring extends CustomPainter {
@@ -44,7 +59,7 @@ class _Ring extends CustomPainter {
   @override
   void paint(Canvas canvas, Size s) {
     final r = Rect.fromLTWH(3, 3, s.width - 6, s.height - 6);
-    final p = Paint()..style = PaintingStyle.stroke..strokeWidth = 5..strokeCap = StrokeCap.round;
+    final p = Paint()..style = PaintingStyle.stroke..strokeWidth = 4.5..strokeCap = StrokeCap.round;
     canvas.drawArc(r, 0, 2 * pi, false, p..color = pal.dark ? const Color(0xFF26327A) : const Color(0xFFD6DAFA));
     if (f > 0) canvas.drawArc(r, -pi / 2, 2 * pi * f, false, p..color = pal.accent);
   }
@@ -95,8 +110,8 @@ class _RoutinePageState extends State<RoutinePage> {
                 const SizedBox(height: 12),
                 Panel(child: Column(children: [
                   InfoRow('Uyku', sleep == null ? 'Yaz' : sleepText(sleep), strong: sleep != null, onTap: () => sheet(context, _SleepSheet(day: day))),
-                  InfoRow('Adım', steps != null ? n0(steps) : (stepsSupported ? 'Sağlık\'a bağla' : 'iPhone\'da görünür'), strong: steps != null, last: true,
-                      onTap: stepsSupported && steps == null ? () => store.refreshSteps(ask: true) : null),
+                  InfoRow('Adım', steps != null ? '${n0(steps)}, ${n0(store.walkOn(day)!.kcal)} kcal' : (stepsSupported ? 'Sağlık\'a bağla' : 'iPhone\'da görünür'), strong: steps != null, last: true,
+                      onTap: () => go(context, StepsPage(day: day))),
                 ])),
                 const SizedBox(height: 20),
                 Text('Günün notu', style: ts(17, w: 800)),
@@ -157,9 +172,9 @@ class _RoutinePageState extends State<RoutinePage> {
     return Press(
       selected: done,
       label: '${h.name}, ${done ? 'tamam' : 'yapılmadı'}',
-      onTap: auto ? null : () {
+      onTap: done ? null : () { // tiklenen gün geri alınmaz
         HapticFeedback.selectionClick();
-        store.toggleHabit(h, day);
+        store.checkHabit(h, day);
       },
       child: ExcludeSemantics(
         child: Container(

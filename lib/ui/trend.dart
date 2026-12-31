@@ -1,13 +1,14 @@
 import 'dart:math';
+import 'package:flutter/cupertino.dart' show CupertinoIcons;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart' hide TextDirection;
 import '../core/calorie.dart';
-import '../core/journey.dart';
 import '../core/report.dart';
 import 'body_photos.dart';
 import 'history.dart';
 import 'report_page.dart';
+import 'road.dart';
 import 'tab_bar.dart';
 import 'theme.dart';
 import 'weigh_result.dart';
@@ -62,12 +63,67 @@ class _TrendPageState extends State<TrendPage> with SingleTickerProviderStateMix
           const SizedBox(height: 6),
           Text(store.missedWeigh != null ? '${DateFormat('EEEE', 'tr').format(store.missedWeigh!)} tartılmadın. Bugün de olur.' : switch (store.daysToWeigh) {
             0 => 'Bugün tartı günün. Kahvaltıdan önce en doğrusu.',
-            1 => 'Sıradaki tartı yarın.',
+            1 => 'Sıradaki tartı yarın. O zamana kadar kilon kilitli.',
             final d => 'Sıradaki tartı ${DateFormat('EEEE', 'tr').format(addDays(store.now(), d))}, $d gün kaldı.',
           }, style: ts(16, w: 700, color: c.accent)),
         ]),
       ),
-      const SizedBox(height: 22),
+      const SizedBox(height: 18),
+      if (store.canWeigh) ..._dial(context),
+      Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 20),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          RoadCard(locked: !store.canWeigh),
+          SinceWeigh(),
+          const SizedBox(height: 12),
+          WeightHistory(),
+          const SizedBox(height: 12),
+          ArrivalCard(),
+          const SizedBox(height: 12),
+          _Weeks(),
+          const SizedBox(height: 12),
+          _links(context),
+        ]),
+      ),
+    ]);
+  }
+
+  Widget _links(BuildContext context) {
+    final reports = reportDays(store).length;
+    Widget tile(IconData i, String t, String v, Widget page) => Expanded(
+          child: Press(
+            onTap: () => go(context, page),
+            label: '$t, $v',
+            child: ExcludeSemantics(
+              child: Container(
+                padding: const EdgeInsets.fromLTRB(18, 18, 14, 16),
+                decoration: BoxDecoration(color: c.card, borderRadius: BorderRadius.circular(28)),
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Icon(i, size: 25, color: c.accent),
+                  const SizedBox(height: 14),
+                  FittedBox(fit: BoxFit.scaleDown, child: Text(t, maxLines: 1, style: ts(17, w: 800, h: 1.25))),
+                  FittedBox(fit: BoxFit.scaleDown, child: Text(v, maxLines: 1, style: ts(14.5, w: 600, color: c.mute))),
+                ]),
+              ),
+            ),
+          ),
+        );
+    return Column(children: [
+      Row(children: [
+        tile(CupertinoIcons.doc_text, 'Haftalık rapor', reports == 0 ? 'İlk haftadan sonra' : '$reports rapor', const ReportPage()),
+        const SizedBox(width: 12),
+        tile(CupertinoIcons.camera, 'Fotoğraflar', store.bodyDays.isEmpty ? 'İlk kareyi çek' : '${store.bodyDays.length} gün', const BodyPhotosPage()),
+      ]),
+      const SizedBox(height: 12),
+      Row(children: [
+        tile(CupertinoIcons.person, 'Vücut ölçüleri', store.measures.isEmpty ? 'Mezurayla ekle' : '${store.measures.length} kayıt', const MeasuresPage()),
+        const SizedBox(width: 12),
+        tile(CupertinoIcons.list_bullet, 'Tartı kayıtları', '${store.weights.length} tartı', const WeighLogPage()),
+      ]),
+    ]);
+  }
+
+  List<Widget> _dial(BuildContext context) => [
       Row(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.baseline,
           textBaseline: TextBaseline.alphabetic, children: [
         Text(n1(shown), style: ts(76, w: 800, h: 1, ls: -4.6)),
@@ -107,30 +163,8 @@ class _TrendPageState extends State<TrendPage> with SingleTickerProviderStateMix
           ),
         ),
       ),
-      const SizedBox(height: 26),
-      Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 20),
-        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          _Progress(),
-          const SizedBox(height: 12),
-          WeightHistory(),
-          const SizedBox(height: 12),
-          _ForecastCard(),
-          const SizedBox(height: 12),
-          Panel(
-            child: Column(children: [
-              InfoRow('Haftalık rapor', reportDays(store).isEmpty ? 'İlk haftadan sonra' : '${reportDays(store).length} rapor', strong: false, onTap: () => go(context, const ReportPage())),
-              InfoRow('Gelişim fotoğrafları', store.bodyDays.isEmpty ? 'İlk kareyi çek' : '${store.bodyDays.length} gün', strong: false, onTap: () => go(context, const BodyPhotosPage())),
-              InfoRow('Vücut ölçüleri', store.measures.isEmpty ? 'Ekle' : '${store.measures.length} kayıt', strong: false, onTap: () => go(context, const MeasuresPage())),
-              InfoRow('Tartı kayıtları', '${store.weights.length}', strong: false, last: true, onTap: () => go(context, const WeighLogPage())),
-            ]),
-          ),
-          const SizedBox(height: 30),
-          Padding(padding: const EdgeInsets.symmetric(horizontal: 4), child: _Weeks()),
-        ]),
-      ),
-    ]);
-  }
+      const SizedBox(height: 4),
+    ];
 }
 
 class _DialPainter extends CustomPainter {
@@ -257,111 +291,62 @@ class _ChartPainter extends CustomPainter {
   bool shouldRepaint(_ChartPainter o) => true;
 }
 
-/// Son 7 günün kalorisi ve düz bir cümleyle haftanın özeti.
-class _Weeks extends StatelessWidget {
+/// Son 7 günün kalorisi. Güne dokununca o günün rakamı okunur.
+class _Weeks extends StatefulWidget {
   _Weeks();
+  @override
+  State<_Weeks> createState() => _WeeksState();
+}
+
+class _WeeksState extends State<_Weeks> {
+  String? picked;
   @override
   Widget build(BuildContext context) {
     final now = store.now();
     final days = [for (var i = 6; i >= 0; i--) addDays(now, -i)];
-    final logged = days.map(store.eatenOn).whereType<double>().toList();
-    final cap = [store.target * 1.06, ...logged].reduce(max);
-    final fav = <String, int>{};
-    for (final d in days) {
-      for (final e in store.on(d)) {
-        fav[e.food.name] = (fav[e.food.name] ?? 0) + 1;
-      }
-    }
-    final top = (fav.entries.toList()..sort((a, b) => b.value.compareTo(a.value))).firstOrNull;
-    final avg = logged.isEmpty ? 0.0 : logged.reduce((a, b) => a + b) / logged.length;
-    final note = logged.isEmpty ? 'Birkaç gün yazınca burada ortalaman görünür.'
-        : 'Yazdığın ${logged.length} günde ortalama ${n0(avg)} kcal.'
-            '${top != null && top.value > 2 ? ' En sık yediğin: ${top.key}, ${top.value} kez.' : ''}';
-    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-      Text('Son 7 gün', style: ts(22, w: 800)),
-      const SizedBox(height: 4),
-      Text(note, style: ts(16, color: c.mute)),
-      const SizedBox(height: 20),
-      SizedBox(
-        height: 168,
-        child: Stack(children: [
-          Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
-            for (final d in days)
-              Expanded(
-                child: Semantics(
-                  label: '${DateFormat('EEEE', 'tr').format(d)}, ${store.eatenOn(d) == null ? 'kayıt yok' : '${n0(store.eatenOn(d)!)} kalori'}',
-                  excludeSemantics: true,
-                  child: Column(mainAxisAlignment: MainAxisAlignment.end, children: [
-                    Container(
-                      width: 42,
-                      alignment: Alignment.bottomCenter,
-                      padding: const EdgeInsets.only(bottom: 9),
-                      height: max(6, 118 * (store.eatenOn(d) ?? 0) / cap),
-                      decoration: BoxDecoration(borderRadius: BorderRadius.circular(14),
-                          color: store.eatenOn(d) == null ? c.line : (dayKey(d) == dayKey(now) ? c.solid 
-                              : peri)),
-                      child: store.eatenOn(d) == null || 118 * store.eatenOn(d)! / cap < 34 ? null
-                          : FittedBox(child: Text(n0(store.eatenOn(d)!), style: ts(12.5, w: 750, h: 1.1,
-                              color: dayKey(d) == dayKey(now) ? c.onSolid : navy))),
+    // Bugün bitmediği için ortalamaya girmez.
+    final logged = days.take(6).map(store.eatenOn).whereType<double>().toList();
+    final cap = [store.target * 1.06, ...days.map((d) => store.eatenOn(d) ?? 0)].reduce(max);
+    final sel = days.where((d) => dayKey(d) == picked).firstOrNull, e = sel == null ? null : store.eatenOn(sel);
+    final note = sel != null
+        ? '${dayName(sel)}: ${e == null ? 'kayıt yok' : '${n0(e)} kcal, payın ${n0(store.allowance(sel))}, ${n0(store.proteinOn(sel))} g protein'}'
+        : logged.isEmpty ? 'Günler bittikçe ortalaman burada görünür.' : 'Biten ${logged.length} günde ortalama ${n0(logged.reduce((a, b) => a + b) / logged.length)} kcal. Çizgi hedefin, ${n0(store.target)}.';
+    return Panel(
+      title: 'Son 7 gün yediklerin',
+      note: note,
+      child: Padding(
+        padding: const EdgeInsets.only(top: 8),
+        child: SizedBox(
+          height: 168,
+          child: Stack(children: [
+            Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              for (final d in days)
+                Expanded(
+                  child: Press(
+                    onTap: () => setState(() => picked = picked == dayKey(d) ? null : dayKey(d)),
+                    selected: picked == dayKey(d),
+                    label: '${DateFormat('EEEE', 'tr').format(d)}, ${store.eatenOn(d) == null ? 'kayıt yok' : '${n0(store.eatenOn(d)!)} kalori'}',
+                    child: ExcludeSemantics(
+                      child: Column(mainAxisAlignment: MainAxisAlignment.end, children: [
+                        Container(
+                          width: 32,
+                          height: max(6, 118 * (store.eatenOn(d) ?? 0) / cap),
+                          decoration: BoxDecoration(borderRadius: BorderRadius.circular(10),
+                              color: store.eatenOn(d) == null ? c.line : (dayKey(d) == (picked ?? dayKey(now)) ? c.solid : peri)),
+                        ),
+                        const SizedBox(height: 6),
+                        SizedBox(height: 20, child: Text(DateFormat('E', 'tr').format(d), style: ts(13.5, w: dayKey(d) == dayKey(now) ? 800 : 600, h: 1.2,
+                            color: dayKey(d) == dayKey(now) ? c.ink : c.mute))),
+                      ]),
                     ),
-                    const SizedBox(height: 6),
-                    SizedBox(height: 20, child: Text(DateFormat('E', 'tr').format(d), style: ts(13, w: dayKey(d) == dayKey(now) ? 800 : 600,
-                        color: dayKey(d) == dayKey(now) ? c.ink : c.mute))),
-                  ]),
+                  ),
                 ),
-              ),
+            ]),
+            Positioned(left: 0, right: 0, bottom: 26 + 118 * store.target / cap,
+                child: IgnorePointer(child: Container(height: 1.5, color: c.ink.withValues(alpha: .5)))),
           ]),
-          Positioned(left: 0, right: 0, bottom: 26 + 118 * store.target / cap,
-              child: IgnorePointer(child: Column(crossAxisAlignment: CrossAxisAlignment.end, children: [
-                Text('Hedef ${n0(store.target)}', style: ts(13, w: 700, color: c.accent)),
-                Container(height: 2, color: c.ink.withValues(alpha: .55)),
-              ]))),
-        ]),
+        ),
       ),
-    ]);
-  }
-}
-
-class _Progress extends StatelessWidget {
-  _Progress();
-  @override
-  Widget build(BuildContext context) {
-    final j = Journey(store);
-    return Panel(
-      title: 'İlerlemen',
-      child: Column(children: [
-        InfoRow('Başlangıç kilon', '${n1(j.start)} kg'),
-        InfoRow('Güncel kilon', '${n1(j.now)} kg'),
-        InfoRow('Hedef kilon', '${n1(j.goal)} kg'),
-        InfoRow(j.lost < 0 ? 'Başlangıçtan fazla' : 'Verdiğin', '${n1(j.lost.abs())} kg'),
-        InfoRow('Hedefine kalan', '${n1(j.left)} kg'),
-        InfoRow('Hedef ilerlemesi', '%${n1(j.percent)}'),
-        InfoRow('Başlayalı', store.dayNumber <= 1 ? 'Bugün' : '${store.dayNumber - 1} gün'),
-        InfoRow('Sonraki tartı', switch (store.daysToWeigh) { 0 => 'Bugün', 1 => 'Yarın', final d => '$d gün sonra' }, last: true),
-      ]),
-    );
-  }
-}
-
-class _ForecastCard extends StatelessWidget {
-  _ForecastCard();
-  @override
-  Widget build(BuildContext context) {
-    final f = Journey(store).forecast;
-    final (big, text) = switch (f.state) {
-      ForecastState.hedefte => ('Hedeftesin', 'Şimdi mesele burada kalmak.'),
-      ForecastState.veriAz => ('Biraz daha veri', 'En az üç haftaya yayılmış dört tartı olunca burada bir aralık söyleyebilirim.'),
-      ForecastState.sabit => ('Şimdilik düz gidiyor', 'Son haftalarda tartı pek oynamamış. Olur, vücut bazen bekler. Yeni tartılar geldikçe buraya bakarız.'),
-      ForecastState.var_ => ('${f.from}–${f.to} hafta', 'Son 8 haftadaki ortalama değişimin böyle devam ederse yaklaşık bu aralıkta hedefine varırsın. Kesin tarih değil, yavaşlaması da normal.'),
-    };
-    return Panel(
-      title: 'Hedefine ne zaman varırsın?',
-      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Text(big, style: ts(30, w: 800, h: 1.15)),
-        const SizedBox(height: 6),
-        Text(text, style: ts(15.5, color: c.mute)),
-        const SizedBox(height: 6),
-      ]),
     );
   }
 }

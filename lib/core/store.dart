@@ -347,6 +347,8 @@ class Store extends ChangeNotifier {
     final k = weights.keys.toList()..sort();
     return weights[k.last]!;
   }
+  /// Günlük toplam yakım, gidişata göre düzeltilmiş.
+  double get burn => tdee(profile, weight, now()) + adjustment;
   double get target => dailyTarget(profile, weight, now(), adjustment: adjustment);
   double allowance(DateTime d) => (dayOf(d).isBefore(dayOf(now())) ? budgets[dayKey(d)] : null) ?? _allowance(d);
   double _allowance(DateTime d) => allowanceFor(d, target, bmr(profile, weight, now()), eatenOn);
@@ -359,6 +361,10 @@ class Store extends ChangeNotifier {
   DateTime get startDay => startedAt.isEmpty ? dayOf(now()) : DateTime.parse(startedAt);
   int get dayNumber => daysBetween(startDay, now()) + 1;
   bool get weighedToday => weights.containsKey(dayKey(now()));
+
+  /// Kilo yalnızca tartı gününde yazılır; o gün tartılınca sıradakine kadar kilitlenir.
+  bool get canWeigh => weights.isEmpty || !weighedToday && (weighDays.contains(now().weekday) || missedWeigh != null);
+  DateTime get nextWeigh => addDays(dayOf(now()), daysToWeigh);
 
   /// Son üç günde kaçırılmış tartı günü; telafisi bugün de olur.
   DateTime? get missedWeigh {
@@ -493,6 +499,43 @@ class Store extends ChangeNotifier {
     return [for (final f in out) usual(f)];
   }
 
+  /// Bu öğünde son bir ayda yenmiş farklı sofralar, yakından uzağa. İçeriği aynı olanlar bir kez çıkar.
+  List<(DateTime, List<Entry>)> recentMeals(Meal m, DateTime day, {int limit = 5}) {
+    final seen = <String>{}, out = <(DateTime, List<Entry>)>[];
+    for (var i = 1; i <= 30 && out.length < limit; i++) {
+      final d = addDays(day, -i), l = meal(d, m);
+      if (l.isNotEmpty && seen.add((l.map((e) => e.food.id).toSet().toList()..sort()).join())) out.add((d, l));
+    }
+    return out;
+  }
+
+  /// Seçilenlerin yanında aynı öğünde en sık yenenler.
+  List<Portion> pairs(Set<String> ids, {int limit = 6}) {
+    if (ids.isEmpty) return const [];
+    final sets = <String, Map<String, Food>>{}, n = <String, int>{}, food = <String, Food>{};
+    final from = addDays(now(), -90);
+    for (final e in entries) {
+      if (e.at.isAfter(from)) (sets['${dayKey(e.at)}${e.meal.name}'] ??= {})[e.food.id] = e.food;
+    }
+    for (final x in sets.values) {
+      if (!x.keys.any(ids.contains)) continue;
+      x.forEach((k, f) {
+        if (ids.contains(k)) return;
+        n[k] = (n[k] ?? 0) + 1;
+        food[k] = index.byId[k] ?? f;
+      });
+    }
+    final l = n.keys.where((k) => n[k]! >= 2).toList()..sort((a, b) => n[b]!.compareTo(n[a]!));
+    return [for (final k in l.take(limit)) usual(food[k]!)];
+  }
+
+  /// Bir gruptaki yiyecekler: önce senin yediklerin, sonra listedeki sıra.
+  List<Portion> browse(Set<String> cats, {int limit = 40}) {
+    final c = _counts, l = [for (final f in [...learned, ...base]) if (cats.contains(f.cat)) f], seen = <String>{};
+    final mine = l.where((f) => (c[f.id] ?? 0) > 0).toList()..sort((a, b) => c[b.id]!.compareTo(c[a.id]!));
+    return [for (final f in [...mine, ...l]) if (seen.add(f.id)) f].take(limit).map(usual).toList();
+  }
+
   /// Aynı öğünün son 7 gündeki en yakın kaydı.
   (DateTime, List<Entry>)? repeatable(Meal m, DateTime day) {
     for (var i = 1; i <= 7; i++) {
@@ -588,7 +631,7 @@ class Store extends ChangeNotifier {
   int? stepsOn(DateTime d) => stepsBy[dayKey(d)];
   int? get steps => stepsOn(now());
   Future<void> refreshSteps({bool ask = false}) async {
-    final h = await readHealth(ask: ask);
+    final h = await readHealth(ask: ask, days: ask ? min(92, max(15, daysBetween(startDay, now()) + 1)) : 15);
     if (h == null) return;
     var changed = false;
     void put(Map<String, int> from, Map<String, int> to) => from.forEach((k, v) {

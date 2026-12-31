@@ -61,8 +61,14 @@ class Journey {
   }
 
   /// Son 8 haftanın hızıyla hedefe kaç hafta kaldığı, aralık olarak. Kesin tarih değildir.
-  Forecast get forecast {
-    if (now <= goal) return const Forecast(ForecastState.hedefte);
+  Forecast get forecast => forecastTo(goal);
+
+  /// [w] kilosunun ilk görüldüğü tartı.
+  DateTime? reached(double w) => log.where((x) => x.$2 <= w + .001).firstOrNull?.$1;
+
+  Forecast forecastTo(double w) {
+    final left = max(0.0, now - w);
+    if (now <= w) return const Forecast(ForecastState.hedefte);
     final l = within(56);
     if (l.length < 4 || daysBetween(l.first.$1, l.last.$1) < 21) return const Forecast(ForecastState.veriAz);
     final f = fit(l)!;

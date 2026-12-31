@@ -16,6 +16,8 @@ import 'package:habire/ui/chat.dart';
 import 'package:habire/ui/history.dart';
 import 'package:habire/ui/report_page.dart';
 import 'package:habire/ui/routine.dart';
+import 'package:habire/ui/steps_page.dart';
+import 'package:habire/ui/today.dart';
 import 'package:habire/ui/weigh_result.dart';
 import 'journey_test.dart' show fill;
 import 'package:habire/ui/me.dart' show clock;
@@ -332,6 +334,11 @@ void main() {
       await settle(t);
       await t.tap(find.bySemanticsLabel(RegExp('^10 Aralık')).first);
       await settle(t);
+      await t.scrollUntilVisible(find.text('Güne git'), 100, scrollable: find.byType(Scrollable).first);
+      await settle(t);
+      expect(find.text('10 Aralık, Perşembe'), findsOneWidget);
+      await t.tap(find.text('Güne git'));
+      await settle(t);
       expect(find.text('Bugüne dön'), findsOneWidget);
       await t.pumpWidget(const SizedBox());
       store = Store(clock: () => now, foods: small());
@@ -392,7 +399,7 @@ void main() {
       fill(store);
       await settle(t);
       for (final page in <Widget>[const WeighResultPage(), const ReportPage(), const BodyPhotosPage(), const ComparePage(), const MeasuresPage(), const WeighLogPage(),
-          RoutinePage(day: now), const ChatPage()]) {
+          RoutinePage(day: now), StepsPage(day: now), const ChatPage()]) {
         final nav = t.state<NavigatorState>(find.byType(Navigator).first);
         go(nav.context, page);
         await settle(t);
@@ -404,12 +411,19 @@ void main() {
         nav.pop();
         await settle(t);
       }
-      await t.tap(find.text('Gidişat'));
-      await settle(t);
-      for (var k = 0; k < 8; k++) {
-        await t.drag(find.byType(ListView).first, const Offset(0, -450), warnIfMissed: false);
+      for (final tab in ['Gidişat', 'Profil']) {
+        await t.tap(find.text(tab));
         await settle(t);
+        for (var k = 0; k < 12; k++) {
+          await t.drag(find.byType(ListView).first, const Offset(0, -450), warnIfMissed: false);
+          await settle(t);
+        }
       }
+      await t.tap(find.bySemanticsLabel('Yemek ekle'));
+      await settle(t);
+      await t.tap(find.text('Dün'));
+      await settle(t);
+      expect(store.meal(now, Meal.ogle), isNotEmpty);
       await t.pumpWidget(const SizedBox());
       store = Store(clock: () => now, foods: small());
     }
@@ -417,7 +431,10 @@ void main() {
 
   testWidgets('tartı kaydedilince sonuç açılır, not saklanır', (t) async {
     await start(t);
-    store.change(() => store.weights = {'2026-12-24': 83.8});
+    store.change(() {
+      store.weights = {'2026-12-24': 83.8};
+      store.weighDays = [4]; // bugün
+    });
     await t.tap(find.text('Gidişat'));
     await settle(t);
     await t.tap(find.text('Bugünü kaydet'));
@@ -428,6 +445,70 @@ void main() {
     await t.tap(find.text('Tamam'));
     await settle(t);
     expect(store.weighNotes['2026-12-31'], 'Az uyudum');
+  });
+
+  testWidgets('tartı günü değilse kilo kilitli, gün gelince açılır', (t) async {
+    await start(t); // perşembe, tartı günü pazartesi
+    await t.tap(find.text('Gidişat'));
+    await settle(t);
+    expect(find.text('Bugünü kaydet'), findsNothing);
+    expect(find.bySemanticsLabel(RegExp('Kilo kilitli. Pazartesi')), findsWidgets);
+    store.change(() => store.weighDays = [4]);
+    await settle(t);
+    expect(find.text('Bugünü kaydet'), findsNothing); // bugün zaten tartıldı
+    store.change(() => store.weights = {'2026-12-24': 83});
+    await settle(t);
+    expect(find.text('Bugünü kaydet'), findsOneWidget);
+  });
+
+  testWidgets('gün şeridi başlangıçtan öncesine gitmez', (t) async {
+    await start(t);
+    expect(find.bySemanticsLabel(RegExp('^30 Aralık')), findsNothing);
+    await t.drag(find.byType(DayDial), const Offset(400, 0));
+    await settle(t);
+    expect(find.text('Perşembe, 31 Aralık'), findsOneWidget);
+    store.change(() => store.startedAt = '2026-12-29');
+    await settle(t);
+    for (var i = 0; i < 3; i++) {
+      await t.drag(find.byType(DayDial), const Offset(400, 0));
+      await settle(t);
+    }
+    expect(find.text('Salı, 29 Aralık'), findsOneWidget);
+    expect(find.bySemanticsLabel(RegExp('^28 Aralık')), findsNothing);
+  });
+
+  testWidgets('ana ekrandan adımlara: gün, adım ve kalori', (t) async {
+    await start(t);
+    store.change(() {
+      store.startedAt = '2026-12-30';
+      store.stepsBy = {'2026-12-28': 5000, '2026-12-30': 12000, '2026-12-31': 7432};
+    });
+    await settle(t);
+    await t.tap(find.text('7.432 adım'));
+    await settle(t);
+    expect(find.text('Adımların'), findsOneWidget);
+    expect(find.text('317 kcal'), findsWidgets);
+    await t.scrollUntilVisible(find.text('12.000 adım'), 200, scrollable: find.byType(Scrollable).first);
+    expect(find.text('5.000 adım'), findsNothing); // başlangıçtan önce
+  });
+
+  testWidgets('listeden dokundukça miktar artar, eksiye basınca azalır', (t) async {
+    await start(t);
+    await t.tap(find.bySemanticsLabel('Yemek ekle'));
+    await settle(t);
+    final x = find.bySemanticsLabel(RegExp('^Izgara tavuk.*(ekle|artır)\$')).first;
+    await t.tap(x);
+    await settle(t);
+    await t.tap(find.bySemanticsLabel(RegExp('^Izgara tavuk.*artır\$')).first);
+    await settle(t);
+    final one = small().firstWhere((f) => f.name.startsWith('Izgara tavuk'));
+    await t.tap(find.bySemanticsLabel(RegExp('^Izgara tavuk.*azalt\$')).first);
+    await settle(t);
+    await t.tap(find.bySemanticsLabel(RegExp('^Izgara tavuk.*artır\$')).first);
+    await settle(t);
+    await t.tap(find.text('Ekle'));
+    await settle(t);
+    expect(store.entries.single.kcal, closeTo(Portion.standard(one).kcal * 2, .1));
   });
 
   testWidgets('kayıtlarına sor: önce izin, sonra soru; hata olursa soru kaybolmaz', (t) async {
@@ -473,6 +554,9 @@ void main() {
     await t.tap(find.text('Erken uyudum'));
     await settle(t);
     expect(store.habitLog['2026-12-31'], ['uyku']);
+    await t.tap(find.text('Erken uyudum')); // ikinci dokunuş tiki kaldırmaz
+    await settle(t);
+    expect(store.habitLog['2026-12-31'], ['uyku']);
     await t.tap(find.byIcon(Icons.arrow_back_rounded));
     await settle(t);
     await write(t, '2 yumurta');
@@ -488,6 +572,10 @@ void main() {
 
   testWidgets('kilo kadranı izler ve kaydeder', (t) async {
     await start(t);
+    store.change(() {
+      store.weights = {'2026-12-24': 83};
+      store.weighDays = [4];
+    });
     await t.tap(find.text('Gidişat'));
     await settle(t);
     final g = await t.startGesture(const Offset(150, 300));
