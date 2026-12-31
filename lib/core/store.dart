@@ -89,6 +89,7 @@ class Store extends ChangeNotifier {
   bool remind = false;
   Map<String, double> budgets = {}; // o gün geçerli olan pay; hedef sonradan değişse de geçmiş değişmez
   Map<String, int> stepsBy = {}, sleepBy = {}, water = {}; // gün -> adım, dakika, ml
+  Map<String, double> kmBy = {}; // Sağlık'ın ölçtüğü yol
   int waterGoal = 2000;
   Map<String, String> weighNotes = {}, dayNotes = {};
   Map<String, MealMood> moods = {}; // gün_öğün
@@ -188,6 +189,7 @@ class Store extends ChangeNotifier {
     final hb = j['habits'] == null ? [...defaultHabits] : [for (final h in j['habits']) Habit.fromJson(h)];
     final hl = ((j['habitLog'] ?? const {}) as Map).map((a, b) => MapEntry(a as String, List<String>.from(b)));
     stepsBy = sb;
+    kmBy = ((j['kmBy'] ?? const {}) as Map).map((a, b) => MapEntry(a as String, (b as num).toDouble()));
     sleepBy = sl;
     water = wt;
     weighNotes = wn;
@@ -237,7 +239,7 @@ class Store extends ChangeNotifier {
         'v': 2, 'cloud': {'rev': cloudRev, 'dirty': cloudDirty, 'user': cloudUser, 'id': writeId, 'up': [...photosUp], 'gone': [...photosGone]}, 'profile': profile.toJson(), 'started': started, 'entries': [for (final e in entries) e.toJson()],
         'weights': weights, 'learned': [for (final f in learned) f.toJson()],
         'lastUse': {for (final e in lastUse.entries) e.key: [e.value.$1, e.value.$2]}, 'skips': skips,
-        'photos': [...photos], 'stepsBy': stepsBy, 'sleepBy': sleepBy, 'water': water, 'waterGoal': waterGoal, 'weighNotes': weighNotes, 'dayNotes': dayNotes,
+        'photos': [...photos], 'stepsBy': stepsBy, 'kmBy': kmBy, 'sleepBy': sleepBy, 'water': water, 'waterGoal': waterGoal, 'weighNotes': weighNotes, 'dayNotes': dayNotes,
         'moods': moods.map((k, v) => MapEntry(k, v.toJson())), 'measures': measures, 'habits': [for (final h in habits) h.toJson()],
         'habitLog': habitLog, 'photoRemind': photoRemind, 'askOk': askOk, 'startedAt': startedAt, 'weighDays': weighDays, 'weighMinute': weighMinute, 'remind': remind, 'budgets': budgets,
         'treatLimit': treatLimit, 'adjustment': adjustment, 'aiDailyCap': aiDailyCap,
@@ -634,7 +636,7 @@ class Store extends ChangeNotifier {
     final h = await readHealth(ask: ask, days: ask ? min(92, max(15, daysBetween(startDay, now()) + 1)) : 15);
     if (h == null) return;
     var changed = false;
-    void put(Map<String, int> from, Map<String, int> to) => from.forEach((k, v) {
+    void put<T>(Map<String, T> from, Map<String, T> to) => from.forEach((k, v) {
           if (to[k] != v) {
             to[k] = v;
             changed = true;
@@ -642,6 +644,7 @@ class Store extends ChangeNotifier {
         });
     put(h.steps, stepsBy);
     put(h.sleep, sleepBy);
+    put(h.km, kmBy);
     if (changed) change(() {});
   }
 

@@ -8,6 +8,7 @@ import '../core/patterns.dart';
 import '../core/stats.dart';
 import '../core/store.dart';
 import '../core/walk.dart';
+import 'balance.dart';
 import 'composer.dart';
 import 'me.dart';
 import 'routine.dart';
@@ -362,12 +363,13 @@ class _CalendarState extends State<_Calendar> {
 
   /// Seçili günün özeti.
   Widget _day(BuildContext context) {
-    final d = sel, k = dayKey(d), e = store.eatenOn(d), w = store.walkOn(d), z = store.sleepBy[k], kg = store.weights[k];
+    final d = sel, k = dayKey(d), e = store.eatenOn(d), w = store.walkOn(d), b = store.balanceOn(d), z = store.sleepBy[k], kg = store.weights[k];
     final note = [store.dayNotes[k], store.weighNotes[k]].whereType<String>().join(' ');
     final l = [
       ('Yediğin', e == null ? 'kayıt yok' : '${n0(e)} / ${n0(store.allowance(d))} kcal', e != null),
       if (e != null) ('Protein', '${n0(store.proteinOn(d))} g', true),
       if (w != null) ('Adım', '${n0(w.steps)}, ${n0(w.kcal)} kcal', true),
+      if (b != null) (b.gap >= 0 ? 'Açığın' : 'Fazlan', '${n0(b.gap.abs())} kcal', true),
       if (store.waterOn(d) > 0) ('Su', liters(store.waterOn(d)), true),
       if (z != null) ('Uyku', sleepText(z), true),
       if (store.habits.isNotEmpty) ('Düzen', '${store.habitCount(d)} / ${store.habits.length}', true),
@@ -376,7 +378,7 @@ class _CalendarState extends State<_Calendar> {
     return _Card(
       title: DateFormat('d MMMM, EEEE', 'tr').format(d),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        for (final (i, x) in l.indexed) InfoRow(x.$1, x.$2, strong: x.$3, last: i == l.length - 1),
+        for (final (i, x) in l.indexed) InfoRow(x.$1, x.$2, strong: x.$3, last: i == l.length - 1, onTap: b != null && (x.$1 == 'Açığın' || x.$1 == 'Fazlan') ? () => openBalance(context, d) : null),
         if (note.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 6), child: Text(note, style: ts(15.5, color: c.mute))),
         const SizedBox(height: 14),
         Btn('Güne git', primary: false, height: 48, onTap: () => widget.onDay(d)),

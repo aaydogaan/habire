@@ -1,6 +1,7 @@
 import 'dart:math';
 import 'calorie.dart';
 import 'store.dart';
+import 'walk.dart';
 
 /// Bir günün sonucu. Eksik: yazılan kalori, bütün bir gün için inandırıcı değil.
 enum DayState { payinda, fire, eksik, bos, suruyor }
@@ -53,7 +54,6 @@ Stats statsFor(Store s, {int? last}) {
   final byMeal = {for (final m in Meal.values) m: 0.0};
   final slips = <Slip>[];
   final daily = <DateTime, double>{}; // tam günlerin açığı
-  final burn = tdee(s.profile, s.weight, s.now()) + s.adjustment;
   for (var i = 0; i < count; i++) {
     final d = addDays(from, i);
     final st = dayState(s, d);
@@ -65,8 +65,9 @@ Stats statsFor(Store s, {int? last}) {
     kcal += e;
     budget += b;
     protein += s.proteinOn(d);
-    deficit += burn - e;
-    daily[d] = burn - e;
+    final gap = s.burnOn(d) - e; // o günün gerçek adımıyla
+    deficit += gap;
+    daily[d] = gap;
     (byDay[d.weekday] ??= []).add(e - b);
     for (final x in l) {
       byMeal[x.meal] = byMeal[x.meal]! + x.kcal;

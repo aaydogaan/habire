@@ -487,9 +487,27 @@ void main() {
     await t.tap(find.text('7.432 adım'));
     await settle(t);
     expect(find.text('Adımların'), findsOneWidget);
-    expect(find.text('317 kcal'), findsWidgets);
+    expect(find.text('345 kcal'), findsWidgets);
     await t.scrollUntilVisible(find.text('12.000 adım'), 200, scrollable: find.byType(Scrollable).first);
     expect(find.text('5.000 adım'), findsNothing); // başlangıçtan önce
+  });
+
+  testWidgets('biten günün hesabı ana ekranda ve pencerede', (t) async {
+    await start(t);
+    store.change(() {
+      store.startedAt = '2026-12-30';
+      store.stepsBy = {'2026-12-30': 10471};
+      final f = small()[1];
+      store.entries.add(Entry('a', DateTime(2026, 12, 30, 13), Meal.ogle, Portion(f, 2050 / f.kcal * 100, gramUnit)));
+    });
+    await settle(t);
+    await t.tap(find.bySemanticsLabel(RegExp('^30 Aralık')));
+    await settle(t);
+    await t.tap(find.text('O gün 616 kcal açık'));
+    await settle(t);
+    expect(find.text('616 kcal açık'), findsOneWidget);
+    expect(find.textContaining('10.471 adım toplam 485 kcal'), findsOneWidget);
+    expect(find.text('+358'), findsOneWidget);
   });
 
   testWidgets('listeden dokundukça miktar artar, eksiye basınca azalır', (t) async {

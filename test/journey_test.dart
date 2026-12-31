@@ -150,7 +150,7 @@ void main() {
     for (final k in b.keys.where((k) => k != 'budgets')) {
       expect(jsonEncode(a[k]) == jsonEncode(b[k]), true, reason: '$k');
     }
-    final old = s.snapshot()..removeWhere((k, _) => const {'stepsBy', 'sleepBy', 'water', 'waterGoal', 'weighNotes', 'dayNotes', 'moods', 'measures', 'habits', 'habitLog', 'photoRemind', 'askOk'}.contains(k));
+    final old = s.snapshot()..removeWhere((k, _) => const {'stepsBy', 'kmBy', 'sleepBy', 'water', 'waterGoal', 'weighNotes', 'dayNotes', 'moods', 'measures', 'habits', 'habitLog', 'photoRemind', 'askOk'}.contains(k));
     final u = Store(clock: () => now, foods: small());
     expect(u.import(jsonEncode(old)), true);
     expect((u.habits.length, u.waterGoal, u.askOk), (6, 2000, false));
@@ -161,7 +161,7 @@ void main() {
     final w = s.walkOn(now)!;
     expect(w.km, closeTo(7.06, .01));
     expect(w.minutes, closeTo(88.2, .1));
-    expect(w.kcal, closeTo(427, 1));
+    expect(w.kcal, closeTo(464, 1));
     expect(s.walks().length, 1); // başlangıçtan öncesi sayılmaz
   });
 
@@ -169,6 +169,27 @@ void main() {
     final s = Store(clock: () => now, foods: small())..startedAt = '2026-12-31';
     s.add([Portion.standard(small().first)], meal: Meal.ogle, day: DateTime(2026, 12, 30));
     expect(s.startDay, DateTime(2026, 12, 31));
+  });
+
+  test("yürüyüş kalorisi boy ve kilodan, mesafe iPhone'dan; açığa iki kez eklenmez", () {
+    final s = Store(clock: () => now, foods: small())..startedAt = '2026-12-31'..weights = {'2026-12-31': 83};
+    s.stepsBy = {'2026-12-31': 10471};
+    s.kmBy = {'2026-12-31': 6.10};
+    final w = s.walkOn(now)!;
+    expect((w.steps, w.km), (10471, 6.10)); // mesafe iPhone'dan
+    expect(w.kcal, inInclusiveRange(470, 515)); // kalori boy ve kilodan
+    expect(w.kcal, closeTo(485, 1));
+    expect(s.balanceOn(now), null); // yemek yok, hesap da yok
+    s.change(() => s.entries.add(Entry('a', now, Meal.ogle, Portion(small()[1], 2050 / small()[1].kcal * 100, gramUnit))));
+    final b = s.balanceOn(now)!;
+    expect(s.target, 2050);
+    expect(b.plannedWalk, closeTo(342, 1));
+    expect(b.gap, closeTo(616, 2)); // 600 + plandan fazla 471 adım, 1.085 değil
+    s.stepsBy = {'2026-12-31': 20942};
+    expect(s.balanceOn(now)!.gap, closeTo(974, 3)); // iki katı yürüyünce açık gerçekten büyür
+    s.stepsBy = {};
+    expect(s.balanceOn(now)!.gap, 600);
+    expect(s.target, 2050); // yeme payı yürüyüşle oynamaz
   });
 
   test('kilo kilidi: tartı günü, tartıldıktan sonra ve kaçırılan gün', () {

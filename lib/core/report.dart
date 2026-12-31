@@ -2,6 +2,7 @@ import 'calorie.dart';
 import 'habits.dart';
 import 'stats.dart';
 import 'store.dart';
+import 'walk.dart';
 
 /// Neden yedin? Öğün başına, isteğe bağlı.
 enum Reason {
@@ -86,7 +87,6 @@ WeekReport _raw(Store s, DateTime anchor) {
   }
   final steps = days.map(s.stepsOn).whereType<int>().toList();
   final full = [for (final d in days) if (const {DayState.payinda, DayState.fire}.contains(dayState(s, d))) d];
-  final burn = tdee(s.profile, s.weight, s.now()) + s.adjustment;
   final ex = s.habits.where((h) => h.id == 'egzersiz').firstOrNull;
   return WeekReport(
     anchor: anchor, from: from, to: to, days: days.length,
@@ -94,7 +94,7 @@ WeekReport _raw(Store s, DateTime anchor) {
     weightNow: last(anchor, addDays(from, 1)), weightBefore: last(addDays(from, 1), addDays(from, -6)),
     steps: steps.length < 4 ? null : steps.reduce((a, b) => a + b), avgSteps: steps.length < 4 ? null : _avg(steps),
     avgWater: _avg(days.map(s.waterOn).where((w) => w > 0)), avgSleep: _avg(days.map((d) => s.sleepBy[dayKey(d)]).whereType<int>()),
-    avgKcal: _avg(full.map((d) => s.eatenOn(d)!)), avgDeficit: full.isEmpty ? null : burn - _avg(full.map((d) => s.eatenOn(d)!))!,
+    avgKcal: _avg(full.map((d) => s.eatenOn(d)!)), avgDeficit: _avg(full.map((d) => s.burnOn(d) - s.eatenOn(d)!)),
     avgProtein: _avg(full.map(s.proteinOn)),
     logged: days.where((d) => s.on(d).isNotEmpty).length,
     eatenOut: [for (final d in days) for (final m in Meal.values) if (s.mood(d, m).out && s.meal(d, m).isNotEmpty) 1].length,

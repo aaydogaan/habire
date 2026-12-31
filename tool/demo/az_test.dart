@@ -14,7 +14,8 @@ void main() => test('az veri', () {
       s.weighDays = [addDays(now, 5).weekday];
       s.startedAt = dayKey(addDays(now, -1));
       s.weights = {dayKey(addDays(now, -1)): 83};
-      s.stepsBy = {dayKey(addDays(now, -1)): 6240, dayKey(now): 7432};
+      s.stepsBy = {dayKey(addDays(now, -1)): 10471, dayKey(now): 7432};
+      s.kmBy = {dayKey(addDays(now, -1)): 6.1, dayKey(now): 4.33};
       for (final g in s.index.parse('2 yumurta, 1 dilim ekmek, 1 tabak pilav, 150 gr tavuk, 1 porsiyon iskender')) {
         s.add(g.portions, meal: Meal.ogle, day: addDays(now, -1));
       }

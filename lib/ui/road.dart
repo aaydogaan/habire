@@ -6,6 +6,7 @@ import 'package:intl/intl.dart' hide TextDirection;
 import '../core/calorie.dart';
 import '../core/journey.dart';
 import '../core/stats.dart';
+import '../core/walk.dart';
 import 'quantity.dart';
 import 'theme.dart';
 
@@ -189,7 +190,7 @@ class SinceWeigh extends StatelessWidget {
     if (from.isBefore(dayOf(store.startDay))) from = dayOf(store.startDay);
     final days = [for (var d = from; d.isBefore(next); d = addDays(d, 1)) d];
     double? gap(DateTime d) => switch (dayState(store, d)) {
-          DayState.payinda || DayState.fire => store.burn - store.eatenOn(d)!, _ => null,
+          DayState.payinda || DayState.fire => store.burnOn(d) - store.eatenOn(d)!, _ => null,
         };
     final g = {for (final d in days) d: gap(d)};
     final known = g.values.whereType<double>().toList(), sum = known.fold(0.0, (a, b) => a + b);

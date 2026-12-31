@@ -4,11 +4,11 @@ import 'calorie.dart';
 
 bool get stepsSupported => !kIsWeb && defaultTargetPlatform == TargetPlatform.iOS;
 
-typedef HealthDays = ({Map<String, int> steps, Map<String, int> sleep});
+typedef HealthDays = ({Map<String, int> steps, Map<String, int> sleep, Map<String, double> km});
 
 const _sleep = [HealthDataType.SLEEP_ASLEEP, HealthDataType.SLEEP_LIGHT, HealthDataType.SLEEP_DEEP, HealthDataType.SLEEP_REM];
 
-/// Son günlerin adımını ve uykusunu (dakika, uyanılan güne yazılır) Apple Sağlık'tan okur.
+/// Son günlerin adımını, mesafesini ve uykusunu (dakika, uyanılan güne yazılır) Apple Sağlık'tan okur.
 /// Okunamayan gün sonuçta yer almaz; sıfır diye yazılmaz.
 Future<HealthDays?> readHealth({bool ask = false, int days = 15}) async {
   if (!stepsSupported) return null;
@@ -16,7 +16,7 @@ Future<HealthDays?> readHealth({bool ask = false, int days = 15}) async {
     final h = Health();
     await h.configure();
     if (ask) {
-      const types = [HealthDataType.STEPS, ..._sleep];
+      const types = [HealthDataType.STEPS, HealthDataType.DISTANCE_WALKING_RUNNING, ..._sleep];
       await h.requestAuthorization(types, permissions: [for (final _ in types) HealthDataAccess.READ]);
     }
     final now = DateTime.now(), today = dayOf(now);
@@ -33,7 +33,25 @@ Future<HealthDays?> readHealth({bool ask = false, int days = 15}) async {
     } catch (e) {
       debugPrint('Uyku okunamadı: $e');
     }
-    return (steps: steps, sleep: sleep);
+    // Günlük toplamlar: saat ve telefonun çakışan kayıtlarını Sağlık kendisi ayıklar.
+    Future<Map<String, double>> daily(HealthDataType t) async {
+      final out = <String, double>{};
+      try {
+        final l = await h.getHealthIntervalDataFromTypes(startDate: addDays(today, 1 - days), endDate: now, types: [t], interval: 86400);
+        for (final x in l) {
+          final v = x.value;
+          if (v is! NumericHealthValue || v.numericValue <= 0) continue;
+          // Saat değişimi olan haftada aralık bir saat kayabilir; ortası her zaman doğru gündedir.
+          final k = dayKey(x.dateFrom.add(const Duration(hours: 12)));
+          out[k] = (out[k] ?? 0) + v.numericValue.toDouble();
+        }
+      } catch (e) {
+        debugPrint('$t okunamadı: $e');
+      }
+      return out;
+    }
+    final km = await daily(HealthDataType.DISTANCE_WALKING_RUNNING);
+    return (steps: steps, sleep: sleep, km: km.map((k, v) => MapEntry(k, (v / 10).round() / 100)));
   } catch (e) {
     debugPrint('Sağlık verisi okunamadı: $e');
     return null;

@@ -26,7 +26,8 @@ class _StepsPageState extends State<StepsPage> {
   @override
   void initState() {
     super.initState();
-    store.refreshSteps();
+    // Mesafe izni sonradan eklendi: adımı olup mesafesi gelmeyen telefonda bir kez istenir.
+    store.refreshSteps(ask: stepsSupported && store.stepsBy.isNotEmpty && store.kmBy.isEmpty);
   }
 
   Future<void> _connect() async {
@@ -54,8 +55,9 @@ class _StepsPageState extends State<StepsPage> {
               const SizedBox(height: 6),
               for (final x in all) _row(x),
               const SizedBox(height: 18),
-              Text('Kalori, normal tempoda yürüyüşün standart değeriyle hesaplanır: saatte 4,8 km, 3,5 MET. Boyun ve o günlerdeki kilon hesaba girer. '
-                  'Tahmindir. Günlük yakımının içinde zaten sayılır, bu yüzden yeme payına ayrıca eklenmez.', style: ts(14.5, color: c.mute)),
+              Text('Kalori, ${n0(store.profile.height)} cm boyuna ve o günlerdeki kilona göre normal tempo yürüyüşün toplamıdır. iPhone\'daki Hareket daha düşük görünür, '
+                  'çünkü yürümesen de harcayacağın kısmı düşer. Mesafe ${store.kmBy.isEmpty ? 'de boyundan tahmin edilir' : 'iPhone\'unun ölçümüdür'}. '
+                  'Günde 10 bin adım yeme payının içinde zaten sayılı, fazlası günün açığını büyütür.', style: ts(14.5, color: c.mute)),
             ],
           ]);
         },
@@ -199,7 +201,7 @@ class _Hero extends StatelessWidget {
             builder: (_, v, __) => LinearProgressIndicator(value: v, minHeight: 9, color: periSoft, backgroundColor: peri.withValues(alpha: .34)))),
         if (w != null) ...[
           const SizedBox(height: 18),
-          Row(children: [cell('${n0(w!.kcal)} kcal', 'yaktın'), cell('${n1(w!.km)} km', 'yürüdün'), cell(walkTime(w!.minutes), 'tempolu süre')]),
+          Row(children: [cell('${n0(w!.kcal)} kcal', 'yaktın'), cell('${n1(w!.km)} km', 'yürüdün'), cell(walkTime(w!.minutes), 'yaklaşık süre')]),
         ],
       ]),
     );

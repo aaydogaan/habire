@@ -11,6 +11,7 @@ import '../core/report.dart';
 import '../core/steps.dart';
 import '../core/store.dart';
 import '../core/walk.dart';
+import 'balance.dart';
 import 'composer.dart';
 import 'liquid_h.dart';
 import 'me.dart';
@@ -155,20 +156,25 @@ class _Advice extends StatelessWidget {
   const _Advice({required this.day, required this.onWeigh});
   @override
   Widget build(BuildContext context) {
-    final alert = cloud.attention, tip = insight(store, day);
     final now = store.now(), today = dayKey(day) == dayKey(now), name = store.profile.name;
+    final alert = today ? cloud.attention : null, tip = insight(store, day);
     final weigh = today && alert == null && store.daysToWeigh == 0;
     final report = today && alert == null && !weigh && reportDays(store).firstOrNull?.isAtSameMomentAs(dayOf(now)) == true;
+    // Biten günün ya da akşamın hesabı: yürüyüş dahil gerçek açık.
+    final b = alert == null && !weigh && !report && (!today || now.hour >= 20) ? store.balanceOn(day) : null;
+    final sum = b != null && b.eaten >= bmr(store.profile, store.weight, now) * .55 ? b : null;
     final i = alert != null ? (title: alert.title, body: alert.body, meal: null)
         : weigh ? (title: '${now.hour < 12 ? 'Günaydın' : 'Merhaba'}${name.isEmpty ? '' : ' $name'}', body: 'Bugün tartı günün. Bakalım bu hafta neler değişmiş.', meal: null)
         : report ? (title: 'Haftanın raporu hazır', body: 'Dokun, geçen haftana birlikte bakalım.', meal: null)
+        : sum != null ? (title: '${today ? 'Bugün' : 'O gün'} ${n0(sum.gap.abs())} kcal ${sum.gap >= 0 ? 'açık' : 'fazla'}',
+            body: sum.measured ? 'Yürüyüşün içinde. Dokun, hesabı gör.' : 'Dokun, hesabı gör.', meal: null)
         : tip;
     return Padding(
       padding: const EdgeInsets.fromLTRB(24, 6, 24, 0),
       child: Row(children: [
         Expanded(
           child: Press(
-            onTap: () => alert != null ? openCloud(context) : weigh ? onWeigh() : report ? go(context, const ReportPage()) : openComposer(context, day: day, meal: i.meal),
+            onTap: () => alert != null ? openCloud(context) : weigh ? onWeigh() : report ? go(context, const ReportPage()) : sum != null ? openBalance(context, day) : openComposer(context, day: day, meal: i.meal),
             label: '${i.title}. ${i.body}',
             child: ExcludeSemantics(
               child: AnimatedSwitcher(
